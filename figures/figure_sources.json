@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-27",
+  "dpi": 600,
+  "figures": {
+    "Figure1": {
+      "source_csv": "Figure1_source.csv",
+      "n_rows": 24,
+      "caption_hint": "Annual claims, incidence rate and implied FTE, 2002-2025; 2025 provisional (open marker).",
+      "png_sha256": "b1eb35d6df2ef475aaf8ae18a921ca6dc8ede36ad47c4c614e3c31af26d820d0",
+      "tif_sha256": "c276614210bebceb13e583d2ff588fc879a374cbde6803e052c5e24c8b237e6c",
+      "source_csv_sha256": "d8040588281a5c49bf5275d195ce1392c5b45170bb96fdb516a987cf32e7a962"
+    },
+    "Figure2": {
+      "source_csv": "Figure2_source.csv",
+      "n_rows": 24,
+      "caption_hint": "Type coding break (Other and undefined) and industry Not specified share.",
+      "png_sha256": "85162cb6826315ec0b994e6851c12bfb62a76f9a9bafbf7278437f9efaf24e16",
+      "tif_sha256": "f9fe9e8aa17e9d86813896623c2458acb389ad8bce1b487f591553ae60a7a553",
+      "source_csv_sha256": "80cfa44ab0ec65c0709989a7ffd8be7ef6e5d700aa62c5e93d06d045ca070135"
+    },
+    "Figure3": {
+      "source_csv": "Figure3_source.csv",
+      "n_rows": 30,
+      "caption_hint": "Fatal claims 2002-2025 and Table 7 block-minus-total differences in five versions.",
+      "png_sha256": "1269e2d7c204a56bca56c61c4694c6737d4f4b7784d95b3e2ea82a6ed5e3600d",
+      "tif_sha256": "8b4df687b7ec53210376222cc06bdcb6731beac34be2ff578c48a48b13e9f892",
+      "source_csv_sha256": "c2a9e3863c2a2281eecff6c36aa41cf641488047e0721fc95507956090c5efad"
+    }
+  }
+}

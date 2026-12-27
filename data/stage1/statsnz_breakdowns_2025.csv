@@ -1,0 +1,53 @@
+block,label,male,female,total,pct,fte_k,rate
+Ethnic group(5),European,72.2,30.2,102.4,51.0,1700.0,60.0
+Ethnic group(5),Māori,14.9,6.5,21.4,11.0,355.0,60.0
+Ethnic group(5),Pacific peoples,9.9,3.4,13.3,7.0,165.0,80.0
+Ethnic group(5),Asian,18.0,8.4,26.5,13.0,533.0,50.0
+Ethnic group(5),Other(6),7.5,3.5,11.0,5.0,76.0,146.0
+Ethnic group(5),Not specified(7)(8),19.4,15.2,34.9,17.0,,
+Geographic region(9) where injury occurred,Northland,5.8,2.7,8.5,4.0,80.0,107.0
+Geographic region(9) where injury occurred,Auckland,38.1,19.0,57.3,28.0,890.0,64.0
+Geographic region(9) where injury occurred,Waikato,14.1,6.9,21.0,10.0,237.0,89.0
+Geographic region(9) where injury occurred,Bay of Plenty,9.3,4.2,13.4,7.0,160.0,84.0
+Geographic region(9) where injury occurred,Gisborne/Hawke's Bay,8.7,3.5,12.2,6.0,104.0,117.0
+Geographic region(9) where injury occurred,Taranaki,3.6,1.7,5.4,3.0,58.0,93.0
+Geographic region(9) where injury occurred,Manawatū-Whanganui,7.3,3.3,10.7,5.0,123.0,87.0
+Geographic region(9) where injury occurred,Wellington,9.7,5.2,15.0,7.0,290.0,52.0
+Geographic region(9) where injury occurred,Tasman/Nelson/Marlborough/West Coast,5.9,2.5,8.4,4.0,95.0,89.0
+Geographic region(9) where injury occurred,Canterbury,18.3,8.8,27.1,13.0,346.0,78.0
+Geographic region(9) where injury occurred,Otago/Southland,14.0,6.6,20.6,10.0,186.0,111.0
+Geographic region(9) where injury occurred,Other(10) and unspecified,0.9,0.4,1.3,1.0,,
+Scene of injury,Home,16.8,8.9,25.7,13.0,,
+Scene of injury,School,0.9,3.5,4.4,2.0,,
+Scene of injury,Place of medical treatment,1.0,3.4,4.5,2.0,,
+Scene of injury,Place of recreation or sports,3.3,1.6,5.0,2.0,,
+Scene of injury,Road or street,3.2,1.2,4.4,2.0,,
+Scene of injury,Commercial or service location,47.2,22.2,69.5,35.0,,
+Scene of injury,Industrial place,34.8,9.6,44.6,22.0,,
+Scene of injury,Farm,9.6,3.4,13.0,6.0,,
+Scene of injury,Other,17.6,10.0,27.6,14.0,,
+Scene of injury,Not specified,1.4,0.9,2.4,1.0,,
+Body site of injury(11),Head and neck,22.7,8.6,31.3,16.0,,
+Body site of injury(11),"Thorax (including chest, heart, lung, upper back/spine)",6.6,3.2,9.8,5.0,,
+Body site of injury(11),"Abdomen (including pelvis, kidney, lower back/spine)",25.4,12.8,38.2,19.0,,
+Body site of injury(11),Unspecified internal organ,0.6,0.3,0.8,0.0,,
+Body site of injury(11),"Upper limb/shoulder, excluding hand/wrist",20.6,10.5,31.2,16.0,,
+Body site of injury(11),Wrist and hand,26.0,11.2,37.3,19.0,,
+Body site of injury(11),"Lower limb, excluding ankle and foot",17.0,8.5,25.6,13.0,,
+Body site of injury(11),Ankle and foot,10.4,6.2,16.7,8.0,,
+Body site of injury(11),Multiple locations,0.5,0.2,0.7,0.0,,
+Body site of injury(11),Unobtainable,5.9,3.3,9.2,5.0,,
+Occupation(12),"Legislators, administrators, and managers",6.8,4.8,11.5,6.0,,
+Occupation(12),Professionals,6.5,11.0,17.5,9.0,,
+Occupation(12),Technicians and associate professionals,8.5,9.1,17.6,9.0,,
+Occupation(12),Clerks,2.7,3.1,5.7,3.0,,
+Occupation(12),Service and sales workers,10.9,14.7,25.7,13.0,,
+Occupation(12),Agriculture and fishery workers,20.6,6.9,27.5,14.0,,
+Occupation(12),Trades workers,30.4,1.4,31.8,16.0,,
+Occupation(12),Plant and machine operators and assemblers,25.3,3.6,28.9,14.0,,
+Occupation(12),Elementary occupations,14.2,5.2,19.4,10.0,,
+Occupation(12),Not specified,9.9,5.2,15.2,8.0,,
+Type of payment(13),Work-related fatalities,,,0.1,0.0,,
+Type of payment(13),Independence allowance/rehabilitation payments(14),,,19.2,10.0,,
+Type of payment(13),Loss of earnings compensation(15),,,25.1,13.0,,
+Type of payment(13),Medical fees only,,,156.6,78.0,,

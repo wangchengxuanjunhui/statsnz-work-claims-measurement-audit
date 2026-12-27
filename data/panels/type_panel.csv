@@ -1,0 +1,409 @@
+type,group,year,claims_k,total_k,share_pct
+Soft tissue injury,injury,2002,137.4,258.4,53.17
+Soft tissue injury,injury,2003,140.7,258.1,54.51
+Soft tissue injury,injury,2004,144.0,261.1,55.15
+Soft tissue injury,injury,2005,147.0,262.0,56.11
+Soft tissue injury,injury,2006,144.5,253.6,56.98
+Soft tissue injury,injury,2007,145.7,252.6,57.68
+Soft tissue injury,injury,2008,142.6,243.5,58.56
+Soft tissue injury,injury,2009,135.0,226.8,59.52
+Soft tissue injury,injury,2010,132.2,222.1,59.52
+Soft tissue injury,injury,2011,130.2,214.2,60.78
+Soft tissue injury,injury,2012,109.3,209.6,52.15
+Soft tissue injury,injury,2013,112.1,214.2,52.33
+Soft tissue injury,injury,2014,116.2,223.1,52.08
+Soft tissue injury,injury,2015,140.2,226.5,61.9
+Soft tissue injury,injury,2016,142.9,230.7,61.94
+Soft tissue injury,injury,2017,147.2,235.5,62.51
+Soft tissue injury,injury,2018,153.4,242.6,63.23
+Soft tissue injury,injury,2019,154.9,242.4,63.9
+Soft tissue injury,injury,2020,143.9,221.5,64.97
+Soft tissue injury,injury,2021,148.3,227.9,65.07
+Soft tissue injury,injury,2022,146.5,224.3,65.31
+Soft tissue injury,injury,2023,149.2,228.7,65.24
+Soft tissue injury,injury,2024,140.6,212.5,66.16
+Soft tissue injury,injury,2025,134.2,201.0,66.77
+"Laceration, puncture, sting",injury,2002,54.9,258.4,21.25
+"Laceration, puncture, sting",injury,2003,53.4,258.1,20.69
+"Laceration, puncture, sting",injury,2004,53.2,261.1,20.38
+"Laceration, puncture, sting",injury,2005,53.8,262.0,20.53
+"Laceration, puncture, sting",injury,2006,50.6,253.6,19.95
+"Laceration, puncture, sting",injury,2007,49.7,252.6,19.68
+"Laceration, puncture, sting",injury,2008,47.0,243.5,19.3
+"Laceration, puncture, sting",injury,2009,42.2,226.8,18.61
+"Laceration, puncture, sting",injury,2010,44.2,222.1,19.9
+"Laceration, puncture, sting",injury,2011,43.4,214.2,20.26
+"Laceration, puncture, sting",injury,2012,37.6,209.6,17.94
+"Laceration, puncture, sting",injury,2013,38.8,214.2,18.11
+"Laceration, puncture, sting",injury,2014,39.8,223.1,17.84
+"Laceration, puncture, sting",injury,2015,43.3,226.5,19.12
+"Laceration, puncture, sting",injury,2016,43.9,230.7,19.03
+"Laceration, puncture, sting",injury,2017,44.0,235.5,18.68
+"Laceration, puncture, sting",injury,2018,44.6,242.6,18.38
+"Laceration, puncture, sting",injury,2019,43.4,242.4,17.9
+"Laceration, puncture, sting",injury,2020,38.1,221.5,17.2
+"Laceration, puncture, sting",injury,2021,39.6,227.9,17.38
+"Laceration, puncture, sting",injury,2022,37.8,224.3,16.85
+"Laceration, puncture, sting",injury,2023,37.6,228.7,16.44
+"Laceration, puncture, sting",injury,2024,33.8,212.5,15.91
+"Laceration, puncture, sting",injury,2025,31.8,201.0,15.82
+Foreign body in orifice/eye,injury,2002,18.1,258.4,7.0
+Foreign body in orifice/eye,injury,2003,16.7,258.1,6.47
+Foreign body in orifice/eye,injury,2004,16.4,261.1,6.28
+Foreign body in orifice/eye,injury,2005,15.1,262.0,5.76
+Foreign body in orifice/eye,injury,2006,14.1,253.6,5.56
+Foreign body in orifice/eye,injury,2007,13.2,252.6,5.23
+Foreign body in orifice/eye,injury,2008,11.4,243.5,4.68
+Foreign body in orifice/eye,injury,2009,10.5,226.8,4.63
+Foreign body in orifice/eye,injury,2010,10.3,222.1,4.64
+Foreign body in orifice/eye,injury,2011,9.6,214.2,4.48
+Foreign body in orifice/eye,injury,2012,9.2,209.6,4.39
+Foreign body in orifice/eye,injury,2013,8.7,214.2,4.06
+Foreign body in orifice/eye,injury,2014,8.3,223.1,3.72
+Foreign body in orifice/eye,injury,2015,8.5,226.5,3.75
+Foreign body in orifice/eye,injury,2016,8.2,230.7,3.55
+Foreign body in orifice/eye,injury,2017,8.1,235.5,3.44
+Foreign body in orifice/eye,injury,2018,7.9,242.6,3.26
+Foreign body in orifice/eye,injury,2019,7.7,242.4,3.18
+Foreign body in orifice/eye,injury,2020,6.7,221.5,3.02
+Foreign body in orifice/eye,injury,2021,6.6,227.9,2.9
+Foreign body in orifice/eye,injury,2022,6.3,224.3,2.81
+Foreign body in orifice/eye,injury,2023,5.8,228.7,2.54
+Foreign body in orifice/eye,injury,2024,5.3,212.5,2.49
+Foreign body in orifice/eye,injury,2025,4.8,201.0,2.39
+Fracture/dislocation,injury,2002,10.3,258.4,3.99
+Fracture/dislocation,injury,2003,10.1,258.1,3.91
+Fracture/dislocation,injury,2004,10.3,261.1,3.94
+Fracture/dislocation,injury,2005,9.9,262.0,3.78
+Fracture/dislocation,injury,2006,9.4,253.6,3.71
+Fracture/dislocation,injury,2007,9.5,252.6,3.76
+Fracture/dislocation,injury,2008,9.3,243.5,3.82
+Fracture/dislocation,injury,2009,8.8,226.8,3.88
+Fracture/dislocation,injury,2010,8.8,222.1,3.96
+Fracture/dislocation,injury,2011,8.8,214.2,4.11
+Fracture/dislocation,injury,2012,7.6,209.6,3.63
+Fracture/dislocation,injury,2013,7.7,214.2,3.59
+Fracture/dislocation,injury,2014,8.0,223.1,3.59
+Fracture/dislocation,injury,2015,9.0,226.5,3.97
+Fracture/dislocation,injury,2016,8.8,230.7,3.81
+Fracture/dislocation,injury,2017,9.2,235.5,3.91
+Fracture/dislocation,injury,2018,9.3,242.6,3.83
+Fracture/dislocation,injury,2019,9.2,242.4,3.8
+Fracture/dislocation,injury,2020,8.2,221.5,3.7
+Fracture/dislocation,injury,2021,8.5,227.9,3.73
+Fracture/dislocation,injury,2022,8.7,224.3,3.88
+Fracture/dislocation,injury,2023,8.7,228.7,3.8
+Fracture/dislocation,injury,2024,8.1,212.5,3.81
+Fracture/dislocation,injury,2025,7.7,201.0,3.83
+"Burns (burn, scald, corrosive injury)",injury,2002,5.3,258.4,2.05
+"Burns (burn, scald, corrosive injury)",injury,2003,4.9,258.1,1.9
+"Burns (burn, scald, corrosive injury)",injury,2004,5.1,261.1,1.95
+"Burns (burn, scald, corrosive injury)",injury,2005,5.4,262.0,2.06
+"Burns (burn, scald, corrosive injury)",injury,2006,5.0,253.6,1.97
+"Burns (burn, scald, corrosive injury)",injury,2007,4.9,252.6,1.94
+"Burns (burn, scald, corrosive injury)",injury,2008,4.6,243.5,1.89
+"Burns (burn, scald, corrosive injury)",injury,2009,4.2,226.8,1.85
+"Burns (burn, scald, corrosive injury)",injury,2010,4.3,222.1,1.94
+"Burns (burn, scald, corrosive injury)",injury,2011,4.1,214.2,1.91
+"Burns (burn, scald, corrosive injury)",injury,2012,3.5,209.6,1.67
+"Burns (burn, scald, corrosive injury)",injury,2013,3.5,214.2,1.63
+"Burns (burn, scald, corrosive injury)",injury,2014,3.4,223.1,1.52
+"Burns (burn, scald, corrosive injury)",injury,2015,3.8,226.5,1.68
+"Burns (burn, scald, corrosive injury)",injury,2016,3.9,230.7,1.69
+"Burns (burn, scald, corrosive injury)",injury,2017,4.0,235.5,1.7
+"Burns (burn, scald, corrosive injury)",injury,2018,4.0,242.6,1.65
+"Burns (burn, scald, corrosive injury)",injury,2019,3.8,242.4,1.57
+"Burns (burn, scald, corrosive injury)",injury,2020,3.2,221.5,1.44
+"Burns (burn, scald, corrosive injury)",injury,2021,3.2,227.9,1.4
+"Burns (burn, scald, corrosive injury)",injury,2022,3.1,224.3,1.38
+"Burns (burn, scald, corrosive injury)",injury,2023,3.0,228.7,1.31
+"Burns (burn, scald, corrosive injury)",injury,2024,2.7,212.5,1.27
+"Burns (burn, scald, corrosive injury)",injury,2025,2.5,201.0,1.24
+Dental injury,injury,2002,2.1,258.4,0.81
+Dental injury,injury,2003,2.0,258.1,0.77
+Dental injury,injury,2004,2.1,261.1,0.8
+Dental injury,injury,2005,2.0,262.0,0.76
+Dental injury,injury,2006,2.4,253.6,0.95
+Dental injury,injury,2007,2.3,252.6,0.91
+Dental injury,injury,2008,2.4,243.5,0.99
+Dental injury,injury,2009,2.2,226.8,0.97
+Dental injury,injury,2010,1.9,222.1,0.86
+Dental injury,injury,2011,1.9,214.2,0.89
+Dental injury,injury,2012,1.7,209.6,0.81
+Dental injury,injury,2013,1.5,214.2,0.7
+Dental injury,injury,2014,1.7,223.1,0.76
+Dental injury,injury,2015,1.8,226.5,0.79
+Dental injury,injury,2016,1.9,230.7,0.82
+Dental injury,injury,2017,1.9,235.5,0.81
+Dental injury,injury,2018,1.9,242.6,0.78
+Dental injury,injury,2019,1.9,242.4,0.78
+Dental injury,injury,2020,1.9,221.5,0.86
+Dental injury,injury,2021,1.9,227.9,0.83
+Dental injury,injury,2022,2.0,224.3,0.89
+Dental injury,injury,2023,2.0,228.7,0.87
+Dental injury,injury,2024,2.0,212.5,0.94
+Dental injury,injury,2025,1.9,201.0,0.95
+Concussion,injury,2002,1.2,258.4,0.46
+Concussion,injury,2003,1.2,258.1,0.46
+Concussion,injury,2004,1.3,261.1,0.5
+Concussion,injury,2005,1.3,262.0,0.5
+Concussion,injury,2006,1.2,253.6,0.47
+Concussion,injury,2007,1.2,252.6,0.48
+Concussion,injury,2008,1.2,243.5,0.49
+Concussion,injury,2009,1.1,226.8,0.49
+Concussion,injury,2010,1.1,222.1,0.5
+Concussion,injury,2011,1.1,214.2,0.51
+Concussion,injury,2012,1.0,209.6,0.48
+Concussion,injury,2013,0.9,214.2,0.42
+Concussion,injury,2014,1.1,223.1,0.49
+Concussion,injury,2015,1.5,226.5,0.66
+Concussion,injury,2016,1.5,230.7,0.65
+Concussion,injury,2017,1.6,235.5,0.68
+Concussion,injury,2018,1.9,242.6,0.78
+Concussion,injury,2019,1.8,242.4,0.74
+Concussion,injury,2020,1.8,221.5,0.81
+Concussion,injury,2021,1.9,227.9,0.83
+Concussion,injury,2022,2.1,224.3,0.94
+Concussion,injury,2023,2.2,228.7,0.96
+Concussion,injury,2024,2.2,212.5,1.04
+Concussion,injury,2025,2.3,201.0,1.14
+Hernia,injury,2002,1.0,258.4,0.39
+Hernia,injury,2003,1.0,258.1,0.39
+Hernia,injury,2004,1.0,261.1,0.38
+Hernia,injury,2005,1.0,262.0,0.38
+Hernia,injury,2006,1.0,253.6,0.39
+Hernia,injury,2007,1.0,252.6,0.4
+Hernia,injury,2008,0.8,243.5,0.33
+Hernia,injury,2009,0.7,226.8,0.31
+Hernia,injury,2010,0.6,222.1,0.27
+Hernia,injury,2011,0.5,214.2,0.23
+Hernia,injury,2012,0.3,209.6,0.14
+Hernia,injury,2013,0.5,214.2,0.23
+Hernia,injury,2014,0.5,223.1,0.22
+Hernia,injury,2015,0.5,226.5,0.22
+Hernia,injury,2016,0.5,230.7,0.22
+Hernia,injury,2017,0.3,235.5,0.13
+Hernia,injury,2018,0.3,242.6,0.12
+Hernia,injury,2019,0.2,242.4,0.08
+Hernia,injury,2020,0.2,221.5,0.09
+Hernia,injury,2021,0.2,227.9,0.09
+Hernia,injury,2022,0.2,224.3,0.09
+Hernia,injury,2023,0.2,228.7,0.09
+Hernia,injury,2024,0.2,212.5,0.09
+Hernia,injury,2025,0.1,201.0,0.05
+Amputation,injury,2002,0.4,258.4,0.15
+Amputation,injury,2003,0.5,258.1,0.19
+Amputation,injury,2004,0.6,261.1,0.23
+Amputation,injury,2005,0.5,262.0,0.19
+Amputation,injury,2006,0.5,253.6,0.2
+Amputation,injury,2007,0.4,252.6,0.16
+Amputation,injury,2008,0.4,243.5,0.16
+Amputation,injury,2009,0.4,226.8,0.18
+Amputation,injury,2010,0.3,222.1,0.14
+Amputation,injury,2011,0.4,214.2,0.19
+Amputation,injury,2012,0.3,209.6,0.14
+Amputation,injury,2013,0.3,214.2,0.14
+Amputation,injury,2014,0.3,223.1,0.13
+Amputation,injury,2015,0.4,226.5,0.18
+Amputation,injury,2016,0.3,230.7,0.13
+Amputation,injury,2017,0.3,235.5,0.13
+Amputation,injury,2018,0.3,242.6,0.12
+Amputation,injury,2019,0.3,242.4,0.12
+Amputation,injury,2020,0.3,221.5,0.14
+Amputation,injury,2021,0.3,227.9,0.13
+Amputation,injury,2022,0.3,224.3,0.13
+Amputation,injury,2023,0.3,228.7,0.13
+Amputation,injury,2024,0.3,212.5,0.14
+Amputation,injury,2025,0.2,201.0,0.1
+Trauma-induced hearing loss,injury,2002,0.3,258.4,0.12
+Trauma-induced hearing loss,injury,2003,0.2,258.1,0.08
+Trauma-induced hearing loss,injury,2004,0.3,261.1,0.11
+Trauma-induced hearing loss,injury,2005,0.4,262.0,0.15
+Trauma-induced hearing loss,injury,2006,0.2,253.6,0.08
+Trauma-induced hearing loss,injury,2007,0.4,252.6,0.16
+Trauma-induced hearing loss,injury,2008,0.4,243.5,0.16
+Trauma-induced hearing loss,injury,2009,0.3,226.8,0.13
+Trauma-induced hearing loss,injury,2010,0.3,222.1,0.14
+Trauma-induced hearing loss,injury,2011,0.1,214.2,0.05
+Trauma-induced hearing loss,injury,2012,0.1,209.6,0.05
+Trauma-induced hearing loss,injury,2013,0.2,214.2,0.09
+Trauma-induced hearing loss,injury,2014,0.2,223.1,0.09
+Trauma-induced hearing loss,injury,2015,0.4,226.5,0.18
+Trauma-induced hearing loss,injury,2016,0.5,230.7,0.22
+Trauma-induced hearing loss,injury,2017,0.5,235.5,0.21
+Trauma-induced hearing loss,injury,2018,0.4,242.6,0.16
+Trauma-induced hearing loss,injury,2019,0.5,242.4,0.21
+Trauma-induced hearing loss,injury,2020,0.3,221.5,0.14
+Trauma-induced hearing loss,injury,2021,0.3,227.9,0.13
+Trauma-induced hearing loss,injury,2022,0.2,224.3,0.09
+Trauma-induced hearing loss,injury,2023,0.2,228.7,0.09
+Trauma-induced hearing loss,injury,2024,0.3,212.5,0.14
+Trauma-induced hearing loss,injury,2025,0.3,201.0,0.15
+Inhalation/ingestion (non-gradual),injury,2002,0.2,258.4,0.08
+Inhalation/ingestion (non-gradual),injury,2003,0.2,258.1,0.08
+Inhalation/ingestion (non-gradual),injury,2004,0.2,261.1,0.08
+Inhalation/ingestion (non-gradual),injury,2005,0.3,262.0,0.11
+Inhalation/ingestion (non-gradual),injury,2006,0.3,253.6,0.12
+Inhalation/ingestion (non-gradual),injury,2007,0.3,252.6,0.12
+Inhalation/ingestion (non-gradual),injury,2008,0.3,243.5,0.12
+Inhalation/ingestion (non-gradual),injury,2009,0.2,226.8,0.09
+Inhalation/ingestion (non-gradual),injury,2010,0.3,222.1,0.14
+Inhalation/ingestion (non-gradual),injury,2011,0.2,214.2,0.09
+Inhalation/ingestion (non-gradual),injury,2012,0.2,209.6,0.1
+Inhalation/ingestion (non-gradual),injury,2013,0.2,214.2,0.09
+Inhalation/ingestion (non-gradual),injury,2014,0.3,223.1,0.13
+Inhalation/ingestion (non-gradual),injury,2015,0.3,226.5,0.13
+Inhalation/ingestion (non-gradual),injury,2016,0.4,230.7,0.17
+Inhalation/ingestion (non-gradual),injury,2017,0.3,235.5,0.13
+Inhalation/ingestion (non-gradual),injury,2018,0.4,242.6,0.16
+Inhalation/ingestion (non-gradual),injury,2019,0.4,242.4,0.17
+Inhalation/ingestion (non-gradual),injury,2020,0.3,221.5,0.14
+Inhalation/ingestion (non-gradual),injury,2021,0.3,227.9,0.13
+Inhalation/ingestion (non-gradual),injury,2022,0.3,224.3,0.13
+Inhalation/ingestion (non-gradual),injury,2023,0.3,228.7,0.13
+Inhalation/ingestion (non-gradual),injury,2024,0.3,212.5,0.14
+Inhalation/ingestion (non-gradual),injury,2025,0.3,201.0,0.15
+Industrial deafness,gradual,2002,3.8,258.4,1.47
+Industrial deafness,gradual,2003,4.0,258.1,1.55
+Industrial deafness,gradual,2004,4.6,261.1,1.76
+Industrial deafness,gradual,2005,4.8,262.0,1.83
+Industrial deafness,gradual,2006,5.2,253.6,2.05
+Industrial deafness,gradual,2007,5.8,252.6,2.3
+Industrial deafness,gradual,2008,7.1,243.5,2.92
+Industrial deafness,gradual,2009,7.5,226.8,3.31
+Industrial deafness,gradual,2010,5.3,222.1,2.39
+Industrial deafness,gradual,2011,2.0,214.2,0.93
+Industrial deafness,gradual,2012,1.9,209.6,0.91
+Industrial deafness,gradual,2013,1.8,214.2,0.84
+Industrial deafness,gradual,2014,2.7,223.1,1.21
+Industrial deafness,gradual,2015,3.5,226.5,1.55
+Industrial deafness,gradual,2016,4.1,230.7,1.78
+Industrial deafness,gradual,2017,4.3,235.5,1.83
+Industrial deafness,gradual,2018,4.0,242.6,1.65
+Industrial deafness,gradual,2019,3.7,242.4,1.53
+Industrial deafness,gradual,2020,3.2,221.5,1.44
+Industrial deafness,gradual,2021,2.8,227.9,1.23
+Industrial deafness,gradual,2022,3.8,224.3,1.69
+Industrial deafness,gradual,2023,5.0,228.7,2.19
+Industrial deafness,gradual,2024,4.2,212.5,1.98
+Industrial deafness,gradual,2025,3.7,201.0,1.84
+Pain syndromes,gradual,2002,8.7,258.4,3.37
+Pain syndromes,gradual,2003,8.2,258.1,3.18
+Pain syndromes,gradual,2004,7.7,261.1,2.95
+Pain syndromes,gradual,2005,6.2,262.0,2.37
+Pain syndromes,gradual,2006,5.3,253.6,2.09
+Pain syndromes,gradual,2007,4.7,252.6,1.86
+Pain syndromes,gradual,2008,3.9,243.5,1.6
+Pain syndromes,gradual,2009,2.9,226.8,1.28
+Pain syndromes,gradual,2010,2.4,222.1,1.08
+Pain syndromes,gradual,2011,2.1,214.2,0.98
+Pain syndromes,gradual,2012,1.5,209.6,0.72
+Pain syndromes,gradual,2013,1.7,214.2,0.79
+Pain syndromes,gradual,2014,1.8,223.1,0.81
+Pain syndromes,gradual,2015,1.7,226.5,0.75
+Pain syndromes,gradual,2016,1.7,230.7,0.74
+Pain syndromes,gradual,2017,1.4,235.5,0.59
+Pain syndromes,gradual,2018,1.4,242.6,0.58
+Pain syndromes,gradual,2019,1.3,242.4,0.54
+Pain syndromes,gradual,2020,1.1,221.5,0.5
+Pain syndromes,gradual,2021,1.1,227.9,0.48
+Pain syndromes,gradual,2022,1.1,224.3,0.49
+Pain syndromes,gradual,2023,1.0,228.7,0.44
+Pain syndromes,gradual,2024,0.7,212.5,0.33
+Pain syndromes,gradual,2025,0.5,201.0,0.25
+Local inflammation,gradual,2002,6.0,258.4,2.32
+Local inflammation,gradual,2003,5.7,258.1,2.21
+Local inflammation,gradual,2004,5.1,261.1,1.95
+Local inflammation,gradual,2005,4.9,262.0,1.87
+Local inflammation,gradual,2006,4.6,253.6,1.81
+Local inflammation,gradual,2007,4.1,252.6,1.62
+Local inflammation,gradual,2008,3.4,243.5,1.4
+Local inflammation,gradual,2009,2.7,226.8,1.19
+Local inflammation,gradual,2010,2.3,222.1,1.04
+Local inflammation,gradual,2011,2.0,214.2,0.93
+Local inflammation,gradual,2012,1.1,209.6,0.52
+Local inflammation,gradual,2013,1.3,214.2,0.61
+Local inflammation,gradual,2014,1.5,223.1,0.67
+Local inflammation,gradual,2015,1.7,226.5,0.75
+Local inflammation,gradual,2016,1.5,230.7,0.65
+Local inflammation,gradual,2017,1.4,235.5,0.59
+Local inflammation,gradual,2018,1.4,242.6,0.58
+Local inflammation,gradual,2019,1.4,242.4,0.58
+Local inflammation,gradual,2020,1.5,221.5,0.68
+Local inflammation,gradual,2021,1.5,227.9,0.66
+Local inflammation,gradual,2022,1.1,224.3,0.49
+Local inflammation,gradual,2023,1.2,228.7,0.52
+Local inflammation,gradual,2024,1.0,212.5,0.47
+Local inflammation,gradual,2025,0.8,201.0,0.4
+Compression syndrome,gradual,2002,1.1,258.4,0.43
+Compression syndrome,gradual,2003,1.2,258.1,0.46
+Compression syndrome,gradual,2004,1.1,261.1,0.42
+Compression syndrome,gradual,2005,1.1,262.0,0.42
+Compression syndrome,gradual,2006,1.0,253.6,0.39
+Compression syndrome,gradual,2007,0.9,252.6,0.36
+Compression syndrome,gradual,2008,0.8,243.5,0.33
+Compression syndrome,gradual,2009,0.6,226.8,0.26
+Compression syndrome,gradual,2010,0.4,222.1,0.18
+Compression syndrome,gradual,2011,0.3,214.2,0.14
+Compression syndrome,gradual,2012,0.2,209.6,0.1
+Compression syndrome,gradual,2013,0.2,214.2,0.09
+Compression syndrome,gradual,2014,0.2,223.1,0.09
+Compression syndrome,gradual,2015,0.4,226.5,0.18
+Compression syndrome,gradual,2016,0.4,230.7,0.17
+Compression syndrome,gradual,2017,0.3,235.5,0.13
+Compression syndrome,gradual,2018,0.3,242.6,0.12
+Compression syndrome,gradual,2019,0.3,242.4,0.12
+Compression syndrome,gradual,2020,0.4,221.5,0.18
+Compression syndrome,gradual,2021,0.3,227.9,0.13
+Compression syndrome,gradual,2022,0.5,224.3,0.22
+Compression syndrome,gradual,2023,0.5,228.7,0.22
+Compression syndrome,gradual,2024,0.5,212.5,0.24
+Compression syndrome,gradual,2025,0.4,201.0,0.2
+Occupational disease,gradual,2002,0.6,258.4,0.23
+Occupational disease,gradual,2003,0.7,258.1,0.27
+Occupational disease,gradual,2004,0.7,261.1,0.27
+Occupational disease,gradual,2005,0.7,262.0,0.27
+Occupational disease,gradual,2006,0.6,253.6,0.24
+Occupational disease,gradual,2007,0.5,252.6,0.2
+Occupational disease,gradual,2008,0.6,243.5,0.25
+Occupational disease,gradual,2009,0.4,226.8,0.18
+Occupational disease,gradual,2010,0.3,222.1,0.14
+Occupational disease,gradual,2011,0.3,214.2,0.14
+Occupational disease,gradual,2012,0.1,209.6,0.05
+Occupational disease,gradual,2013,0.2,214.2,0.09
+Occupational disease,gradual,2014,0.2,223.1,0.09
+Occupational disease,gradual,2015,0.3,226.5,0.13
+Occupational disease,gradual,2016,0.3,230.7,0.13
+Occupational disease,gradual,2017,0.3,235.5,0.13
+Occupational disease,gradual,2018,0.3,242.6,0.12
+Occupational disease,gradual,2019,0.3,242.4,0.12
+Occupational disease,gradual,2020,0.4,221.5,0.18
+Occupational disease,gradual,2021,0.3,227.9,0.13
+Occupational disease,gradual,2022,0.3,224.3,0.13
+Occupational disease,gradual,2023,0.3,228.7,0.13
+Occupational disease,gradual,2024,0.2,212.5,0.09
+Occupational disease,gradual,2025,0.2,201.0,0.1
+Other and undefined,other_undefined,2002,7.2,258.4,2.79
+Other and undefined,other_undefined,2003,7.4,258.1,2.87
+Other and undefined,other_undefined,2004,7.5,261.1,2.87
+Other and undefined,other_undefined,2005,7.8,262.0,2.98
+Other and undefined,other_undefined,2006,7.9,253.6,3.12
+Other and undefined,other_undefined,2007,8.0,252.6,3.17
+Other and undefined,other_undefined,2008,7.6,243.5,3.12
+Other and undefined,other_undefined,2009,7.1,226.8,3.13
+Other and undefined,other_undefined,2010,6.9,222.1,3.11
+Other and undefined,other_undefined,2011,7.1,214.2,3.31
+Other and undefined,other_undefined,2012,34.0,209.6,16.22
+Other and undefined,other_undefined,2013,34.7,214.2,16.2
+Other and undefined,other_undefined,2014,36.9,223.1,16.54
+Other and undefined,other_undefined,2015,9.3,226.5,4.11
+Other and undefined,other_undefined,2016,9.8,230.7,4.25
+Other and undefined,other_undefined,2017,10.3,235.5,4.37
+Other and undefined,other_undefined,2018,10.8,242.6,4.45
+Other and undefined,other_undefined,2019,11.3,242.4,4.66
+Other and undefined,other_undefined,2020,10.2,221.5,4.6
+Other and undefined,other_undefined,2021,10.9,227.9,4.78
+Other and undefined,other_undefined,2022,10.3,224.3,4.59
+Other and undefined,other_undefined,2023,11.3,228.7,4.94
+Other and undefined,other_undefined,2024,9.9,212.5,4.66
+Other and undefined,other_undefined,2025,9.1,201.0,4.53

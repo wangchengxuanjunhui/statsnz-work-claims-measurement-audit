@@ -1,0 +1,291 @@
+version_id,target_year,status,release,reported_by,block,label,count,pct,total_count,block_sum,block_minus_total,is_not_specified,is_total
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,Total,Total,57.0,100.0,57.0,57.0,0,0,1
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,sex,Male,51.0,89.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,sex,Female,6.0,11.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,age,15–24,0.0,0.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,age,25–34,0.0,0.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,age,35–44,6.0,11.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,age,45–54,6.0,11.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,age,55–64,15.0,26.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,age,65–74,12.0,21.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,age,75 and over,18.0,32.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,ethnic,European,42.0,74.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,ethnic,Māori,9.0,16.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,ethnic,Pacific peoples,0.0,0.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,ethnic,Asian,3.0,5.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,ethnic,Other(6),0.0,0.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,ethnic,Not specified(7),3.0,5.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Northland,6.0,11.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Auckland,3.0,5.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Waikato,9.0,16.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Bay of Plenty,3.0,5.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Gisborne/Hawke's Bay,3.0,5.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Taranaki,3.0,5.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Manawatū-Whanganui,3.0,5.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Wellington,6.0,11.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Tasman/Nelson/Marlborough/West Coast,3.0,5.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Canterbury,6.0,11.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Otago/Southland,6.0,11.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,region,Other(9) and not specified,6.0,11.0,57.0,57,0.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,"Agriculture, forestry, and fishing",9.0,16.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Mining,0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Manufacturing,3.0,5.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,"Electricity, gas, water, and waste services",0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Construction,6.0,11.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Wholesale trade,0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Retail trade,0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Accommodation and food services,0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,"Transport, postal, and warehousing",3.0,5.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Information media and telecommunications,0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Financial and insurance services,0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,"Rental, hiring, and real estate services",0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,"Professional, scientific, and technical services",0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Administrative and support services,3.0,5.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Public administration and safety,3.0,5.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Education and training,0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Health care and social assistance,0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Arts and recreation services,0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Other services,0.0,0.0,57.0,54,-3.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,industry,Not specified,27.0,47.0,57.0,54,-3.0,1,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,occupation,"Legislators, administrators, and managers",3.0,5.0,57.0,63,6.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,occupation,Professionals,0.0,0.0,57.0,63,6.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,occupation,Technicians and associate professionals,0.0,0.0,57.0,63,6.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,occupation,Clerks,0.0,0.0,57.0,63,6.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,occupation,Service and sales workers,3.0,5.0,57.0,63,6.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,occupation,Agriculture and fishery workers,6.0,11.0,57.0,63,6.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,occupation,Trades workers,6.0,11.0,57.0,63,6.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,occupation,Plant and machine operators and assemblers,6.0,11.0,57.0,63,6.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,occupation,Elementary occupations,3.0,5.0,57.0,63,6.0,0,0
+2025_provisional_2025,2025,provisional,2025,Reported by 20 June 2026,occupation,Not specified,36.0,63.0,57.0,63,6.0,1,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,Total,Total,69.0,100.0,69.0,69.0,0,0,1
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,sex,Male,72.0,104.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,sex,Female,0.0,0.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,age,15–24,0.0,0.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,age,25–34,6.0,9.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,age,35–44,12.0,17.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,age,45–54,3.0,4.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,age,55–64,15.0,22.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,age,65–74,12.0,17.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,age,75 and over,21.0,30.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,ethnic,European,57.0,83.0,69.0,75,6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,ethnic,Māori,9.0,13.0,69.0,75,6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,ethnic,Pacific peoples,3.0,4.0,69.0,75,6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,ethnic,Asian,6.0,9.0,69.0,75,6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,ethnic,Other(6),0.0,0.0,69.0,75,6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,ethnic,Not specified(7),0.0,0.0,69.0,75,6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Northland,9.0,13.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Auckland,6.0,9.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Waikato,9.0,13.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Bay of Plenty,3.0,4.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Gisborne/Hawke's Bay,6.0,9.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Taranaki,3.0,4.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Manawatū-Whanganui,3.0,4.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Wellington,3.0,4.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Tasman/Nelson/Marlborough/West Coast,6.0,9.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Canterbury,9.0,13.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Otago/Southland,9.0,13.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,region,Other(9) and not specified,6.0,9.0,69.0,72,3.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,"Agriculture, forestry, and fishing",6.0,9.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Mining,0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Manufacturing,6.0,9.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,"Electricity, gas, water, and waste services",0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Construction,6.0,9.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Wholesale trade,0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Retail trade,3.0,4.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Accommodation and food services,0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,"Transport, postal, and warehousing",3.0,4.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Information media and telecommunications,0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Financial and insurance services,0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,"Rental, hiring, and real estate services",0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,"Professional, scientific, and technical services",3.0,4.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Administrative and support services,0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Public administration and safety,0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Education and training,0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Health care and social assistance,0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Arts and recreation services,0.0,0.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Other services,3.0,4.0,69.0,63,-6.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,industry,Not specified,33.0,48.0,69.0,63,-6.0,1,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,occupation,"Legislators, administrators, and managers",0.0,0.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,occupation,Professionals,3.0,4.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,occupation,Technicians and associate professionals,0.0,0.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,occupation,Clerks,0.0,0.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,occupation,Service and sales workers,0.0,0.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,occupation,Agriculture and fishery workers,3.0,4.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,occupation,Trades workers,6.0,9.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,occupation,Plant and machine operators and assemblers,3.0,4.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,occupation,Elementary occupations,6.0,9.0,69.0,69,0.0,0,0
+2025_final_2024,2024,final,2025,Reported by 20 June 2026,occupation,Not specified,48.0,70.0,69.0,69,0.0,1,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,Total,Total,84.0,100.0,84.0,84.0,0,0,1
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,sex,Male,78.0,93.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,sex,Female,9.0,11.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,age,15–24,0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,age,25–34,6.0,7.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,age,35–44,9.0,11.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,age,45–54,6.0,7.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,age,55–64,12.0,14.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,age,65–74,18.0,21.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,age,75 and over,27.0,32.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,ethnic,European,54.0,64.0,84.0,81,-3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,ethnic,Māori,12.0,14.0,84.0,81,-3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,ethnic,Pacific peoples,3.0,4.0,84.0,81,-3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,ethnic,Asian,3.0,4.0,84.0,81,-3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,ethnic,Other(6),3.0,4.0,84.0,81,-3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,ethnic,Not specified(7),6.0,7.0,84.0,81,-3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Northland,9.0,11.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Auckland,21.0,25.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Waikato,12.0,14.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Bay of Plenty,6.0,7.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Gisborne/Hawke's Bay,3.0,4.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Taranaki,0.0,0.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Manawatū-Whanganui,3.0,4.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Wellington,3.0,4.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Tasman/Nelson/Marlborough/West Coast,6.0,7.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Canterbury,9.0,11.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Otago/Southland,9.0,11.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,region,Other(9) and not specified,3.0,4.0,84.0,84,0.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,"Agriculture, forestry, and fishing",9.0,11.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Mining,0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Manufacturing,3.0,4.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,"Electricity, gas, water, and waste services",0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Construction,15.0,18.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Wholesale trade,0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Retail trade,0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Accommodation and food services,0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,"Transport, postal, and warehousing",6.0,7.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Information media and telecommunications,0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Financial and insurance services,0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,"Rental, hiring, and real estate services",0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,"Professional, scientific, and technical services",0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Administrative and support services,3.0,4.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Public administration and safety,0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Education and training,3.0,4.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Health care and social assistance,0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Arts and recreation services,0.0,0.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Other services,3.0,4.0,84.0,78,-6.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,industry,Not specified,36.0,43.0,84.0,78,-6.0,1,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,occupation,"Legislators, administrators, and managers",0.0,0.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,occupation,Professionals,3.0,4.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,occupation,Technicians and associate professionals,3.0,4.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,occupation,Clerks,0.0,0.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,occupation,Service and sales workers,0.0,0.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,occupation,Agriculture and fishery workers,9.0,11.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,occupation,Trades workers,12.0,14.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,occupation,Plant and machine operators and assemblers,12.0,14.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,occupation,Elementary occupations,0.0,0.0,84.0,87,3.0,0,0
+2025_final_2023,2023,final,2025,Reported by 20 June 2026,occupation,Not specified,48.0,57.0,84.0,87,3.0,1,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,Total,Total,54.0,100.0,54.0,54.0,0,0,1
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,sex,Male,48.0,89.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,sex,Female,6.0,11.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,age,15–24,3.0,6.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,age,25–34,6.0,11.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,age,35–44,12.0,22.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,age,45–54,9.0,17.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,age,55–64,9.0,17.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,age,65–74,6.0,11.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,age,75 and over,12.0,22.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,ethnic,European,30.0,56.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,ethnic,Māori,12.0,22.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,ethnic,Pacific peoples,3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,ethnic,Asian,3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,ethnic,Other(6),3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,ethnic,Not specified(7),3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Northland,6.0,11.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Auckland,12.0,22.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Waikato,9.0,17.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Bay of Plenty,6.0,11.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Gisborne/Hawke's Bay,3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Taranaki,0.0,0.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Manawatu-Wanganui,3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Wellington,0.0,0.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Tasman/Nelson/Marlborough/West Coast,3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Canterbury,6.0,11.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Otago/Southland,6.0,11.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,region,Other(9) and not specified,0.0,0.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,"Agriculture, forestry, and fishing",9.0,17.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Mining,0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Manufacturing,3.0,6.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,"Electricity, gas, water, and waste services",0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Construction,12.0,22.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Wholesale trade,0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Retail trade,3.0,6.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Accommodation and food services,0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,"Transport, postal, and warehousing",6.0,11.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Information media and telecommunications,0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Financial and insurance services,0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,"Rental, hiring, and real estate services",0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,"Professional, scientific, and technical services",0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Administrative and support services,0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Public administration and safety,3.0,6.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Education and training,0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Health care and social assistance,0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Arts and recreation services,0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Other services,0.0,0.0,54.0,57,3.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,industry,Not specified,21.0,39.0,54.0,57,3.0,1,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,occupation,"Legislators, administrators, and managers",0.0,0.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,occupation,Professionals,3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,occupation,Technicians and associate professionals,3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,occupation,Clerks,0.0,0.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,occupation,Service and sales workers,3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,occupation,Agriculture and fishery workers,6.0,11.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,occupation,Trades workers,3.0,6.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,occupation,Plant and machine operators and assemblers,9.0,17.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,occupation,Elementary occupations,0.0,0.0,54.0,54,0.0,0,0
+2023_provisional_2023,2023,provisional,2023,Reported by 20 June 2024,occupation,Not specified,27.0,50.0,54.0,54,0.0,1,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,Total,Total,81.0,100.0,81.0,81.0,0,0,1
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,sex,Male,75.0,93.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,sex,Female,6.0,7.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,age,15–24,3.0,4.0,81.0,84,3.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,age,25–34,9.0,11.0,81.0,84,3.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,age,35–44,9.0,11.0,81.0,84,3.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,age,45–54,9.0,11.0,81.0,84,3.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,age,55–64,12.0,15.0,81.0,84,3.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,age,65–74,15.0,19.0,81.0,84,3.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,age,75 and over,27.0,33.0,81.0,84,3.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,ethnic,European,63.0,78.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,ethnic,Māori,6.0,7.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,ethnic,Pacific peoples,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,ethnic,Asian,6.0,7.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,ethnic,Other(6),0.0,0.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,ethnic,Not specified(7),3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Northland,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Auckland,21.0,26.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Waikato,12.0,15.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Bay of Plenty,9.0,11.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Gisborne/Hawke's Bay,6.0,7.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Taranaki,0.0,0.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Manawatu-Wanganui,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Wellington,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Tasman/Nelson/Marlborough/West Coast,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Canterbury,9.0,11.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Otago/Southland,9.0,11.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,region,Other(9) and not specified,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,"Agriculture, forestry, and fishing",9.0,11.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Mining,0.0,0.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Manufacturing,6.0,7.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,"Electricity, gas, water, and waste services",3.0,4.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Construction,12.0,15.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Wholesale trade,3.0,4.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Retail trade,0.0,0.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Accommodation and food services,0.0,0.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,"Transport, postal, and warehousing",3.0,4.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Information media and telecommunications,0.0,0.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Financial and insurance services,0.0,0.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,"Rental, hiring, and real estate services",0.0,0.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,"Professional, scientific, and technical services",0.0,0.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Administrative and support services,3.0,4.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Public administration and safety,0.0,0.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Education and training,0.0,0.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Health care and social assistance,3.0,4.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Arts and recreation services,3.0,4.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Other services,3.0,4.0,81.0,87,6.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,industry,Not specified,39.0,48.0,81.0,87,6.0,1,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,occupation,"Legislators, administrators, and managers",3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,occupation,Professionals,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,occupation,Technicians and associate professionals,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,occupation,Clerks,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,occupation,Service and sales workers,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,occupation,Agriculture and fishery workers,6.0,7.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,occupation,Trades workers,12.0,15.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,occupation,Plant and machine operators and assemblers,6.0,7.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,occupation,Elementary occupations,3.0,4.0,81.0,81,0.0,0,0
+2023_final_2022,2022,final,2023,Reported by 20 June 2024,occupation,Not specified,39.0,48.0,81.0,81,0.0,1,0

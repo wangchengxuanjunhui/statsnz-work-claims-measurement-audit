@@ -1,0 +1,349 @@
+[
+  {
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\STROBE_checklist_en_v2.md",
+    "chars": 13083,
+    "level": "PASS",
+    "reason": "无阻断项、无警告项",
+    "ai": {
+      "available": true,
+      "ai_score": 58.7,
+      "risk": "low",
+      "paragraphs": [
+        {
+          "index": 0,
+          "score": 49.7,
+          "len": 45
+        },
+        {
+          "index": 1,
+          "score": 19.5,
+          "len": 266
+        },
+        {
+          "index": 2,
+          "score": 20.0,
+          "len": 359
+        },
+        {
+          "index": 3,
+          "score": 29.0,
+          "len": 272
+        },
+        {
+          "index": 4,
+          "score": 37.7,
+          "len": 349
+        },
+        {
+          "index": 5,
+          "score": 23.0,
+          "len": 64
+        },
+        {
+          "index": 6,
+          "score": 9.0,
+          "len": 270
+        },
+        {
+          "index": 7,
+          "score": 9.0,
+          "len": 362
+        },
+        {
+          "index": 8,
+          "score": 9.0,
+          "len": 346
+        },
+        {
+          "index": 9,
+          "score": 19.0,
+          "len": 293
+        },
+        {
+          "index": 10,
+          "score": 9.0,
+          "len": 278
+        },
+        {
+          "index": 11,
+          "score": 9.0,
+          "len": 391
+        },
+        {
+          "index": 12,
+          "score": 9.0,
+          "len": 395
+        },
+        {
+          "index": 13,
+          "score": 14.0,
+          "len": 198
+        },
+        {
+          "index": 14,
+          "score": 9.0,
+          "len": 442
+        },
+        {
+          "index": 15,
+          "score": 9.0,
+          "len": 285
+        },
+        {
+          "index": 16,
+          "score": 9.5,
+          "len": 455
+        },
+        {
+          "index": 17,
+          "score": 9.0,
+          "len": 269
+        },
+        {
+          "index": 18,
+          "score": 9.0,
+          "len": 332
+        },
+        {
+          "index": 19,
+          "score": 9.0,
+          "len": 418
+        },
+        {
+          "index": 20,
+          "score": 9.0,
+          "len": 412
+        },
+        {
+          "index": 21,
+          "score": 9.0,
+          "len": 329
+        },
+        {
+          "index": 22,
+          "score": 9.0,
+          "len": 294
+        },
+        {
+          "index": 23,
+          "score": 9.5,
+          "len": 364
+        },
+        {
+          "index": 24,
+          "score": 9.0,
+          "len": 323
+        },
+        {
+          "index": 25,
+          "score": 9.0,
+          "len": 405
+        },
+        {
+          "index": 26,
+          "score": 9.0,
+          "len": 321
+        },
+        {
+          "index": 27,
+          "score": 9.0,
+          "len": 393
+        },
+        {
+          "index": 28,
+          "score": 9.0,
+          "len": 289
+        },
+        {
+          "index": 29,
+          "score": 9.0,
+          "len": 289
+        },
+        {
+          "index": 30,
+          "score": 9.0,
+          "len": 284
+        },
+        {
+          "index": 31,
+          "score": 9.0,
+          "len": 334
+        },
+        {
+          "index": 32,
+          "score": 9.0,
+          "len": 338
+        },
+        {
+          "index": 33,
+          "score": 9.0,
+          "len": 258
+        },
+        {
+          "index": 34,
+          "score": 9.0,
+          "len": 381
+        },
+        {
+          "index": 35,
+          "score": 9.0,
+          "len": 236
+        },
+        {
+          "index": 36,
+          "score": 9.0,
+          "len": 302
+        },
+        {
+          "index": 37,
+          "score": 9.0,
+          "len": 404
+        },
+        {
+          "index": 38,
+          "score": 9.0,
+          "len": 234
+        },
+        {
+          "index": 39,
+          "score": 9.0,
+          "len": 271
+        },
+        {
+          "index": 40,
+          "score": 12.2,
+          "len": 10
+        },
+        {
+          "index": 41,
+          "score": 8.7,
+          "len": 26
+        },
+        {
+          "index": 42,
+          "score": 48.3,
+          "len": 125
+        },
+        {
+          "index": 43,
+          "score": 7.3,
+          "len": 22
+        },
+        {
+          "index": 44,
+          "score": 7.3,
+          "len": 22
+        },
+        {
+          "index": 45,
+          "score": 18.0,
+          "len": 36
+        },
+        {
+          "index": 46,
+          "score": 15.2,
+          "len": 203
+        }
+      ]
+    },
+    "findings": [
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "Limitation",
+        "offset": 4820,
+        "end": 4830,
+        "line": 20,
+        "paragraph": 3
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "Limitation",
+        "offset": 6661,
+        "end": 6671,
+        "line": 25,
+        "paragraph": 3
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "Limitation",
+        "offset": 7997,
+        "end": 8007,
+        "line": 29,
+        "paragraph": 3
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "limitation",
+        "offset": 11414,
+        "end": 11424,
+        "line": 40,
+        "paragraph": 3
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "Limitation",
+        "offset": 11441,
+        "end": 11451,
+        "line": 40,
+        "paragraph": 3
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "Limitation",
+        "offset": 11466,
+        "end": 11476,
+        "line": 40,
+        "paragraph": 3
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "limitation",
+        "offset": 11764,
+        "end": 11774,
+        "line": 41,
+        "paragraph": 3
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "Limitation",
+        "offset": 12154,
+        "end": 12164,
+        "line": 42,
+        "paragraph": 3
+      }
+    ],
+    "suppressed": [
+      {
+        "rule": "hedge",
+        "label": "对冲词密度",
+        "count": 1,
+        "per_1000": 0.08,
+        "reason": "未达密度门控（单次/低频不处理）"
+      }
+    ]
+  }
+]

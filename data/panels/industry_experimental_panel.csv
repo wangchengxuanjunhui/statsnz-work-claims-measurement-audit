@@ -1,0 +1,481 @@
+year,industry,claims_k,total_k,share_pct,industry_sum_k,sum_minus_total_k,is_not_specified
+2002,"Agriculture, forestry, and fishing",31.9,258.4,12.35,273.0,14.6,0
+2002,Mining,1.0,258.4,0.39,273.0,14.6,0
+2002,Manufacturing,55.2,258.4,21.36,273.0,14.6,0
+2002,"Electricity, gas, water, and waste services",1.3,258.4,0.5,273.0,14.6,0
+2002,Construction,24.6,258.4,9.52,273.0,14.6,0
+2002,Wholesale trade,8.6,258.4,3.33,273.0,14.6,0
+2002,Retail trade,22.1,258.4,8.55,273.0,14.6,0
+2002,Accommodation and food services,7.2,258.4,2.79,273.0,14.6,0
+2002,"Transport, postal, and warehousing",10.5,258.4,4.06,273.0,14.6,0
+2002,Information media and telecommunications,2.6,258.4,1.01,273.0,14.6,0
+2002,Financial and insurance services,1.1,258.4,0.43,273.0,14.6,0
+2002,"Rental, hiring, and real estate services",10.9,258.4,4.22,273.0,14.6,0
+2002,"Professional, scientific, and technical services",5.1,258.4,1.97,273.0,14.6,0
+2002,Administrative and support services,8.1,258.4,3.13,273.0,14.6,0
+2002,Public administration and safety,11.9,258.4,4.61,273.0,14.6,0
+2002,Education and training,6.1,258.4,2.36,273.0,14.6,0
+2002,Health care and social assistance,7.3,258.4,2.83,273.0,14.6,0
+2002,Arts and recreation services,7.3,258.4,2.83,273.0,14.6,0
+2002,Other services,7.3,258.4,2.83,273.0,14.6,0
+2002,Not specified,42.9,258.4,16.6,273.0,14.6,1
+2003,"Agriculture, forestry, and fishing",29.8,258.1,11.55,270.3,12.2,0
+2003,Mining,1.0,258.1,0.39,270.3,12.2,0
+2003,Manufacturing,54.7,258.1,21.19,270.3,12.2,0
+2003,"Electricity, gas, water, and waste services",1.2,258.1,0.46,270.3,12.2,0
+2003,Construction,27.5,258.1,10.65,270.3,12.2,0
+2003,Wholesale trade,8.1,258.1,3.14,270.3,12.2,0
+2003,Retail trade,22.0,258.1,8.52,270.3,12.2,0
+2003,Accommodation and food services,8.0,258.1,3.1,270.3,12.2,0
+2003,"Transport, postal, and warehousing",10.5,258.1,4.07,270.3,12.2,0
+2003,Information media and telecommunications,1.9,258.1,0.74,270.3,12.2,0
+2003,Financial and insurance services,1.1,258.1,0.43,270.3,12.2,0
+2003,"Rental, hiring, and real estate services",11.2,258.1,4.34,270.3,12.2,0
+2003,"Professional, scientific, and technical services",5.3,258.1,2.05,270.3,12.2,0
+2003,Administrative and support services,8.2,258.1,3.18,270.3,12.2,0
+2003,Public administration and safety,11.2,258.1,4.34,270.3,12.2,0
+2003,Education and training,5.6,258.1,2.17,270.3,12.2,0
+2003,Health care and social assistance,6.2,258.1,2.4,270.3,12.2,0
+2003,Arts and recreation services,6.2,258.1,2.4,270.3,12.2,0
+2003,Other services,6.2,258.1,2.4,270.3,12.2,0
+2003,Not specified,44.4,258.1,17.2,270.3,12.2,1
+2004,"Agriculture, forestry, and fishing",27.2,261.1,10.42,272.8,11.7,0
+2004,Mining,1.0,261.1,0.38,272.8,11.7,0
+2004,Manufacturing,53.0,261.1,20.3,272.8,11.7,0
+2004,"Electricity, gas, water, and waste services",1.3,261.1,0.5,272.8,11.7,0
+2004,Construction,29.0,261.1,11.11,272.8,11.7,0
+2004,Wholesale trade,7.5,261.1,2.87,272.8,11.7,0
+2004,Retail trade,20.9,261.1,8.0,272.8,11.7,0
+2004,Accommodation and food services,7.7,261.1,2.95,272.8,11.7,0
+2004,"Transport, postal, and warehousing",10.8,261.1,4.14,272.8,11.7,0
+2004,Information media and telecommunications,1.7,261.1,0.65,272.8,11.7,0
+2004,Financial and insurance services,1.1,261.1,0.42,272.8,11.7,0
+2004,"Rental, hiring, and real estate services",11.6,261.1,4.44,272.8,11.7,0
+2004,"Professional, scientific, and technical services",4.7,261.1,1.8,272.8,11.7,0
+2004,Administrative and support services,7.7,261.1,2.95,272.8,11.7,0
+2004,Public administration and safety,10.5,261.1,4.02,272.8,11.7,0
+2004,Education and training,6.1,261.1,2.34,272.8,11.7,0
+2004,Health care and social assistance,5.9,261.1,2.26,272.8,11.7,0
+2004,Arts and recreation services,5.9,261.1,2.26,272.8,11.7,0
+2004,Other services,5.9,261.1,2.26,272.8,11.7,0
+2004,Not specified,53.3,261.1,20.41,272.8,11.7,1
+2005,"Agriculture, forestry, and fishing",25.8,262.0,9.85,274.0,12.0,0
+2005,Mining,1.0,262.0,0.38,274.0,12.0,0
+2005,Manufacturing,51.4,262.0,19.62,274.0,12.0,0
+2005,"Electricity, gas, water, and waste services",1.4,262.0,0.53,274.0,12.0,0
+2005,Construction,29.4,262.0,11.22,274.0,12.0,0
+2005,Wholesale trade,7.4,262.0,2.82,274.0,12.0,0
+2005,Retail trade,20.0,262.0,7.63,274.0,12.0,0
+2005,Accommodation and food services,7.4,262.0,2.82,274.0,12.0,0
+2005,"Transport, postal, and warehousing",10.5,262.0,4.01,274.0,12.0,0
+2005,Information media and telecommunications,1.7,262.0,0.65,274.0,12.0,0
+2005,Financial and insurance services,0.9,262.0,0.34,274.0,12.0,0
+2005,"Rental, hiring, and real estate services",12.1,262.0,4.62,274.0,12.0,0
+2005,"Professional, scientific, and technical services",4.8,262.0,1.83,274.0,12.0,0
+2005,Administrative and support services,7.4,262.0,2.82,274.0,12.0,0
+2005,Public administration and safety,10.0,262.0,3.82,274.0,12.0,0
+2005,Education and training,6.5,262.0,2.48,274.0,12.0,0
+2005,Health care and social assistance,6.0,262.0,2.29,274.0,12.0,0
+2005,Arts and recreation services,6.0,262.0,2.29,274.0,12.0,0
+2005,Other services,6.0,262.0,2.29,274.0,12.0,0
+2005,Not specified,58.3,262.0,22.25,274.0,12.0,1
+2006,"Agriculture, forestry, and fishing",24.2,253.6,9.54,265.6,12.0,0
+2006,Mining,0.8,253.6,0.32,265.6,12.0,0
+2006,Manufacturing,49.4,253.6,19.48,265.6,12.0,0
+2006,"Electricity, gas, water, and waste services",1.4,253.6,0.55,265.6,12.0,0
+2006,Construction,30.4,253.6,11.99,265.6,12.0,0
+2006,Wholesale trade,7.4,253.6,2.92,265.6,12.0,0
+2006,Retail trade,19.2,253.6,7.57,265.6,12.0,0
+2006,Accommodation and food services,7.6,253.6,3.0,265.6,12.0,0
+2006,"Transport, postal, and warehousing",10.1,253.6,3.98,265.6,12.0,0
+2006,Information media and telecommunications,1.8,253.6,0.71,265.6,12.0,0
+2006,Financial and insurance services,1.0,253.6,0.39,265.6,12.0,0
+2006,"Rental, hiring, and real estate services",13.5,253.6,5.32,265.6,12.0,0
+2006,"Professional, scientific, and technical services",4.7,253.6,1.85,265.6,12.0,0
+2006,Administrative and support services,7.5,253.6,2.96,265.6,12.0,0
+2006,Public administration and safety,9.9,253.6,3.9,265.6,12.0,0
+2006,Education and training,6.6,253.6,2.6,265.6,12.0,0
+2006,Health care and social assistance,6.0,253.6,2.37,265.6,12.0,0
+2006,Arts and recreation services,6.0,253.6,2.37,265.6,12.0,0
+2006,Other services,6.0,253.6,2.37,265.6,12.0,0
+2006,Not specified,52.1,253.6,20.54,265.6,12.0,1
+2007,"Agriculture, forestry, and fishing",21.8,252.6,8.63,252.7,0.1,0
+2007,Mining,0.7,252.6,0.28,252.7,0.1,0
+2007,Manufacturing,45.8,252.6,18.13,252.7,0.1,0
+2007,"Electricity, gas, water, and waste services",1.4,252.6,0.55,252.7,0.1,0
+2007,Construction,28.9,252.6,11.44,252.7,0.1,0
+2007,Wholesale trade,6.8,252.6,2.69,252.7,0.1,0
+2007,Retail trade,18.5,252.6,7.32,252.7,0.1,0
+2007,Accommodation and food services,7.3,252.6,2.89,252.7,0.1,0
+2007,"Transport, postal, and warehousing",9.9,252.6,3.92,252.7,0.1,0
+2007,Information media and telecommunications,1.7,252.6,0.67,252.7,0.1,0
+2007,Financial and insurance services,1.0,252.6,0.4,252.7,0.1,0
+2007,"Rental, hiring, and real estate services",12.6,252.6,4.99,252.7,0.1,0
+2007,"Professional, scientific, and technical services",4.7,252.6,1.86,252.7,0.1,0
+2007,Administrative and support services,7.0,252.6,2.77,252.7,0.1,0
+2007,Public administration and safety,9.8,252.6,3.88,252.7,0.1,0
+2007,Education and training,6.4,252.6,2.53,252.7,0.1,0
+2007,Health care and social assistance,6.2,252.6,2.45,252.7,0.1,0
+2007,Arts and recreation services,0.0,252.6,0.0,252.7,0.1,0
+2007,Other services,0.0,252.6,0.0,252.7,0.1,0
+2007,Not specified,62.2,252.6,24.62,252.7,0.1,1
+2008,"Agriculture, forestry, and fishing",21.7,243.5,8.91,243.6,0.1,0
+2008,Mining,0.8,243.5,0.33,243.6,0.1,0
+2008,Manufacturing,45.7,243.5,18.77,243.6,0.1,0
+2008,"Electricity, gas, water, and waste services",2.3,243.5,0.94,243.6,0.1,0
+2008,Construction,29.4,243.5,12.07,243.6,0.1,0
+2008,Wholesale trade,7.1,243.5,2.92,243.6,0.1,0
+2008,Retail trade,14.9,243.5,6.12,243.6,0.1,0
+2008,Accommodation and food services,7.7,243.5,3.16,243.6,0.1,0
+2008,"Transport, postal, and warehousing",10.8,243.5,4.44,243.6,0.1,0
+2008,Information media and telecommunications,1.5,243.5,0.62,243.6,0.1,0
+2008,Financial and insurance services,1.1,243.5,0.45,243.6,0.1,0
+2008,"Rental, hiring, and real estate services",5.2,243.5,2.14,243.6,0.1,0
+2008,"Professional, scientific, and technical services",4.5,243.5,1.85,243.6,0.1,0
+2008,Administrative and support services,4.1,243.5,1.68,243.6,0.1,0
+2008,Public administration and safety,8.7,243.5,3.57,243.6,0.1,0
+2008,Education and training,7.8,243.5,3.2,243.6,0.1,0
+2008,Health care and social assistance,9.5,243.5,3.9,243.6,0.1,0
+2008,Arts and recreation services,4.9,243.5,2.01,243.6,0.1,0
+2008,Other services,5.0,243.5,2.05,243.6,0.1,0
+2008,Not specified,50.9,243.5,20.9,243.6,0.1,1
+2009,"Agriculture, forestry, and fishing",23.8,226.8,10.49,226.7,-0.1,0
+2009,Mining,0.8,226.8,0.35,226.7,-0.1,0
+2009,Manufacturing,39.1,226.8,17.24,226.7,-0.1,0
+2009,"Electricity, gas, water, and waste services",2.5,226.8,1.1,226.7,-0.1,0
+2009,Construction,28.9,226.8,12.74,226.7,-0.1,0
+2009,Wholesale trade,7.1,226.8,3.13,226.7,-0.1,0
+2009,Retail trade,14.2,226.8,6.26,226.7,-0.1,0
+2009,Accommodation and food services,8.2,226.8,3.62,226.7,-0.1,0
+2009,"Transport, postal, and warehousing",10.3,226.8,4.54,226.7,-0.1,0
+2009,Information media and telecommunications,1.5,226.8,0.66,226.7,-0.1,0
+2009,Financial and insurance services,1.0,226.8,0.44,226.7,-0.1,0
+2009,"Rental, hiring, and real estate services",3.0,226.8,1.32,226.7,-0.1,0
+2009,"Professional, scientific, and technical services",4.3,226.8,1.9,226.7,-0.1,0
+2009,Administrative and support services,3.1,226.8,1.37,226.7,-0.1,0
+2009,Public administration and safety,8.3,226.8,3.66,226.7,-0.1,0
+2009,Education and training,9.1,226.8,4.01,226.7,-0.1,0
+2009,Health care and social assistance,10.8,226.8,4.76,226.7,-0.1,0
+2009,Arts and recreation services,6.9,226.8,3.04,226.7,-0.1,0
+2009,Other services,7.1,226.8,3.13,226.7,-0.1,0
+2009,Not specified,36.7,226.8,16.18,226.7,-0.1,1
+2010,"Agriculture, forestry, and fishing",24.2,222.1,10.9,222.1,0.0,0
+2010,Mining,0.7,222.1,0.32,222.1,0.0,0
+2010,Manufacturing,37.1,222.1,16.7,222.1,0.0,0
+2010,"Electricity, gas, water, and waste services",2.4,222.1,1.08,222.1,0.0,0
+2010,Construction,28.4,222.1,12.79,222.1,0.0,0
+2010,Wholesale trade,7.0,222.1,3.15,222.1,0.0,0
+2010,Retail trade,13.8,222.1,6.21,222.1,0.0,0
+2010,Accommodation and food services,8.3,222.1,3.74,222.1,0.0,0
+2010,"Transport, postal, and warehousing",10.1,222.1,4.55,222.1,0.0,0
+2010,Information media and telecommunications,1.3,222.1,0.59,222.1,0.0,0
+2010,Financial and insurance services,1.0,222.1,0.45,222.1,0.0,0
+2010,"Rental, hiring, and real estate services",3.1,222.1,1.4,222.1,0.0,0
+2010,"Professional, scientific, and technical services",4.5,222.1,2.03,222.1,0.0,0
+2010,Administrative and support services,3.1,222.1,1.4,222.1,0.0,0
+2010,Public administration and safety,8.0,222.1,3.6,222.1,0.0,0
+2010,Education and training,8.7,222.1,3.92,222.1,0.0,0
+2010,Health care and social assistance,11.0,222.1,4.95,222.1,0.0,0
+2010,Arts and recreation services,6.9,222.1,3.11,222.1,0.0,0
+2010,Other services,7.2,222.1,3.24,222.1,0.0,0
+2010,Not specified,35.3,222.1,15.89,222.1,0.0,1
+2011,"Agriculture, forestry, and fishing",23.2,214.2,10.83,214.1,-0.1,0
+2011,Mining,0.7,214.2,0.33,214.1,-0.1,0
+2011,Manufacturing,35.4,214.2,16.53,214.1,-0.1,0
+2011,"Electricity, gas, water, and waste services",2.4,214.2,1.12,214.1,-0.1,0
+2011,Construction,26.4,214.2,12.32,214.1,-0.1,0
+2011,Wholesale trade,7.1,214.2,3.31,214.1,-0.1,0
+2011,Retail trade,13.3,214.2,6.21,214.1,-0.1,0
+2011,Accommodation and food services,8.2,214.2,3.83,214.1,-0.1,0
+2011,"Transport, postal, and warehousing",9.7,214.2,4.53,214.1,-0.1,0
+2011,Information media and telecommunications,1.1,214.2,0.51,214.1,-0.1,0
+2011,Financial and insurance services,1.1,214.2,0.51,214.1,-0.1,0
+2011,"Rental, hiring, and real estate services",3.1,214.2,1.45,214.1,-0.1,0
+2011,"Professional, scientific, and technical services",4.7,214.2,2.19,214.1,-0.1,0
+2011,Administrative and support services,3.2,214.2,1.49,214.1,-0.1,0
+2011,Public administration and safety,8.0,214.2,3.73,214.1,-0.1,0
+2011,Education and training,9.5,214.2,4.44,214.1,-0.1,0
+2011,Health care and social assistance,11.3,214.2,5.28,214.1,-0.1,0
+2011,Arts and recreation services,6.6,214.2,3.08,214.1,-0.1,0
+2011,Other services,7.1,214.2,3.31,214.1,-0.1,0
+2011,Not specified,32.0,214.2,14.94,214.1,-0.1,1
+2012,"Agriculture, forestry, and fishing",26.4,209.6,12.6,209.6,0.0,0
+2012,Mining,0.7,209.6,0.33,209.6,0.0,0
+2012,Manufacturing,36.2,209.6,17.27,209.6,0.0,0
+2012,"Electricity, gas, water, and waste services",2.3,209.6,1.1,209.6,0.0,0
+2012,Construction,28.4,209.6,13.55,209.6,0.0,0
+2012,Wholesale trade,7.3,209.6,3.48,209.6,0.0,0
+2012,Retail trade,13.9,209.6,6.63,209.6,0.0,0
+2012,Accommodation and food services,9.1,209.6,4.34,209.6,0.0,0
+2012,"Transport, postal, and warehousing",10.1,209.6,4.82,209.6,0.0,0
+2012,Information media and telecommunications,0.8,209.6,0.38,209.6,0.0,0
+2012,Financial and insurance services,1.1,209.6,0.52,209.6,0.0,0
+2012,"Rental, hiring, and real estate services",3.4,209.6,1.62,209.6,0.0,0
+2012,"Professional, scientific, and technical services",5.1,209.6,2.43,209.6,0.0,0
+2012,Administrative and support services,3.3,209.6,1.57,209.6,0.0,0
+2012,Public administration and safety,7.7,209.6,3.67,209.6,0.0,0
+2012,Education and training,10.0,209.6,4.77,209.6,0.0,0
+2012,Health care and social assistance,11.8,209.6,5.63,209.6,0.0,0
+2012,Arts and recreation services,7.2,209.6,3.44,209.6,0.0,0
+2012,Other services,7.6,209.6,3.63,209.6,0.0,0
+2012,Not specified,17.2,209.6,8.21,209.6,0.0,1
+2013,"Agriculture, forestry, and fishing",26.1,214.2,12.18,214.2,0.0,0
+2013,Mining,0.6,214.2,0.28,214.2,0.0,0
+2013,Manufacturing,36.1,214.2,16.85,214.2,0.0,0
+2013,"Electricity, gas, water, and waste services",2.4,214.2,1.12,214.2,0.0,0
+2013,Construction,30.5,214.2,14.24,214.2,0.0,0
+2013,Wholesale trade,7.4,214.2,3.45,214.2,0.0,0
+2013,Retail trade,14.0,214.2,6.54,214.2,0.0,0
+2013,Accommodation and food services,9.3,214.2,4.34,214.2,0.0,0
+2013,"Transport, postal, and warehousing",10.5,214.2,4.9,214.2,0.0,0
+2013,Information media and telecommunications,0.7,214.2,0.33,214.2,0.0,0
+2013,Financial and insurance services,1.2,214.2,0.56,214.2,0.0,0
+2013,"Rental, hiring, and real estate services",3.6,214.2,1.68,214.2,0.0,0
+2013,"Professional, scientific, and technical services",5.2,214.2,2.43,214.2,0.0,0
+2013,Administrative and support services,3.4,214.2,1.59,214.2,0.0,0
+2013,Public administration and safety,7.6,214.2,3.55,214.2,0.0,0
+2013,Education and training,9.8,214.2,4.58,214.2,0.0,0
+2013,Health care and social assistance,12.2,214.2,5.7,214.2,0.0,0
+2013,Arts and recreation services,7.4,214.2,3.45,214.2,0.0,0
+2013,Other services,7.7,214.2,3.59,214.2,0.0,0
+2013,Not specified,18.5,214.2,8.64,214.2,0.0,1
+2014,"Agriculture, forestry, and fishing",26.0,223.1,11.65,222.8,-0.3,0
+2014,Mining,0.6,223.1,0.27,222.8,-0.3,0
+2014,Manufacturing,37.4,223.1,16.76,222.8,-0.3,0
+2014,"Electricity, gas, water, and waste services",2.4,223.1,1.08,222.8,-0.3,0
+2014,Construction,32.6,223.1,14.61,222.8,-0.3,0
+2014,Wholesale trade,7.7,223.1,3.45,222.8,-0.3,0
+2014,Retail trade,14.2,223.1,6.36,222.8,-0.3,0
+2014,Accommodation and food services,9.6,223.1,4.3,222.8,-0.3,0
+2014,"Transport, postal, and warehousing",11.0,223.1,4.93,222.8,-0.3,0
+2014,Information media and telecommunications,0.6,223.1,0.27,222.8,-0.3,0
+2014,Financial and insurance services,1.1,223.1,0.49,222.8,-0.3,0
+2014,"Rental, hiring, and real estate services",3.5,223.1,1.57,222.8,-0.3,0
+2014,"Professional, scientific, and technical services",5.4,223.1,2.42,222.8,-0.3,0
+2014,Administrative and support services,3.3,223.1,1.48,222.8,-0.3,0
+2014,Public administration and safety,7.7,223.1,3.45,222.8,-0.3,0
+2014,Education and training,9.9,223.1,4.44,222.8,-0.3,0
+2014,Health care and social assistance,12.5,223.1,5.6,222.8,-0.3,0
+2014,Arts and recreation services,7.0,223.1,3.14,222.8,-0.3,0
+2014,Other services,7.9,223.1,3.54,222.8,-0.3,0
+2014,Not specified,22.4,223.1,10.04,222.8,-0.3,1
+2015,"Agriculture, forestry, and fishing",26.0,226.5,11.48,226.6,0.1,0
+2015,Mining,0.5,226.5,0.22,226.6,0.1,0
+2015,Manufacturing,37.2,226.5,16.42,226.6,0.1,0
+2015,"Electricity, gas, water, and waste services",2.5,226.5,1.1,226.6,0.1,0
+2015,Construction,34.5,226.5,15.23,226.6,0.1,0
+2015,Wholesale trade,7.8,226.5,3.44,226.6,0.1,0
+2015,Retail trade,14.7,226.5,6.49,226.6,0.1,0
+2015,Accommodation and food services,9.9,226.5,4.37,226.6,0.1,0
+2015,"Transport, postal, and warehousing",11.2,226.5,4.94,226.6,0.1,0
+2015,Information media and telecommunications,0.6,226.5,0.26,226.6,0.1,0
+2015,Financial and insurance services,1.1,226.5,0.49,226.6,0.1,0
+2015,"Rental, hiring, and real estate services",3.6,226.5,1.59,226.6,0.1,0
+2015,"Professional, scientific, and technical services",5.4,226.5,2.38,226.6,0.1,0
+2015,Administrative and support services,3.4,226.5,1.5,226.6,0.1,0
+2015,Public administration and safety,7.7,226.5,3.4,226.6,0.1,0
+2015,Education and training,10.2,226.5,4.5,226.6,0.1,0
+2015,Health care and social assistance,13.0,226.5,5.74,226.6,0.1,0
+2015,Arts and recreation services,7.3,226.5,3.22,226.6,0.1,0
+2015,Other services,8.0,226.5,3.53,226.6,0.1,0
+2015,Not specified,22.0,226.5,9.71,226.6,0.1,1
+2016,"Agriculture, forestry, and fishing",25.1,230.7,10.88,230.6,-0.1,0
+2016,Mining,0.5,230.7,0.22,230.6,-0.1,0
+2016,Manufacturing,37.3,230.7,16.17,230.6,-0.1,0
+2016,"Electricity, gas, water, and waste services",2.7,230.7,1.17,230.6,-0.1,0
+2016,Construction,35.3,230.7,15.3,230.6,-0.1,0
+2016,Wholesale trade,7.6,230.7,3.29,230.6,-0.1,0
+2016,Retail trade,14.5,230.7,6.29,230.6,-0.1,0
+2016,Accommodation and food services,10.2,230.7,4.42,230.6,-0.1,0
+2016,"Transport, postal, and warehousing",11.4,230.7,4.94,230.6,-0.1,0
+2016,Information media and telecommunications,0.6,230.7,0.26,230.6,-0.1,0
+2016,Financial and insurance services,1.0,230.7,0.43,230.6,-0.1,0
+2016,"Rental, hiring, and real estate services",3.7,230.7,1.6,230.6,-0.1,0
+2016,"Professional, scientific, and technical services",5.2,230.7,2.25,230.6,-0.1,0
+2016,Administrative and support services,3.3,230.7,1.43,230.6,-0.1,0
+2016,Public administration and safety,8.3,230.7,3.6,230.6,-0.1,0
+2016,Education and training,10.8,230.7,4.68,230.6,-0.1,0
+2016,Health care and social assistance,13.4,230.7,5.81,230.6,-0.1,0
+2016,Arts and recreation services,7.2,230.7,3.12,230.6,-0.1,0
+2016,Other services,7.9,230.7,3.42,230.6,-0.1,0
+2016,Not specified,24.6,230.7,10.66,230.6,-0.1,1
+2017,"Agriculture, forestry, and fishing",26.1,235.5,11.08,235.6,0.1,0
+2017,Mining,0.5,235.5,0.21,235.6,0.1,0
+2017,Manufacturing,37.6,235.5,15.97,235.6,0.1,0
+2017,"Electricity, gas, water, and waste services",2.8,235.5,1.19,235.6,0.1,0
+2017,Construction,37.7,235.5,16.01,235.6,0.1,0
+2017,Wholesale trade,7.4,235.5,3.14,235.6,0.1,0
+2017,Retail trade,14.7,235.5,6.24,235.6,0.1,0
+2017,Accommodation and food services,10.4,235.5,4.42,235.6,0.1,0
+2017,"Transport, postal, and warehousing",11.8,235.5,5.01,235.6,0.1,0
+2017,Information media and telecommunications,0.7,235.5,0.3,235.6,0.1,0
+2017,Financial and insurance services,1.1,235.5,0.47,235.6,0.1,0
+2017,"Rental, hiring, and real estate services",3.8,235.5,1.61,235.6,0.1,0
+2017,"Professional, scientific, and technical services",5.3,235.5,2.25,235.6,0.1,0
+2017,Administrative and support services,3.7,235.5,1.57,235.6,0.1,0
+2017,Public administration and safety,8.2,235.5,3.48,235.6,0.1,0
+2017,Education and training,10.6,235.5,4.5,235.6,0.1,0
+2017,Health care and social assistance,13.8,235.5,5.86,235.6,0.1,0
+2017,Arts and recreation services,7.3,235.5,3.1,235.6,0.1,0
+2017,Other services,8.1,235.5,3.44,235.6,0.1,0
+2017,Not specified,24.0,235.5,10.19,235.6,0.1,1
+2018,"Agriculture, forestry, and fishing",25.9,242.6,10.68,242.4,-0.2,0
+2018,Mining,0.5,242.6,0.21,242.4,-0.2,0
+2018,Manufacturing,38.1,242.6,15.7,242.4,-0.2,0
+2018,"Electricity, gas, water, and waste services",2.9,242.6,1.2,242.4,-0.2,0
+2018,Construction,38.2,242.6,15.75,242.4,-0.2,0
+2018,Wholesale trade,7.7,242.6,3.17,242.4,-0.2,0
+2018,Retail trade,14.8,242.6,6.1,242.4,-0.2,0
+2018,Accommodation and food services,10.7,242.6,4.41,242.4,-0.2,0
+2018,"Transport, postal, and warehousing",12.5,242.6,5.15,242.4,-0.2,0
+2018,Information media and telecommunications,0.6,242.6,0.25,242.4,-0.2,0
+2018,Financial and insurance services,1.0,242.6,0.41,242.4,-0.2,0
+2018,"Rental, hiring, and real estate services",4.1,242.6,1.69,242.4,-0.2,0
+2018,"Professional, scientific, and technical services",5.4,242.6,2.23,242.4,-0.2,0
+2018,Administrative and support services,3.8,242.6,1.57,242.4,-0.2,0
+2018,Public administration and safety,8.7,242.6,3.59,242.4,-0.2,0
+2018,Education and training,10.5,242.6,4.33,242.4,-0.2,0
+2018,Health care and social assistance,14.1,242.6,5.81,242.4,-0.2,0
+2018,Arts and recreation services,6.8,242.6,2.8,242.4,-0.2,0
+2018,Other services,8.4,242.6,3.46,242.4,-0.2,0
+2018,Not specified,27.7,242.6,11.42,242.4,-0.2,1
+2019,"Agriculture, forestry, and fishing",25.1,242.4,10.35,242.5,0.1,0
+2019,Mining,0.5,242.4,0.21,242.5,0.1,0
+2019,Manufacturing,37.9,242.4,15.64,242.5,0.1,0
+2019,"Electricity, gas, water, and waste services",4.5,242.4,1.86,242.5,0.1,0
+2019,Construction,37.4,242.4,15.43,242.5,0.1,0
+2019,Wholesale trade,7.4,242.4,3.05,242.5,0.1,0
+2019,Retail trade,14.5,242.4,5.98,242.5,0.1,0
+2019,Accommodation and food services,10.2,242.4,4.21,242.5,0.1,0
+2019,"Transport, postal, and warehousing",12.0,242.4,4.95,242.5,0.1,0
+2019,Information media and telecommunications,0.7,242.4,0.29,242.5,0.1,0
+2019,Financial and insurance services,1.1,242.4,0.45,242.5,0.1,0
+2019,"Rental, hiring, and real estate services",4.2,242.4,1.73,242.5,0.1,0
+2019,"Professional, scientific, and technical services",5.3,242.4,2.19,242.5,0.1,0
+2019,Administrative and support services,3.9,242.4,1.61,242.5,0.1,0
+2019,Public administration and safety,8.9,242.4,3.67,242.5,0.1,0
+2019,Education and training,10.9,242.4,4.5,242.5,0.1,0
+2019,Health care and social assistance,14.5,242.4,5.98,242.5,0.1,0
+2019,Arts and recreation services,6.9,242.4,2.85,242.5,0.1,0
+2019,Other services,8.0,242.4,3.3,242.5,0.1,0
+2019,Not specified,28.6,242.4,11.8,242.5,0.1,1
+2020,"Agriculture, forestry, and fishing",27.0,221.5,12.19,221.3,-0.2,0
+2020,Mining,0.5,221.5,0.23,221.3,-0.2,0
+2020,Manufacturing,35.4,221.5,15.98,221.3,-0.2,0
+2020,"Electricity, gas, water, and waste services",3.0,221.5,1.35,221.3,-0.2,0
+2020,Construction,36.5,221.5,16.48,221.3,-0.2,0
+2020,Wholesale trade,6.8,221.5,3.07,221.3,-0.2,0
+2020,Retail trade,14.6,221.5,6.59,221.3,-0.2,0
+2020,Accommodation and food services,9.0,221.5,4.06,221.3,-0.2,0
+2020,"Transport, postal, and warehousing",10.7,221.5,4.83,221.3,-0.2,0
+2020,Information media and telecommunications,0.6,221.5,0.27,221.3,-0.2,0
+2020,Financial and insurance services,0.8,221.5,0.36,221.3,-0.2,0
+2020,"Rental, hiring, and real estate services",3.7,221.5,1.67,221.3,-0.2,0
+2020,"Professional, scientific, and technical services",5.1,221.5,2.3,221.3,-0.2,0
+2020,Administrative and support services,3.7,221.5,1.67,221.3,-0.2,0
+2020,Public administration and safety,7.9,221.5,3.57,221.3,-0.2,0
+2020,Education and training,9.5,221.5,4.29,221.3,-0.2,0
+2020,Health care and social assistance,15.1,221.5,6.82,221.3,-0.2,0
+2020,Arts and recreation services,5.8,221.5,2.62,221.3,-0.2,0
+2020,Other services,7.4,221.5,3.34,221.3,-0.2,0
+2020,Not specified,18.2,221.5,8.22,221.3,-0.2,1
+2021,"Agriculture, forestry, and fishing",25.7,227.9,11.28,228.0,0.1,0
+2021,Mining,0.5,227.9,0.22,228.0,0.1,0
+2021,Manufacturing,38.0,227.9,16.67,228.0,0.1,0
+2021,"Electricity, gas, water, and waste services",2.9,227.9,1.27,228.0,0.1,0
+2021,Construction,38.9,227.9,17.07,228.0,0.1,0
+2021,Wholesale trade,7.3,227.9,3.2,228.0,0.1,0
+2021,Retail trade,14.8,227.9,6.49,228.0,0.1,0
+2021,Accommodation and food services,9.4,227.9,4.12,228.0,0.1,0
+2021,"Transport, postal, and warehousing",10.8,227.9,4.74,228.0,0.1,0
+2021,Information media and telecommunications,0.6,227.9,0.26,228.0,0.1,0
+2021,Financial and insurance services,0.7,227.9,0.31,228.0,0.1,0
+2021,"Rental, hiring, and real estate services",3.6,227.9,1.58,228.0,0.1,0
+2021,"Professional, scientific, and technical services",5.1,227.9,2.24,228.0,0.1,0
+2021,Administrative and support services,3.7,227.9,1.62,228.0,0.1,0
+2021,Public administration and safety,7.0,227.9,3.07,228.0,0.1,0
+2021,Education and training,9.3,227.9,4.08,228.0,0.1,0
+2021,Health care and social assistance,15.7,227.9,6.89,228.0,0.1,0
+2021,Arts and recreation services,5.9,227.9,2.59,228.0,0.1,0
+2021,Other services,8.5,227.9,3.73,228.0,0.1,0
+2021,Not specified,19.6,227.9,8.6,228.0,0.1,1
+2022,"Agriculture, forestry, and fishing",22.8,224.3,10.16,224.4,0.1,0
+2022,Mining,0.5,224.3,0.22,224.4,0.1,0
+2022,Manufacturing,32.8,224.3,14.62,224.4,0.1,0
+2022,"Electricity, gas, water, and waste services",1.8,224.3,0.8,224.4,0.1,0
+2022,Construction,37.7,224.3,16.81,224.4,0.1,0
+2022,Wholesale trade,7.8,224.3,3.48,224.4,0.1,0
+2022,Retail trade,13.8,224.3,6.15,224.4,0.1,0
+2022,Accommodation and food services,9.1,224.3,4.06,224.4,0.1,0
+2022,"Transport, postal, and warehousing",10.6,224.3,4.73,224.4,0.1,0
+2022,Information media and telecommunications,0.7,224.3,0.31,224.4,0.1,0
+2022,Financial and insurance services,0.6,224.3,0.27,224.4,0.1,0
+2022,"Rental, hiring, and real estate services",3.4,224.3,1.52,224.4,0.1,0
+2022,"Professional, scientific, and technical services",4.8,224.3,2.14,224.4,0.1,0
+2022,Administrative and support services,9.6,224.3,4.28,224.4,0.1,0
+2022,Public administration and safety,6.6,224.3,2.94,224.4,0.1,0
+2022,Education and training,8.7,224.3,3.88,224.4,0.1,0
+2022,Health care and social assistance,15.9,224.3,7.09,224.4,0.1,0
+2022,Arts and recreation services,5.0,224.3,2.23,224.4,0.1,0
+2022,Other services,7.1,224.3,3.17,224.4,0.1,0
+2022,Not specified,25.1,224.3,11.19,224.4,0.1,1
+2023,"Agriculture, forestry, and fishing",21.9,228.7,9.58,228.6,-0.1,0
+2023,Mining,0.5,228.7,0.22,228.6,-0.1,0
+2023,Manufacturing,32.9,228.7,14.39,228.6,-0.1,0
+2023,"Electricity, gas, water, and waste services",1.9,228.7,0.83,228.6,-0.1,0
+2023,Construction,36.9,228.7,16.13,228.6,-0.1,0
+2023,Wholesale trade,7.5,228.7,3.28,228.6,-0.1,0
+2023,Retail trade,13.6,228.7,5.95,228.6,-0.1,0
+2023,Accommodation and food services,9.1,228.7,3.98,228.6,-0.1,0
+2023,"Transport, postal, and warehousing",10.5,228.7,4.59,228.6,-0.1,0
+2023,Information media and telecommunications,0.8,228.7,0.35,228.6,-0.1,0
+2023,Financial and insurance services,0.7,228.7,0.31,228.6,-0.1,0
+2023,"Rental, hiring, and real estate services",3.3,228.7,1.44,228.6,-0.1,0
+2023,"Professional, scientific, and technical services",4.9,228.7,2.14,228.6,-0.1,0
+2023,Administrative and support services,9.3,228.7,4.07,228.6,-0.1,0
+2023,Public administration and safety,7.9,228.7,3.45,228.6,-0.1,0
+2023,Education and training,9.3,228.7,4.07,228.6,-0.1,0
+2023,Health care and social assistance,16.4,228.7,7.17,228.6,-0.1,0
+2023,Arts and recreation services,5.9,228.7,2.58,228.6,-0.1,0
+2023,Other services,6.9,228.7,3.02,228.6,-0.1,0
+2023,Not specified,28.4,228.7,12.42,228.6,-0.1,1
+2024,"Agriculture, forestry, and fishing",19.4,212.5,9.13,212.5,0.0,0
+2024,Mining,0.5,212.5,0.24,212.5,0.0,0
+2024,Manufacturing,28.6,212.5,13.46,212.5,0.0,0
+2024,"Electricity, gas, water, and waste services",1.8,212.5,0.85,212.5,0.0,0
+2024,Construction,31.7,212.5,14.92,212.5,0.0,0
+2024,Wholesale trade,7.1,212.5,3.34,212.5,0.0,0
+2024,Retail trade,12.5,212.5,5.88,212.5,0.0,0
+2024,Accommodation and food services,7.5,212.5,3.53,212.5,0.0,0
+2024,"Transport, postal, and warehousing",9.7,212.5,4.56,212.5,0.0,0
+2024,Information media and telecommunications,0.8,212.5,0.38,212.5,0.0,0
+2024,Financial and insurance services,0.8,212.5,0.38,212.5,0.0,0
+2024,"Rental, hiring, and real estate services",3.1,212.5,1.46,212.5,0.0,0
+2024,"Professional, scientific, and technical services",4.5,212.5,2.12,212.5,0.0,0
+2024,Administrative and support services,8.0,212.5,3.76,212.5,0.0,0
+2024,Public administration and safety,7.8,212.5,3.67,212.5,0.0,0
+2024,Education and training,9.4,212.5,4.42,212.5,0.0,0
+2024,Health care and social assistance,16.0,212.5,7.53,212.5,0.0,0
+2024,Arts and recreation services,6.0,212.5,2.82,212.5,0.0,0
+2024,Other services,6.2,212.5,2.92,212.5,0.0,0
+2024,Not specified,31.1,212.5,14.64,212.5,0.0,1
+2025,"Agriculture, forestry, and fishing",18.3,201.0,9.1,201.1,0.1,0
+2025,Mining,0.5,201.0,0.25,201.1,0.1,0
+2025,Manufacturing,26.2,201.0,13.03,201.1,0.1,0
+2025,"Electricity, gas, water, and waste services",1.7,201.0,0.85,201.1,0.1,0
+2025,Construction,29.3,201.0,14.58,201.1,0.1,0
+2025,Wholesale trade,6.9,201.0,3.43,201.1,0.1,0
+2025,Retail trade,12.0,201.0,5.97,201.1,0.1,0
+2025,Accommodation and food services,7.1,201.0,3.53,201.1,0.1,0
+2025,"Transport, postal, and warehousing",9.2,201.0,4.58,201.1,0.1,0
+2025,Information media and telecommunications,0.6,201.0,0.3,201.1,0.1,0
+2025,Financial and insurance services,0.8,201.0,0.4,201.1,0.1,0
+2025,"Rental, hiring, and real estate services",2.9,201.0,1.44,201.1,0.1,0
+2025,"Professional, scientific, and technical services",4.3,201.0,2.14,201.1,0.1,0
+2025,Administrative and support services,7.1,201.0,3.53,201.1,0.1,0
+2025,Public administration and safety,7.3,201.0,3.63,201.1,0.1,0
+2025,Education and training,9.5,201.0,4.73,201.1,0.1,0
+2025,Health care and social assistance,16.2,201.0,8.06,201.1,0.1,0
+2025,Arts and recreation services,6.1,201.0,3.03,201.1,0.1,0
+2025,Other services,5.9,201.0,2.94,201.1,0.1,0
+2025,Not specified,29.2,201.0,14.53,201.1,0.1,1

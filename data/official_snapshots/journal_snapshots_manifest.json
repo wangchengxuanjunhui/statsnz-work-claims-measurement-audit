@@ -1,0 +1,25 @@
+{
+ "fetched_at": "2026-12-27T21:03:47",
+ "items": [
+  {
+   "file": "shaw_aims_scope_snapshot.md",
+   "bytes": 1576,
+   "sha256": "b5b2b93faea6f20d949297c6f0c8bfe77d699447bb9643f32c03d852b38266cd"
+  },
+  {
+   "file": "shaw_guide_snapshot.md",
+   "bytes": 1504,
+   "sha256": "06d36c88e50b4f4f8b5ae3cc72df939eb2ce22bad9e469877785ade476c4cd28"
+  },
+  {
+   "file": "aweh_about_snapshot.md",
+   "bytes": 1242,
+   "sha256": "56361cf244c938a3f7d5208dd412720337ec0fd5b786058264c9d93ce71c142b"
+  },
+  {
+   "file": "ijomeh_about_snapshot.md",
+   "bytes": 2151,
+   "sha256": "5de4f463051858aa91f48657b20493cb25c0192fc1b0a23f88ffd0197710d6f9"
+  }
+ ]
+}

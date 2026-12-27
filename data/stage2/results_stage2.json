@@ -1,0 +1,5491 @@
+{
+ "stage": "阶段2-B-工作相关索赔测量审计",
+ "task": "B-37",
+ "date": "2026-12-27",
+ "source": "Stats NZ Injury statistics - work-related claims: 2025 release (published 2026-09-23) and 2023 release archived workbooks, frozen from Stage 1 cache",
+ "inputs": {
+  "n_primary_sources": 16,
+  "primary_sources": {
+   "datainfo_data_quality_general.md": {
+    "bytes": 10409,
+    "sha256": "0a300fd1e4b2410b49f44f6133d4278d990a7bf64df597ae926f90ba088c2ca7",
+    "kind": "datainfo"
+   },
+   "datainfo_wri_2025_datacollection.md": {
+    "bytes": 1617,
+    "sha256": "0b33349781960cb80abd33291749f630f98dd323af923608bc98754a591f5a34",
+    "kind": "datainfo"
+   },
+   "datainfo_wri_2025_dataset.md": {
+    "bytes": 749,
+    "sha256": "1fdd876eb17d6c61182980c17645747d2a5abb481a5da2f735b2793b1dbd99e6",
+    "kind": "datainfo"
+   },
+   "datainfo_wri_concept.md": {
+    "bytes": 2589,
+    "sha256": "4213c6cd7093ba4a559ab3abdab6ea728e423394dd22b9703e11b8c51582128c",
+    "kind": "datainfo"
+   },
+   "page_2023_release_archive.html": {
+    "bytes": 83973,
+    "sha256": "8c24b5162003af012b4b0ebd6185cc50a2fca5e477143a4448d5e4dda68f2fb4",
+    "kind": "page"
+   },
+   "page_2024_release_withdrawn.html": {
+    "bytes": 57569,
+    "sha256": "b7f1525394fc49cd6abf3f93deb9ae80c291ed5ce4973869a638f3261f88b7e7",
+    "kind": "page"
+   },
+   "page_2025_release.html": {
+    "bytes": 66198,
+    "sha256": "2fa229dd245867e27a152b9c5970ec93a82cd75eda6cd92fc0315be2e3d348ae",
+    "kind": "page"
+   },
+   "page_sioi_2025_release.html": {
+    "bytes": 63439,
+    "sha256": "17c4aab536c66d2ed6e90f50901bb8386ee25a5d4ad6d76e2e7e4a444259f580",
+    "kind": "sioi"
+   },
+   "scoop_sioi_2025_correction.md": {
+    "bytes": 1615,
+    "sha256": "61ca8055e69b0af1967ea540e20f37534f09039b1b12ab943b888ce79ee799ed",
+    "kind": "sioi"
+   },
+   "workbook_2023_final-tables-for-2022.xlsx": {
+    "bytes": 101038,
+    "sha256": "332f41e01a9230b0ee12beb01826df2e0c2eeb3d6e164d012d8ebe855541c20e",
+    "kind": "workbook"
+   },
+   "workbook_2023_provisional-tables-for-2023.xlsx": {
+    "bytes": 99909,
+    "sha256": "6d9f141d501c440892edd0efba78cdad11b01948ebbc1678d477d1ec41796e0c",
+    "kind": "workbook"
+   },
+   "workbook_2023_trends-tables-for-2002-2023.xlsx": {
+    "bytes": 89258,
+    "sha256": "a4aa82234cf45a7b989fbc3182986a5f777c8167134422605b37911447a34305",
+    "kind": "workbook"
+   },
+   "workbook_2025_final-tables-for-2023.xlsx": {
+    "bytes": 79620,
+    "sha256": "58e46c595765efd6c6816c23dddf482af0ca6bffda9224d369547f27ca403477",
+    "kind": "workbook"
+   },
+   "workbook_2025_final-tables-for-2024.xlsx": {
+    "bytes": 80634,
+    "sha256": "e5651a9d65a1fd89fb95882f9dac3569aa03a7a8cf09350f711454465f87b484",
+    "kind": "workbook"
+   },
+   "workbook_2025_provisional-tables-for-2025.xlsx": {
+    "bytes": 81771,
+    "sha256": "f644be0597050d2cbb48d69aba1bf135a41838ff5fb0ddc9b40d73b4341b838e",
+    "kind": "workbook"
+   },
+   "workbook_2025_trends-tables-for-2002-2025.xlsx": {
+    "bytes": 82953,
+    "sha256": "276ed15a49d1314f2397deeb4913e8cbf09d71e06a7486f4e0e1d9df14a6a809",
+    "kind": "workbook"
+   }
+  },
+  "stage1_cache_manifest_sha256": "3472a1dc859339154b3b5325694b75985bbc068c1f0e344cbf7ec9a640e46405",
+  "datainfo_manifest_sha256": "dd1d19d12b89d819e7259b342033c538eaa1b1cd13fa4f15c2155558ba45a856",
+  "sioi_manifest_sha256": "b6770ecab8822663839b8b81ebd537012146918eb6ae3b67708d32ea26ce1d2c",
+  "aggregate_manifest_sha256": "c2b2392520f0065af3d0fffece57b459bb32553480e76d946eb9898090b9bc39",
+  "n_panels": 8,
+  "panels": {
+   "annual_panel": {
+    "file": "annual_panel.csv",
+    "rows": 24,
+    "cols": 18,
+    "bytes": 2687,
+    "sha256": "873af482fb7694beb0350ed92cb42f841bc890eb584dbe2aee71a44afc71b52e"
+   },
+   "revisions_panel": {
+    "file": "revisions_panel.csv",
+    "rows": 22,
+    "cols": 29,
+    "bytes": 3549,
+    "sha256": "aff9c1fee54dc9ce309ab9ab3c9bd07d7abc67418d53c45e7b0da984025f470f"
+   },
+   "type_panel": {
+    "file": "type_panel.csv",
+    "rows": 408,
+    "cols": 6,
+    "bytes": 20555,
+    "sha256": "a69d7f1e874a747d45cad51f1a8aa0f86ed1bb6e62ee0ac3c3cb4e717fe39073"
+   },
+   "industry_experimental_panel": {
+    "file": "industry_experimental_panel.csv",
+    "rows": 480,
+    "cols": 8,
+    "bytes": 29983,
+    "sha256": "73fae8c361f3aae6c7dd1c88eba82c64a1a52b2bed63718cfb65bf17fbc76498"
+   },
+   "industry_2025_panel": {
+    "file": "industry_2025_panel.csv",
+    "rows": 20,
+    "cols": 9,
+    "bytes": 1342,
+    "sha256": "417dc4e55837f07e35d73c02d49e9ed349569828b4fed1ebb922b54fd8ad80ee"
+   },
+   "breakdowns_2025_panel": {
+    "file": "breakdowns_2025_panel.csv",
+    "rows": 63,
+    "cols": 11,
+    "bytes": 4517,
+    "sha256": "ecb87938555e8c5f6fb499b25fc029dbb6964aade0f5315774e441f8404998a6"
+   },
+   "fatal_table7_panel": {
+    "file": "fatal_table7_panel.csv",
+    "rows": 290,
+    "cols": 14,
+    "bytes": 33630,
+    "sha256": "b3ff779bbbab6f9da4b5277be3a8afaa99067efd5d73e77757b4300f9ea420a1"
+   },
+   "reconciliation_panel": {
+    "file": "reconciliation_panel.csv",
+    "rows": 35,
+    "cols": 7,
+    "bytes": 8889,
+    "sha256": "56b7da622e5f3e8eeb06ba018eebe8af47c5eb24a7d41d98f711cc12817d69d2"
+   }
+  }
+ },
+ "coverage": {
+  "years": "2002-2025",
+  "n_years": 24,
+  "status": "final 2002-2024; provisional 2025",
+  "revision_window": "2023 release vs 2025 release over 2002-2023 (22 years)",
+  "workbooks": 7,
+  "pages": 3,
+  "datainfo_snapshots": 4,
+  "sioi_snapshots": 2
+ },
+ "assertions": {
+  "total": 96,
+  "passed": 96,
+  "failed": 0
+ },
+ "annual_series": [
+  {
+   "year": 2002,
+   "status": "final",
+   "claims_k": 258.4,
+   "rate_per_1000_fte": 154.0,
+   "people_k": 221.6,
+   "entitlement_k": 33.4,
+   "entitlement_rate": 20.0,
+   "entitlement_share_published_pct": 13.0,
+   "entitlement_share_calc_pct": 12.93,
+   "fatal_claims": 123.0,
+   "implied_fte_k": 1677.9,
+   "implied_rate_calc": 154.0,
+   "claims_yoy_pct": null,
+   "rate_yoy_pct": null,
+   "people_yoy_pct": null,
+   "entitlement_yoy_pct": null,
+   "fatal_change": null,
+   "implied_fte_yoy_pct": null
+  },
+  {
+   "year": 2003,
+   "status": "final",
+   "claims_k": 258.1,
+   "rate_per_1000_fte": 150.0,
+   "people_k": 222.1,
+   "entitlement_k": 35.2,
+   "entitlement_rate": 20.0,
+   "entitlement_share_published_pct": 14.0,
+   "entitlement_share_calc_pct": 13.64,
+   "fatal_claims": 126.0,
+   "implied_fte_k": 1720.7,
+   "implied_rate_calc": 150.0,
+   "claims_yoy_pct": -0.12,
+   "rate_yoy_pct": -2.6,
+   "people_yoy_pct": 0.23,
+   "entitlement_yoy_pct": 5.39,
+   "fatal_change": 3.0,
+   "implied_fte_yoy_pct": 2.55
+  },
+  {
+   "year": 2004,
+   "status": "final",
+   "claims_k": 261.1,
+   "rate_per_1000_fte": 146.0,
+   "people_k": 224.6,
+   "entitlement_k": 36.2,
+   "entitlement_rate": 20.0,
+   "entitlement_share_published_pct": 14.0,
+   "entitlement_share_calc_pct": 13.86,
+   "fatal_claims": 132.0,
+   "implied_fte_k": 1788.4,
+   "implied_rate_calc": 146.0,
+   "claims_yoy_pct": 1.16,
+   "rate_yoy_pct": -2.67,
+   "people_yoy_pct": 1.13,
+   "entitlement_yoy_pct": 2.84,
+   "fatal_change": 6.0,
+   "implied_fte_yoy_pct": 3.93
+  },
+  {
+   "year": 2005,
+   "status": "final",
+   "claims_k": 262.0,
+   "rate_per_1000_fte": 142.0,
+   "people_k": 226.0,
+   "entitlement_k": 36.5,
+   "entitlement_rate": 20.0,
+   "entitlement_share_published_pct": 14.0,
+   "entitlement_share_calc_pct": 13.93,
+   "fatal_claims": 159.0,
+   "implied_fte_k": 1845.1,
+   "implied_rate_calc": 142.0,
+   "claims_yoy_pct": 0.34,
+   "rate_yoy_pct": -2.74,
+   "people_yoy_pct": 0.62,
+   "entitlement_yoy_pct": 0.83,
+   "fatal_change": 27.0,
+   "implied_fte_yoy_pct": 3.17
+  },
+  {
+   "year": 2006,
+   "status": "final",
+   "claims_k": 253.6,
+   "rate_per_1000_fte": 134.0,
+   "people_k": 220.6,
+   "entitlement_k": 36.9,
+   "entitlement_rate": 20.0,
+   "entitlement_share_published_pct": 15.0,
+   "entitlement_share_calc_pct": 14.55,
+   "fatal_claims": 156.0,
+   "implied_fte_k": 1892.5,
+   "implied_rate_calc": 134.0,
+   "claims_yoy_pct": -3.21,
+   "rate_yoy_pct": -5.63,
+   "people_yoy_pct": -2.39,
+   "entitlement_yoy_pct": 1.1,
+   "fatal_change": -3.0,
+   "implied_fte_yoy_pct": 2.57
+  },
+  {
+   "year": 2007,
+   "status": "final",
+   "claims_k": 252.6,
+   "rate_per_1000_fte": 132.0,
+   "people_k": 220.5,
+   "entitlement_k": 36.9,
+   "entitlement_rate": 19.0,
+   "entitlement_share_published_pct": 15.0,
+   "entitlement_share_calc_pct": 14.61,
+   "fatal_claims": 123.0,
+   "implied_fte_k": 1913.6,
+   "implied_rate_calc": 132.0,
+   "claims_yoy_pct": -0.39,
+   "rate_yoy_pct": -1.49,
+   "people_yoy_pct": -0.05,
+   "entitlement_yoy_pct": 0.0,
+   "fatal_change": -33.0,
+   "implied_fte_yoy_pct": 1.11
+  },
+  {
+   "year": 2008,
+   "status": "final",
+   "claims_k": 243.5,
+   "rate_per_1000_fte": 127.0,
+   "people_k": 213.5,
+   "entitlement_k": 36.0,
+   "entitlement_rate": 19.0,
+   "entitlement_share_published_pct": 15.0,
+   "entitlement_share_calc_pct": 14.78,
+   "fatal_claims": 120.0,
+   "implied_fte_k": 1917.3,
+   "implied_rate_calc": 127.0,
+   "claims_yoy_pct": -3.6,
+   "rate_yoy_pct": -3.79,
+   "people_yoy_pct": -3.17,
+   "entitlement_yoy_pct": -2.44,
+   "fatal_change": -3.0,
+   "implied_fte_yoy_pct": 0.19
+  },
+  {
+   "year": 2009,
+   "status": "final",
+   "claims_k": 226.8,
+   "rate_per_1000_fte": 120.0,
+   "people_k": 200.5,
+   "entitlement_k": 31.2,
+   "entitlement_rate": 17.0,
+   "entitlement_share_published_pct": 14.0,
+   "entitlement_share_calc_pct": 13.76,
+   "fatal_claims": 138.0,
+   "implied_fte_k": 1890.0,
+   "implied_rate_calc": 120.0,
+   "claims_yoy_pct": -6.86,
+   "rate_yoy_pct": -5.51,
+   "people_yoy_pct": -6.09,
+   "entitlement_yoy_pct": -13.33,
+   "fatal_change": 18.0,
+   "implied_fte_yoy_pct": -1.42
+  },
+  {
+   "year": 2010,
+   "status": "final",
+   "claims_k": 222.1,
+   "rate_per_1000_fte": 117.0,
+   "people_k": 195.9,
+   "entitlement_k": 27.7,
+   "entitlement_rate": 15.0,
+   "entitlement_share_published_pct": 12.0,
+   "entitlement_share_calc_pct": 12.47,
+   "fatal_claims": 135.0,
+   "implied_fte_k": 1898.3,
+   "implied_rate_calc": 117.0,
+   "claims_yoy_pct": -2.07,
+   "rate_yoy_pct": -2.5,
+   "people_yoy_pct": -2.29,
+   "entitlement_yoy_pct": -11.22,
+   "fatal_change": -3.0,
+   "implied_fte_yoy_pct": 0.44
+  },
+  {
+   "year": 2011,
+   "status": "final",
+   "claims_k": 214.2,
+   "rate_per_1000_fte": 111.0,
+   "people_k": 189.4,
+   "entitlement_k": 25.2,
+   "entitlement_rate": 13.0,
+   "entitlement_share_published_pct": 12.0,
+   "entitlement_share_calc_pct": 11.76,
+   "fatal_claims": 171.0,
+   "implied_fte_k": 1929.7,
+   "implied_rate_calc": 111.0,
+   "claims_yoy_pct": -3.56,
+   "rate_yoy_pct": -5.13,
+   "people_yoy_pct": -3.32,
+   "entitlement_yoy_pct": -9.03,
+   "fatal_change": 36.0,
+   "implied_fte_yoy_pct": 1.65
+  },
+  {
+   "year": 2012,
+   "status": "final",
+   "claims_k": 209.6,
+   "rate_per_1000_fte": 110.0,
+   "people_k": 185.4,
+   "entitlement_k": 25.4,
+   "entitlement_rate": 13.0,
+   "entitlement_share_published_pct": 12.0,
+   "entitlement_share_calc_pct": 12.12,
+   "fatal_claims": 102.0,
+   "implied_fte_k": 1905.5,
+   "implied_rate_calc": 110.0,
+   "claims_yoy_pct": -2.15,
+   "rate_yoy_pct": -0.9,
+   "people_yoy_pct": -2.11,
+   "entitlement_yoy_pct": 0.79,
+   "fatal_change": -69.0,
+   "implied_fte_yoy_pct": -1.25
+  },
+  {
+   "year": 2013,
+   "status": "final",
+   "claims_k": 214.2,
+   "rate_per_1000_fte": 109.0,
+   "people_k": 189.2,
+   "entitlement_k": 26.8,
+   "entitlement_rate": 14.0,
+   "entitlement_share_published_pct": 13.0,
+   "entitlement_share_calc_pct": 12.51,
+   "fatal_claims": 84.0,
+   "implied_fte_k": 1965.1,
+   "implied_rate_calc": 109.0,
+   "claims_yoy_pct": 2.19,
+   "rate_yoy_pct": -0.91,
+   "people_yoy_pct": 2.05,
+   "entitlement_yoy_pct": 5.51,
+   "fatal_change": -18.0,
+   "implied_fte_yoy_pct": 3.13
+  },
+  {
+   "year": 2014,
+   "status": "final",
+   "claims_k": 223.1,
+   "rate_per_1000_fte": 109.0,
+   "people_k": 197.2,
+   "entitlement_k": 30.0,
+   "entitlement_rate": 15.0,
+   "entitlement_share_published_pct": 13.0,
+   "entitlement_share_calc_pct": 13.45,
+   "fatal_claims": 108.0,
+   "implied_fte_k": 2046.8,
+   "implied_rate_calc": 109.0,
+   "claims_yoy_pct": 4.15,
+   "rate_yoy_pct": 0.0,
+   "people_yoy_pct": 4.23,
+   "entitlement_yoy_pct": 11.94,
+   "fatal_change": 24.0,
+   "implied_fte_yoy_pct": 4.16
+  },
+  {
+   "year": 2015,
+   "status": "final",
+   "claims_k": 226.5,
+   "rate_per_1000_fte": 108.0,
+   "people_k": 200.4,
+   "entitlement_k": 32.2,
+   "entitlement_rate": 15.0,
+   "entitlement_share_published_pct": 14.0,
+   "entitlement_share_calc_pct": 14.22,
+   "fatal_claims": 93.0,
+   "implied_fte_k": 2097.2,
+   "implied_rate_calc": 108.0,
+   "claims_yoy_pct": 1.52,
+   "rate_yoy_pct": -0.92,
+   "people_yoy_pct": 1.62,
+   "entitlement_yoy_pct": 7.33,
+   "fatal_change": -15.0,
+   "implied_fte_yoy_pct": 2.46
+  },
+  {
+   "year": 2016,
+   "status": "final",
+   "claims_k": 230.7,
+   "rate_per_1000_fte": 105.0,
+   "people_k": 204.5,
+   "entitlement_k": 34.1,
+   "entitlement_rate": 15.0,
+   "entitlement_share_published_pct": 15.0,
+   "entitlement_share_calc_pct": 14.78,
+   "fatal_claims": 105.0,
+   "implied_fte_k": 2197.1,
+   "implied_rate_calc": 105.0,
+   "claims_yoy_pct": 1.85,
+   "rate_yoy_pct": -2.78,
+   "people_yoy_pct": 2.05,
+   "entitlement_yoy_pct": 5.9,
+   "fatal_change": 12.0,
+   "implied_fte_yoy_pct": 4.76
+  },
+  {
+   "year": 2017,
+   "status": "final",
+   "claims_k": 235.5,
+   "rate_per_1000_fte": 103.0,
+   "people_k": 209.2,
+   "entitlement_k": 36.5,
+   "entitlement_rate": 16.0,
+   "entitlement_share_published_pct": 15.0,
+   "entitlement_share_calc_pct": 15.5,
+   "fatal_claims": 105.0,
+   "implied_fte_k": 2286.4,
+   "implied_rate_calc": 103.0,
+   "claims_yoy_pct": 2.08,
+   "rate_yoy_pct": -1.9,
+   "people_yoy_pct": 2.3,
+   "entitlement_yoy_pct": 7.04,
+   "fatal_change": 0.0,
+   "implied_fte_yoy_pct": 4.06
+  },
+  {
+   "year": 2018,
+   "status": "final",
+   "claims_k": 242.6,
+   "rate_per_1000_fte": 103.0,
+   "people_k": 215.5,
+   "entitlement_k": 38.2,
+   "entitlement_rate": 16.0,
+   "entitlement_share_published_pct": 16.0,
+   "entitlement_share_calc_pct": 15.75,
+   "fatal_claims": 96.0,
+   "implied_fte_k": 2355.3,
+   "implied_rate_calc": 103.0,
+   "claims_yoy_pct": 3.01,
+   "rate_yoy_pct": 0.0,
+   "people_yoy_pct": 3.01,
+   "entitlement_yoy_pct": 4.66,
+   "fatal_change": -9.0,
+   "implied_fte_yoy_pct": 3.01
+  },
+  {
+   "year": 2019,
+   "status": "final",
+   "claims_k": 242.4,
+   "rate_per_1000_fte": 101.0,
+   "people_k": 216.3,
+   "entitlement_k": 40.2,
+   "entitlement_rate": 17.0,
+   "entitlement_share_published_pct": 17.0,
+   "entitlement_share_calc_pct": 16.58,
+   "fatal_claims": 108.0,
+   "implied_fte_k": 2400.0,
+   "implied_rate_calc": 101.0,
+   "claims_yoy_pct": -0.08,
+   "rate_yoy_pct": -1.94,
+   "people_yoy_pct": 0.37,
+   "entitlement_yoy_pct": 5.24,
+   "fatal_change": 12.0,
+   "implied_fte_yoy_pct": 1.9
+  },
+  {
+   "year": 2020,
+   "status": "final",
+   "claims_k": 221.5,
+   "rate_per_1000_fte": 91.0,
+   "people_k": 199.3,
+   "entitlement_k": 38.6,
+   "entitlement_rate": 16.0,
+   "entitlement_share_published_pct": 17.0,
+   "entitlement_share_calc_pct": 17.43,
+   "fatal_claims": 81.0,
+   "implied_fte_k": 2434.1,
+   "implied_rate_calc": 91.0,
+   "claims_yoy_pct": -8.62,
+   "rate_yoy_pct": -9.9,
+   "people_yoy_pct": -7.86,
+   "entitlement_yoy_pct": -3.98,
+   "fatal_change": -27.0,
+   "implied_fte_yoy_pct": 1.42
+  },
+  {
+   "year": 2021,
+   "status": "final",
+   "claims_k": 227.9,
+   "rate_per_1000_fte": 92.0,
+   "people_k": 204.4,
+   "entitlement_k": 41.7,
+   "entitlement_rate": 17.0,
+   "entitlement_share_published_pct": 18.0,
+   "entitlement_share_calc_pct": 18.3,
+   "fatal_claims": 69.0,
+   "implied_fte_k": 2477.2,
+   "implied_rate_calc": 92.0,
+   "claims_yoy_pct": 2.89,
+   "rate_yoy_pct": 1.1,
+   "people_yoy_pct": 2.56,
+   "entitlement_yoy_pct": 8.03,
+   "fatal_change": -12.0,
+   "implied_fte_yoy_pct": 1.77
+  },
+  {
+   "year": 2022,
+   "status": "final",
+   "claims_k": 224.3,
+   "rate_per_1000_fte": 89.0,
+   "people_k": 202.0,
+   "entitlement_k": 43.5,
+   "entitlement_rate": 17.0,
+   "entitlement_share_published_pct": 19.0,
+   "entitlement_share_calc_pct": 19.39,
+   "fatal_claims": 84.0,
+   "implied_fte_k": 2520.2,
+   "implied_rate_calc": 89.0,
+   "claims_yoy_pct": -1.58,
+   "rate_yoy_pct": -3.26,
+   "people_yoy_pct": -1.17,
+   "entitlement_yoy_pct": 4.32,
+   "fatal_change": 15.0,
+   "implied_fte_yoy_pct": 1.74
+  },
+  {
+   "year": 2023,
+   "status": "final",
+   "claims_k": 228.7,
+   "rate_per_1000_fte": 88.0,
+   "people_k": 205.9,
+   "entitlement_k": 47.1,
+   "entitlement_rate": 18.0,
+   "entitlement_share_published_pct": 21.0,
+   "entitlement_share_calc_pct": 20.59,
+   "fatal_claims": 84.0,
+   "implied_fte_k": 2598.9,
+   "implied_rate_calc": 88.0,
+   "claims_yoy_pct": 1.96,
+   "rate_yoy_pct": -1.12,
+   "people_yoy_pct": 1.93,
+   "entitlement_yoy_pct": 8.28,
+   "fatal_change": 0.0,
+   "implied_fte_yoy_pct": 3.12
+  },
+  {
+   "year": 2024,
+   "status": "final",
+   "claims_k": 212.5,
+   "rate_per_1000_fte": 82.0,
+   "people_k": 192.0,
+   "entitlement_k": 46.5,
+   "entitlement_rate": 18.0,
+   "entitlement_share_published_pct": 22.0,
+   "entitlement_share_calc_pct": 21.88,
+   "fatal_claims": 69.0,
+   "implied_fte_k": 2591.5,
+   "implied_rate_calc": 82.0,
+   "claims_yoy_pct": -7.08,
+   "rate_yoy_pct": -6.82,
+   "people_yoy_pct": -6.75,
+   "entitlement_yoy_pct": -1.27,
+   "fatal_change": -15.0,
+   "implied_fte_yoy_pct": -0.28
+  },
+  {
+   "year": 2025,
+   "status": "provisional",
+   "claims_k": 201.0,
+   "rate_per_1000_fte": 78.0,
+   "people_k": 182.0,
+   "entitlement_k": 44.6,
+   "entitlement_rate": 17.0,
+   "entitlement_share_published_pct": 22.0,
+   "entitlement_share_calc_pct": 22.19,
+   "fatal_claims": 57.0,
+   "implied_fte_k": 2576.9,
+   "implied_rate_calc": 78.0,
+   "claims_yoy_pct": -5.41,
+   "rate_yoy_pct": -4.88,
+   "people_yoy_pct": -5.21,
+   "entitlement_yoy_pct": -4.09,
+   "fatal_change": -12.0,
+   "implied_fte_yoy_pct": -0.56
+  }
+ ],
+ "endpoints": {
+  "2002_2025": {
+   "claims_k": {
+    "from": 258.4,
+    "to": 201.0,
+    "diff": -57.4,
+    "pct": -22.21
+   },
+   "rate_per_1000_fte": {
+    "from": 154.0,
+    "to": 78.0,
+    "diff": -76.0,
+    "pct": -49.35
+   },
+   "people_k": {
+    "from": 221.6,
+    "to": 182.0,
+    "diff": -39.6,
+    "pct": -17.87
+   },
+   "entitlement_k": {
+    "from": 33.4,
+    "to": 44.6,
+    "diff": 11.2,
+    "pct": 33.53
+   },
+   "entitlement_rate": {
+    "from": 20.0,
+    "to": 17.0,
+    "diff": -3.0,
+    "pct": -15.0
+   },
+   "entitlement_share_published_pct": {
+    "from": 13.0,
+    "to": 22.0,
+    "diff": 9.0,
+    "pct": 69.23
+   },
+   "entitlement_share_calc_pct": {
+    "from": 12.93,
+    "to": 22.19,
+    "diff": 9.26,
+    "pct": 71.62
+   },
+   "fatal_claims": {
+    "from": 123.0,
+    "to": 57.0,
+    "diff": -66.0,
+    "pct": -53.66
+   },
+   "implied_fte_k": {
+    "from": 1677.9,
+    "to": 2576.9,
+    "diff": 899.0,
+    "pct": 53.58
+   }
+  },
+  "2024_2025": {
+   "claims_k": {
+    "from": 212.5,
+    "to": 201.0,
+    "diff": -11.5,
+    "pct": -5.41
+   },
+   "rate_per_1000_fte": {
+    "from": 82.0,
+    "to": 78.0,
+    "diff": -4.0,
+    "pct": -4.88
+   },
+   "people_k": {
+    "from": 192.0,
+    "to": 182.0,
+    "diff": -10.0,
+    "pct": -5.21
+   },
+   "entitlement_k": {
+    "from": 46.5,
+    "to": 44.6,
+    "diff": -1.9,
+    "pct": -4.09
+   },
+   "entitlement_rate": {
+    "from": 18.0,
+    "to": 17.0,
+    "diff": -1.0,
+    "pct": -5.56
+   },
+   "entitlement_share_published_pct": {
+    "from": 22.0,
+    "to": 22.0,
+    "diff": 0.0,
+    "pct": 0.0
+   },
+   "entitlement_share_calc_pct": {
+    "from": 21.88,
+    "to": 22.19,
+    "diff": 0.31,
+    "pct": 1.42
+   },
+   "fatal_claims": {
+    "from": 69.0,
+    "to": 57.0,
+    "diff": -12.0,
+    "pct": -17.39
+   },
+   "implied_fte_k": {
+    "from": 2591.5,
+    "to": 2576.9,
+    "diff": -14.6,
+    "pct": -0.56
+   }
+  },
+  "2015_2016": {
+   "claims_k": {
+    "from": 226.5,
+    "to": 230.7,
+    "diff": 4.2,
+    "pct": 1.85
+   },
+   "rate_per_1000_fte": {
+    "from": 108.0,
+    "to": 105.0,
+    "diff": -3.0,
+    "pct": -2.78
+   },
+   "people_k": {
+    "from": 200.4,
+    "to": 204.5,
+    "diff": 4.1,
+    "pct": 2.05
+   },
+   "entitlement_k": {
+    "from": 32.2,
+    "to": 34.1,
+    "diff": 1.9,
+    "pct": 5.9
+   },
+   "entitlement_rate": {
+    "from": 15.0,
+    "to": 15.0,
+    "diff": 0.0,
+    "pct": 0.0
+   },
+   "entitlement_share_published_pct": {
+    "from": 14.0,
+    "to": 15.0,
+    "diff": 1.0,
+    "pct": 7.14
+   },
+   "entitlement_share_calc_pct": {
+    "from": 14.22,
+    "to": 14.78,
+    "diff": 0.56,
+    "pct": 3.94
+   },
+   "fatal_claims": {
+    "from": 93.0,
+    "to": 105.0,
+    "diff": 12.0,
+    "pct": 12.9
+   },
+   "implied_fte_k": {
+    "from": 2097.2,
+    "to": 2197.1,
+    "diff": 99.9,
+    "pct": 4.76
+   }
+  },
+  "2011_2012": {
+   "claims_k": {
+    "from": 214.2,
+    "to": 209.6,
+    "diff": -4.6,
+    "pct": -2.15
+   },
+   "rate_per_1000_fte": {
+    "from": 111.0,
+    "to": 110.0,
+    "diff": -1.0,
+    "pct": -0.9
+   },
+   "people_k": {
+    "from": 189.4,
+    "to": 185.4,
+    "diff": -4.0,
+    "pct": -2.11
+   },
+   "entitlement_k": {
+    "from": 25.2,
+    "to": 25.4,
+    "diff": 0.2,
+    "pct": 0.79
+   },
+   "entitlement_rate": {
+    "from": 13.0,
+    "to": 13.0,
+    "diff": 0.0,
+    "pct": 0.0
+   },
+   "entitlement_share_published_pct": {
+    "from": 12.0,
+    "to": 12.0,
+    "diff": 0.0,
+    "pct": 0.0
+   },
+   "entitlement_share_calc_pct": {
+    "from": 11.76,
+    "to": 12.12,
+    "diff": 0.36,
+    "pct": 3.06
+   },
+   "fatal_claims": {
+    "from": 171.0,
+    "to": 102.0,
+    "diff": -69.0,
+    "pct": -40.35
+   },
+   "implied_fte_k": {
+    "from": 1929.7,
+    "to": 1905.5,
+    "diff": -24.2,
+    "pct": -1.25
+   }
+  },
+  "2014_2015": {
+   "claims_k": {
+    "from": 223.1,
+    "to": 226.5,
+    "diff": 3.4,
+    "pct": 1.52
+   },
+   "rate_per_1000_fte": {
+    "from": 109.0,
+    "to": 108.0,
+    "diff": -1.0,
+    "pct": -0.92
+   },
+   "people_k": {
+    "from": 197.2,
+    "to": 200.4,
+    "diff": 3.2,
+    "pct": 1.62
+   },
+   "entitlement_k": {
+    "from": 30.0,
+    "to": 32.2,
+    "diff": 2.2,
+    "pct": 7.33
+   },
+   "entitlement_rate": {
+    "from": 15.0,
+    "to": 15.0,
+    "diff": 0.0,
+    "pct": 0.0
+   },
+   "entitlement_share_published_pct": {
+    "from": 13.0,
+    "to": 14.0,
+    "diff": 1.0,
+    "pct": 7.69
+   },
+   "entitlement_share_calc_pct": {
+    "from": 13.45,
+    "to": 14.22,
+    "diff": 0.77,
+    "pct": 5.72
+   },
+   "fatal_claims": {
+    "from": 108.0,
+    "to": 93.0,
+    "diff": -15.0,
+    "pct": -13.89
+   },
+   "implied_fte_k": {
+    "from": 2046.8,
+    "to": 2097.2,
+    "diff": 50.4,
+    "pct": 2.46
+   }
+  },
+  "2021_2022": {
+   "claims_k": {
+    "from": 227.9,
+    "to": 224.3,
+    "diff": -3.6,
+    "pct": -1.58
+   },
+   "rate_per_1000_fte": {
+    "from": 92.0,
+    "to": 89.0,
+    "diff": -3.0,
+    "pct": -3.26
+   },
+   "people_k": {
+    "from": 204.4,
+    "to": 202.0,
+    "diff": -2.4,
+    "pct": -1.17
+   },
+   "entitlement_k": {
+    "from": 41.7,
+    "to": 43.5,
+    "diff": 1.8,
+    "pct": 4.32
+   },
+   "entitlement_rate": {
+    "from": 17.0,
+    "to": 17.0,
+    "diff": 0.0,
+    "pct": 0.0
+   },
+   "entitlement_share_published_pct": {
+    "from": 18.0,
+    "to": 19.0,
+    "diff": 1.0,
+    "pct": 5.56
+   },
+   "entitlement_share_calc_pct": {
+    "from": 18.3,
+    "to": 19.39,
+    "diff": 1.09,
+    "pct": 5.96
+   },
+   "fatal_claims": {
+    "from": 69.0,
+    "to": 84.0,
+    "diff": 15.0,
+    "pct": 21.74
+   },
+   "implied_fte_k": {
+    "from": 2477.2,
+    "to": 2520.2,
+    "diff": 43.0,
+    "pct": 1.74
+   }
+  },
+  "2022_2023": {
+   "claims_k": {
+    "from": 224.3,
+    "to": 228.7,
+    "diff": 4.4,
+    "pct": 1.96
+   },
+   "rate_per_1000_fte": {
+    "from": 89.0,
+    "to": 88.0,
+    "diff": -1.0,
+    "pct": -1.12
+   },
+   "people_k": {
+    "from": 202.0,
+    "to": 205.9,
+    "diff": 3.9,
+    "pct": 1.93
+   },
+   "entitlement_k": {
+    "from": 43.5,
+    "to": 47.1,
+    "diff": 3.6,
+    "pct": 8.28
+   },
+   "entitlement_rate": {
+    "from": 17.0,
+    "to": 18.0,
+    "diff": 1.0,
+    "pct": 5.88
+   },
+   "entitlement_share_published_pct": {
+    "from": 19.0,
+    "to": 21.0,
+    "diff": 2.0,
+    "pct": 10.53
+   },
+   "entitlement_share_calc_pct": {
+    "from": 19.39,
+    "to": 20.59,
+    "diff": 1.2,
+    "pct": 6.19
+   },
+   "fatal_claims": {
+    "from": 84.0,
+    "to": 84.0,
+    "diff": 0.0,
+    "pct": 0.0
+   },
+   "implied_fte_k": {
+    "from": 2520.2,
+    "to": 2598.9,
+    "diff": 78.7,
+    "pct": 3.12
+   }
+  }
+ },
+ "trends": {
+  "claims_2002_2025": {
+   "beta_log": -0.007269,
+   "se_hc1": 0.001339,
+   "annual_pct_change": -0.724,
+   "ci95_low": -0.985,
+   "ci95_high": -0.463,
+   "p_value": 5.721e-08,
+   "r2": 0.4569,
+   "n": 24
+  },
+  "rate_2002_2025": {
+   "beta_log": -0.026733,
+   "se_hc1": 0.000829,
+   "annual_pct_change": -2.638,
+   "ci95_low": -2.796,
+   "ci95_high": -2.48,
+   "p_value": 0.0,
+   "r2": 0.9737,
+   "n": 24
+  },
+  "people_2002_2025": {
+   "beta_log": -0.005084,
+   "se_hc1": 0.001275,
+   "annual_pct_change": -0.507,
+   "ci95_low": -0.755,
+   "ci95_high": -0.258,
+   "p_value": 6.643e-05,
+   "r2": 0.3121,
+   "n": 24
+  },
+  "entitlement_2002_2025": {
+   "beta_log": 0.013132,
+   "se_hc1": 0.003703,
+   "annual_pct_change": 1.322,
+   "ci95_low": 0.589,
+   "ci95_high": 2.06,
+   "p_value": 0.0003906,
+   "r2": 0.27,
+   "n": 24
+  },
+  "entitlement_rate_2002_2025": {
+   "beta_log": -0.006735,
+   "se_hc1": 0.003161,
+   "annual_pct_change": -0.671,
+   "ci95_low": -1.285,
+   "ci95_high": -0.054,
+   "p_value": 0.03312,
+   "r2": 0.1255,
+   "n": 24
+  },
+  "fatal_2002_2025": {
+   "beta_log": -0.033081,
+   "se_hc1": 0.004732,
+   "annual_pct_change": -3.254,
+   "ci95_low": -4.147,
+   "ci95_high": -2.353,
+   "p_value": 2.723e-12,
+   "r2": 0.6895,
+   "n": 24
+  },
+  "claims_2002_2015": {
+   "beta_log": -0.017497,
+   "se_hc1": 0.002958,
+   "annual_pct_change": -1.734,
+   "ci95_low": -2.303,
+   "ci95_high": -1.163,
+   "p_value": 3.334e-09,
+   "r2": 0.7657,
+   "n": 14
+  },
+  "claims_2016_2025": {
+   "beta_log": -0.014903,
+   "se_hc1": 0.004898,
+   "annual_pct_change": -1.479,
+   "ci95_low": -2.421,
+   "ci95_high": -0.529,
+   "p_value": 0.002345,
+   "r2": 0.6061,
+   "n": 10
+  },
+  "rate_2002_2015": {
+   "beta_log": -0.030555,
+   "se_hc1": 0.001925,
+   "annual_pct_change": -3.009,
+   "ci95_low": -3.375,
+   "ci95_high": -2.643,
+   "p_value": 0.0,
+   "r2": 0.9634,
+   "n": 14
+  },
+  "rate_2016_2025": {
+   "beta_log": -0.03289,
+   "se_hc1": 0.002672,
+   "annual_pct_change": -3.235,
+   "ci95_low": -3.741,
+   "ci95_high": -2.727,
+   "p_value": 0.0,
+   "r2": 0.9424,
+   "n": 10
+  },
+  "claims_2002_2023": {
+   "beta_log": -0.00623,
+   "se_hc1": 0.001421,
+   "annual_pct_change": -0.621,
+   "ci95_low": -0.897,
+   "ci95_high": -0.344,
+   "p_value": 1.163e-05,
+   "r2": 0.3388,
+   "n": 22
+  },
+  "rate_2002_2023": {
+   "beta_log": -0.025908,
+   "se_hc1": 0.000877,
+   "annual_pct_change": -2.558,
+   "ci95_low": -2.725,
+   "ci95_high": -2.39,
+   "p_value": 0.0,
+   "r2": 0.9684,
+   "n": 22
+  },
+  "claims_2015_2025": {
+   "beta_log": -0.011203,
+   "se_hc1": 0.004744,
+   "annual_pct_change": -1.114,
+   "ci95_low": -2.029,
+   "ci95_high": -0.19,
+   "p_value": 0.01819,
+   "r2": 0.4567,
+   "n": 11
+  },
+  "rate_2015_2025": {
+   "beta_log": -0.03158,
+   "se_hc1": 0.002235,
+   "annual_pct_change": -3.109,
+   "ci95_low": -3.532,
+   "ci95_high": -2.683,
+   "p_value": 0.0,
+   "r2": 0.948,
+   "n": 11
+  },
+  "implied_fte_2002_2025": {
+   "beta_log": 0.019464,
+   "se_hc1": 0.000673,
+   "annual_pct_change": 1.965,
+   "ci95_low": 1.831,
+   "ci95_high": 2.1,
+   "p_value": 0.0,
+   "r2": 0.9524,
+   "n": 24
+  },
+  "entitlement_share_calc_pp_per_year": {
+   "slope_per_year": 0.3395,
+   "se_hc1": 0.056,
+   "ci95_low": 0.2298,
+   "ci95_high": 0.4493,
+   "p_value": 1.338e-09,
+   "n": 24
+  }
+ },
+ "revisions": {
+  "trends_2002_2023": {
+   "claims": {
+    "n_years_changed": 6,
+    "changed_years": [
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "max_abs_diff": 2.1,
+    "details": [
+     [
+      2018,
+      0.3
+     ],
+     [
+      2019,
+      0.2
+     ],
+     [
+      2020,
+      0.2
+     ],
+     [
+      2021,
+      0.2
+     ],
+     [
+      2022,
+      -1.1
+     ],
+     [
+      2023,
+      2.1
+     ]
+    ],
+    "total_abs_change": 4.1
+   },
+   "rate": {
+    "n_years_changed": 4,
+    "changed_years": [
+     2019,
+     2021,
+     2022,
+     2023
+    ],
+    "max_abs_diff": 2.0,
+    "details": [
+     [
+      2019,
+      1.0
+     ],
+     [
+      2021,
+      1.0
+     ],
+     [
+      2022,
+      1.0
+     ],
+     [
+      2023,
+      2.0
+     ]
+    ],
+    "total_abs_change": 5.0
+   },
+   "people": {
+    "n_years_changed": 6,
+    "changed_years": [
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "max_abs_diff": 2.0,
+    "details": [
+     [
+      2018,
+      0.1
+     ],
+     [
+      2019,
+      0.2
+     ],
+     [
+      2020,
+      0.2
+     ],
+     [
+      2021,
+      0.2
+     ],
+     [
+      2022,
+      -0.7
+     ],
+     [
+      2023,
+      2.0
+     ]
+    ],
+    "total_abs_change": 3.4
+   },
+   "entitlement": {
+    "n_years_changed": 3,
+    "changed_years": [
+     2020,
+     2022,
+     2023
+    ],
+    "max_abs_diff": 3.9,
+    "details": [
+     [
+      2020,
+      0.1
+     ],
+     [
+      2022,
+      0.3
+     ],
+     [
+      2023,
+      3.9
+     ]
+    ],
+    "total_abs_change": 4.3
+   },
+   "ent_rate": {
+    "n_years_changed": 1,
+    "changed_years": [
+     2023
+    ],
+    "max_abs_diff": 2.0,
+    "details": [
+     [
+      2023,
+      2.0
+     ]
+    ],
+    "total_abs_change": 2.0
+   },
+   "ent_share": {
+    "n_years_changed": 1,
+    "changed_years": [
+     2023
+    ],
+    "max_abs_diff": 2.0,
+    "details": [
+     [
+      2023,
+      2.0
+     ]
+    ],
+    "total_abs_change": 2.0
+   },
+   "fatal": {
+    "n_years_changed": 5,
+    "changed_years": [
+     2018,
+     2019,
+     2021,
+     2022,
+     2023
+    ],
+    "max_abs_diff": 30.0,
+    "details": [
+     [
+      2018,
+      3.0
+     ],
+     [
+      2019,
+      3.0
+     ],
+     [
+      2021,
+      -3.0
+     ],
+     [
+      2022,
+      3.0
+     ],
+     [
+      2023,
+      30.0
+     ]
+    ],
+    "total_abs_change": 42.0
+   }
+  },
+  "detail_rows": [
+   {
+    "year": 2002,
+    "claims_2023release": 258.4,
+    "claims_2025release": 258.4,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 154.0,
+    "rate_2025release": 154.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 221.6,
+    "people_2025release": 221.6,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 33.4,
+    "entitlement_2025release": 33.4,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 20.0,
+    "ent_rate_2025release": 20.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 13.0,
+    "ent_share_2025release": 13.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 123.0,
+    "fatal_2025release": 123.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2003,
+    "claims_2023release": 258.1,
+    "claims_2025release": 258.1,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 150.0,
+    "rate_2025release": 150.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 222.1,
+    "people_2025release": 222.1,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 35.2,
+    "entitlement_2025release": 35.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 20.0,
+    "ent_rate_2025release": 20.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 14.0,
+    "ent_share_2025release": 14.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 126.0,
+    "fatal_2025release": 126.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2004,
+    "claims_2023release": 261.1,
+    "claims_2025release": 261.1,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 146.0,
+    "rate_2025release": 146.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 224.6,
+    "people_2025release": 224.6,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.2,
+    "entitlement_2025release": 36.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 20.0,
+    "ent_rate_2025release": 20.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 14.0,
+    "ent_share_2025release": 14.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 132.0,
+    "fatal_2025release": 132.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2005,
+    "claims_2023release": 262.0,
+    "claims_2025release": 262.0,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 142.0,
+    "rate_2025release": 142.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 226.0,
+    "people_2025release": 226.0,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.5,
+    "entitlement_2025release": 36.5,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 20.0,
+    "ent_rate_2025release": 20.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 14.0,
+    "ent_share_2025release": 14.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 159.0,
+    "fatal_2025release": 159.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2006,
+    "claims_2023release": 253.6,
+    "claims_2025release": 253.6,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 134.0,
+    "rate_2025release": 134.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 220.6,
+    "people_2025release": 220.6,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.9,
+    "entitlement_2025release": 36.9,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 20.0,
+    "ent_rate_2025release": 20.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 15.0,
+    "ent_share_2025release": 15.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 156.0,
+    "fatal_2025release": 156.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2007,
+    "claims_2023release": 252.6,
+    "claims_2025release": 252.6,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 132.0,
+    "rate_2025release": 132.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 220.5,
+    "people_2025release": 220.5,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.9,
+    "entitlement_2025release": 36.9,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 19.0,
+    "ent_rate_2025release": 19.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 15.0,
+    "ent_share_2025release": 15.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 123.0,
+    "fatal_2025release": 123.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2008,
+    "claims_2023release": 243.5,
+    "claims_2025release": 243.5,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 127.0,
+    "rate_2025release": 127.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 213.5,
+    "people_2025release": 213.5,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.0,
+    "entitlement_2025release": 36.0,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 19.0,
+    "ent_rate_2025release": 19.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 15.0,
+    "ent_share_2025release": 15.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 120.0,
+    "fatal_2025release": 120.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2009,
+    "claims_2023release": 226.8,
+    "claims_2025release": 226.8,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 120.0,
+    "rate_2025release": 120.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 200.5,
+    "people_2025release": 200.5,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 31.2,
+    "entitlement_2025release": 31.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 17.0,
+    "ent_rate_2025release": 17.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 14.0,
+    "ent_share_2025release": 14.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 138.0,
+    "fatal_2025release": 138.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2010,
+    "claims_2023release": 222.1,
+    "claims_2025release": 222.1,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 117.0,
+    "rate_2025release": 117.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 195.9,
+    "people_2025release": 195.9,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 27.7,
+    "entitlement_2025release": 27.7,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 15.0,
+    "ent_rate_2025release": 15.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 12.0,
+    "ent_share_2025release": 12.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 135.0,
+    "fatal_2025release": 135.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2011,
+    "claims_2023release": 214.2,
+    "claims_2025release": 214.2,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 111.0,
+    "rate_2025release": 111.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 189.4,
+    "people_2025release": 189.4,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 25.2,
+    "entitlement_2025release": 25.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 13.0,
+    "ent_rate_2025release": 13.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 12.0,
+    "ent_share_2025release": 12.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 171.0,
+    "fatal_2025release": 171.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2012,
+    "claims_2023release": 209.6,
+    "claims_2025release": 209.6,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 110.0,
+    "rate_2025release": 110.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 185.4,
+    "people_2025release": 185.4,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 25.4,
+    "entitlement_2025release": 25.4,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 13.0,
+    "ent_rate_2025release": 13.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 12.0,
+    "ent_share_2025release": 12.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 102.0,
+    "fatal_2025release": 102.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2013,
+    "claims_2023release": 214.2,
+    "claims_2025release": 214.2,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 109.0,
+    "rate_2025release": 109.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 189.2,
+    "people_2025release": 189.2,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 26.8,
+    "entitlement_2025release": 26.8,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 14.0,
+    "ent_rate_2025release": 14.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 13.0,
+    "ent_share_2025release": 13.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 84.0,
+    "fatal_2025release": 84.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2014,
+    "claims_2023release": 223.1,
+    "claims_2025release": 223.1,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 109.0,
+    "rate_2025release": 109.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 197.2,
+    "people_2025release": 197.2,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 30.0,
+    "entitlement_2025release": 30.0,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 15.0,
+    "ent_rate_2025release": 15.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 13.0,
+    "ent_share_2025release": 13.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 108.0,
+    "fatal_2025release": 108.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2015,
+    "claims_2023release": 226.5,
+    "claims_2025release": 226.5,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 108.0,
+    "rate_2025release": 108.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 200.4,
+    "people_2025release": 200.4,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 32.2,
+    "entitlement_2025release": 32.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 15.0,
+    "ent_rate_2025release": 15.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 14.0,
+    "ent_share_2025release": 14.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 93.0,
+    "fatal_2025release": 93.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2016,
+    "claims_2023release": 230.7,
+    "claims_2025release": 230.7,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 105.0,
+    "rate_2025release": 105.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 204.5,
+    "people_2025release": 204.5,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 34.1,
+    "entitlement_2025release": 34.1,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 15.0,
+    "ent_rate_2025release": 15.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 15.0,
+    "ent_share_2025release": 15.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 105.0,
+    "fatal_2025release": 105.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2017,
+    "claims_2023release": 235.5,
+    "claims_2025release": 235.5,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 103.0,
+    "rate_2025release": 103.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 209.2,
+    "people_2025release": 209.2,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.5,
+    "entitlement_2025release": 36.5,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 16.0,
+    "ent_rate_2025release": 16.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 15.0,
+    "ent_share_2025release": 15.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 105.0,
+    "fatal_2025release": 105.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2018,
+    "claims_2023release": 242.3,
+    "claims_2025release": 242.6,
+    "claims_diff": 0.3,
+    "claims_pct": 0.12,
+    "rate_2023release": 103.0,
+    "rate_2025release": 103.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 215.4,
+    "people_2025release": 215.5,
+    "people_diff": 0.1,
+    "people_pct": 0.05,
+    "entitlement_2023release": 38.2,
+    "entitlement_2025release": 38.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 16.0,
+    "ent_rate_2025release": 16.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 16.0,
+    "ent_share_2025release": 16.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 93.0,
+    "fatal_2025release": 96.0,
+    "fatal_diff": 3.0,
+    "fatal_pct": 3.23
+   },
+   {
+    "year": 2019,
+    "claims_2023release": 242.2,
+    "claims_2025release": 242.4,
+    "claims_diff": 0.2,
+    "claims_pct": 0.08,
+    "rate_2023release": 100.0,
+    "rate_2025release": 101.0,
+    "rate_diff": 1.0,
+    "rate_pct": 1.0,
+    "people_2023release": 216.1,
+    "people_2025release": 216.3,
+    "people_diff": 0.2,
+    "people_pct": 0.09,
+    "entitlement_2023release": 40.2,
+    "entitlement_2025release": 40.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 17.0,
+    "ent_rate_2025release": 17.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 17.0,
+    "ent_share_2025release": 17.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 105.0,
+    "fatal_2025release": 108.0,
+    "fatal_diff": 3.0,
+    "fatal_pct": 2.86
+   },
+   {
+    "year": 2020,
+    "claims_2023release": 221.3,
+    "claims_2025release": 221.5,
+    "claims_diff": 0.2,
+    "claims_pct": 0.09,
+    "rate_2023release": 91.0,
+    "rate_2025release": 91.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 199.1,
+    "people_2025release": 199.3,
+    "people_diff": 0.2,
+    "people_pct": 0.1,
+    "entitlement_2023release": 38.5,
+    "entitlement_2025release": 38.6,
+    "entitlement_diff": 0.1,
+    "entitlement_pct": 0.26,
+    "ent_rate_2023release": 16.0,
+    "ent_rate_2025release": 16.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 17.0,
+    "ent_share_2025release": 17.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 81.0,
+    "fatal_2025release": 81.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2021,
+    "claims_2023release": 227.7,
+    "claims_2025release": 227.9,
+    "claims_diff": 0.2,
+    "claims_pct": 0.09,
+    "rate_2023release": 91.0,
+    "rate_2025release": 92.0,
+    "rate_diff": 1.0,
+    "rate_pct": 1.1,
+    "people_2023release": 204.2,
+    "people_2025release": 204.4,
+    "people_diff": 0.2,
+    "people_pct": 0.1,
+    "entitlement_2023release": 41.7,
+    "entitlement_2025release": 41.7,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 17.0,
+    "ent_rate_2025release": 17.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 18.0,
+    "ent_share_2025release": 18.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 72.0,
+    "fatal_2025release": 69.0,
+    "fatal_diff": -3.0,
+    "fatal_pct": -4.17
+   },
+   {
+    "year": 2022,
+    "claims_2023release": 225.4,
+    "claims_2025release": 224.3,
+    "claims_diff": -1.1,
+    "claims_pct": -0.49,
+    "rate_2023release": 88.0,
+    "rate_2025release": 89.0,
+    "rate_diff": 1.0,
+    "rate_pct": 1.14,
+    "people_2023release": 202.7,
+    "people_2025release": 202.0,
+    "people_diff": -0.7,
+    "people_pct": -0.35,
+    "entitlement_2023release": 43.2,
+    "entitlement_2025release": 43.5,
+    "entitlement_diff": 0.3,
+    "entitlement_pct": 0.69,
+    "ent_rate_2023release": 17.0,
+    "ent_rate_2025release": 17.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 19.0,
+    "ent_share_2025release": 19.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 81.0,
+    "fatal_2025release": 84.0,
+    "fatal_diff": 3.0,
+    "fatal_pct": 3.7
+   },
+   {
+    "year": 2023,
+    "claims_2023release": 226.6,
+    "claims_2025release": 228.7,
+    "claims_diff": 2.1,
+    "claims_pct": 0.93,
+    "rate_2023release": 86.0,
+    "rate_2025release": 88.0,
+    "rate_diff": 2.0,
+    "rate_pct": 2.33,
+    "people_2023release": 203.9,
+    "people_2025release": 205.9,
+    "people_diff": 2.0,
+    "people_pct": 0.98,
+    "entitlement_2023release": 43.2,
+    "entitlement_2025release": 47.1,
+    "entitlement_diff": 3.9,
+    "entitlement_pct": 9.03,
+    "ent_rate_2023release": 16.0,
+    "ent_rate_2025release": 18.0,
+    "ent_rate_diff": 2.0,
+    "ent_rate_pct": 12.5,
+    "ent_share_2023release": 19.0,
+    "ent_share_2025release": 21.0,
+    "ent_share_diff": 2.0,
+    "ent_share_pct": 10.53,
+    "fatal_2023release": 54.0,
+    "fatal_2025release": 84.0,
+    "fatal_diff": 30.0,
+    "fatal_pct": 55.56
+   }
+  ],
+  "year_table_revisions": {
+   "2023_provisional_to_final": {
+    "claims_k": {
+     "provisional": 226.6,
+     "final": 228.7,
+     "diff": 2.1,
+     "pct": 0.93
+    },
+    "rate": {
+     "provisional": 86.0,
+     "final": 88.0,
+     "diff": 2.0,
+     "pct": 2.33
+    },
+    "fte_k_published": {
+     "provisional": 2627.0,
+     "final": 2600.0,
+     "diff": -27.0,
+     "pct": -1.03
+    },
+    "entitlement_k": {
+     "provisional": 43.2,
+     "final": 47.1,
+     "diff": 3.9,
+     "pct": 9.03
+    },
+    "entitlement_rate": {
+     "provisional": 16.0,
+     "final": 18.0
+    },
+    "entitlement_share_published": {
+     "provisional": 19.0,
+     "final": 21.0
+    },
+    "fatal_claims_t7": {
+     "provisional": 54.0,
+     "final": 84.0,
+     "diff": 30.0,
+     "pct": 55.56
+    },
+    "fatal_claims_trends": {
+     "provisional": 54.0,
+     "final": 84.0,
+     "diff": 30.0,
+     "pct": 55.56
+    },
+    "people_k": {
+     "provisional": 203.9,
+     "final": 205.9,
+     "diff": 2.0
+    }
+   },
+   "2022_final_re_revision": {
+    "claims": {
+     "2023release": 225.4,
+     "2025release": 224.3,
+     "diff": -1.1,
+     "pct": -0.49
+    },
+    "rate": {
+     "2023release": 88.0,
+     "2025release": 89.0,
+     "diff": 1.0,
+     "pct": null
+    },
+    "people": {
+     "2023release": 202.7,
+     "2025release": 202.0,
+     "diff": -0.7,
+     "pct": -0.35
+    },
+    "entitlement": {
+     "2023release": 43.2,
+     "2025release": 43.5,
+     "diff": 0.3,
+     "pct": 0.69
+    },
+    "ent_rate": {
+     "2023release": 17.0,
+     "2025release": 17.0,
+     "diff": 0.0,
+     "pct": 0.0
+    },
+    "ent_share": {
+     "2023release": 19.0,
+     "2025release": 19.0,
+     "diff": 0.0,
+     "pct": 0.0
+    },
+    "fatal": {
+     "2023release": 81.0,
+     "2025release": 84.0,
+     "diff": 3.0,
+     "pct": 3.7
+    }
+   },
+   "type_revisions": {
+    "overlap_cells": 374,
+    "n_diff": 24,
+    "min_year_changed": 2018,
+    "max_year_changed": 2023,
+    "cells": [
+     {
+      "type": "Soft tissue injury",
+      "year": 2018,
+      "old": 153.3,
+      "new": 153.4,
+      "diff": 0.1
+     },
+     {
+      "type": "Soft tissue injury",
+      "year": 2019,
+      "old": 154.7,
+      "new": 154.9,
+      "diff": 0.2
+     },
+     {
+      "type": "Soft tissue injury",
+      "year": 2020,
+      "old": 143.7,
+      "new": 143.9,
+      "diff": 0.2
+     },
+     {
+      "type": "Soft tissue injury",
+      "year": 2021,
+      "old": 148.1,
+      "new": 148.3,
+      "diff": 0.2
+     },
+     {
+      "type": "Soft tissue injury",
+      "year": 2022,
+      "old": 146.1,
+      "new": 146.5,
+      "diff": 0.4
+     },
+     {
+      "type": "Soft tissue injury",
+      "year": 2023,
+      "old": 146.5,
+      "new": 149.2,
+      "diff": 2.7
+     },
+     {
+      "type": "Laceration, puncture, sting",
+      "year": 2018,
+      "old": 44.5,
+      "new": 44.6,
+      "diff": 0.1
+     },
+     {
+      "type": "Laceration, puncture, sting",
+      "year": 2021,
+      "old": 39.5,
+      "new": 39.6,
+      "diff": 0.1
+     },
+     {
+      "type": "Laceration, puncture, sting",
+      "year": 2023,
+      "old": 37.3,
+      "new": 37.6,
+      "diff": 0.3
+     },
+     {
+      "type": "Foreign body in orifice/eye",
+      "year": 2022,
+      "old": 6.2,
+      "new": 6.3,
+      "diff": 0.1
+     },
+     {
+      "type": "Fracture/dislocation",
+      "year": 2022,
+      "old": 8.8,
+      "new": 8.7,
+      "diff": -0.1
+     },
+     {
+      "type": "Fracture/dislocation",
+      "year": 2023,
+      "old": 8.8,
+      "new": 8.7,
+      "diff": -0.1
+     },
+     {
+      "type": "Dental injury",
+      "year": 2023,
+      "old": 1.9,
+      "new": 2.0,
+      "diff": 0.1
+     },
+     {
+      "type": "Inhalation/ingestion (non-gradual)",
+      "year": 2022,
+      "old": 0.2,
+      "new": 0.3,
+      "diff": 0.1
+     },
+     {
+      "type": "Inhalation/ingestion (non-gradual)",
+      "year": 2023,
+      "old": 0.2,
+      "new": 0.3,
+      "diff": 0.1
+     },
+     {
+      "type": "Industrial deafness",
+      "year": 2023,
+      "old": 4.8,
+      "new": 5.0,
+      "diff": 0.2
+     },
+     {
+      "type": "Pain syndromes",
+      "year": 2023,
+      "old": 1.1,
+      "new": 1.0,
+      "diff": -0.1
+     },
+     {
+      "type": "Local inflammation",
+      "year": 2022,
+      "old": 1.6,
+      "new": 1.1,
+      "diff": -0.5
+     },
+     {
+      "type": "Local inflammation",
+      "year": 2023,
+      "old": 1.7,
+      "new": 1.2,
+      "diff": -0.5
+     },
+     {
+      "type": "Compression syndrome",
+      "year": 2022,
+      "old": 0.4,
+      "new": 0.5,
+      "diff": 0.1
+     },
+     {
+      "type": "Compression syndrome",
+      "year": 2023,
+      "old": 0.4,
+      "new": 0.5,
+      "diff": 0.1
+     },
+     {
+      "type": "Other and undefined",
+      "year": 2018,
+      "old": 10.7,
+      "new": 10.8,
+      "diff": 0.1
+     },
+     {
+      "type": "Other and undefined",
+      "year": 2022,
+      "old": 11.1,
+      "new": 10.3,
+      "diff": -0.8
+     },
+     {
+      "type": "Other and undefined",
+      "year": 2023,
+      "old": 11.9,
+      "new": 11.3,
+      "diff": -0.6
+     }
+    ],
+    "largest": [
+     {
+      "type": "Soft tissue injury",
+      "year": 2023,
+      "old": 146.5,
+      "new": 149.2,
+      "diff": 2.7
+     },
+     {
+      "type": "Other and undefined",
+      "year": 2022,
+      "old": 11.1,
+      "new": 10.3,
+      "diff": -0.8
+     },
+     {
+      "type": "Other and undefined",
+      "year": 2023,
+      "old": 11.9,
+      "new": 11.3,
+      "diff": -0.6
+     },
+     {
+      "type": "Local inflammation",
+      "year": 2022,
+      "old": 1.6,
+      "new": 1.1,
+      "diff": -0.5
+     },
+     {
+      "type": "Local inflammation",
+      "year": 2023,
+      "old": 1.7,
+      "new": 1.2,
+      "diff": -0.5
+     }
+    ]
+   }
+  }
+ },
+ "type_anomaly": {
+  "series": [
+   {
+    "year": 2002,
+    "other_undefined_k": 7.2,
+    "total_k": 258.4,
+    "share_pct": 2.79
+   },
+   {
+    "year": 2003,
+    "other_undefined_k": 7.4,
+    "total_k": 258.1,
+    "share_pct": 2.87
+   },
+   {
+    "year": 2004,
+    "other_undefined_k": 7.5,
+    "total_k": 261.1,
+    "share_pct": 2.87
+   },
+   {
+    "year": 2005,
+    "other_undefined_k": 7.8,
+    "total_k": 262.0,
+    "share_pct": 2.98
+   },
+   {
+    "year": 2006,
+    "other_undefined_k": 7.9,
+    "total_k": 253.6,
+    "share_pct": 3.12
+   },
+   {
+    "year": 2007,
+    "other_undefined_k": 8.0,
+    "total_k": 252.6,
+    "share_pct": 3.17
+   },
+   {
+    "year": 2008,
+    "other_undefined_k": 7.6,
+    "total_k": 243.5,
+    "share_pct": 3.12
+   },
+   {
+    "year": 2009,
+    "other_undefined_k": 7.1,
+    "total_k": 226.8,
+    "share_pct": 3.13
+   },
+   {
+    "year": 2010,
+    "other_undefined_k": 6.9,
+    "total_k": 222.1,
+    "share_pct": 3.11
+   },
+   {
+    "year": 2011,
+    "other_undefined_k": 7.1,
+    "total_k": 214.2,
+    "share_pct": 3.31
+   },
+   {
+    "year": 2012,
+    "other_undefined_k": 34.0,
+    "total_k": 209.6,
+    "share_pct": 16.22
+   },
+   {
+    "year": 2013,
+    "other_undefined_k": 34.7,
+    "total_k": 214.2,
+    "share_pct": 16.2
+   },
+   {
+    "year": 2014,
+    "other_undefined_k": 36.9,
+    "total_k": 223.1,
+    "share_pct": 16.54
+   },
+   {
+    "year": 2015,
+    "other_undefined_k": 9.3,
+    "total_k": 226.5,
+    "share_pct": 4.11
+   },
+   {
+    "year": 2016,
+    "other_undefined_k": 9.8,
+    "total_k": 230.7,
+    "share_pct": 4.25
+   },
+   {
+    "year": 2017,
+    "other_undefined_k": 10.3,
+    "total_k": 235.5,
+    "share_pct": 4.37
+   },
+   {
+    "year": 2018,
+    "other_undefined_k": 10.8,
+    "total_k": 242.6,
+    "share_pct": 4.45
+   },
+   {
+    "year": 2019,
+    "other_undefined_k": 11.3,
+    "total_k": 242.4,
+    "share_pct": 4.66
+   },
+   {
+    "year": 2020,
+    "other_undefined_k": 10.2,
+    "total_k": 221.5,
+    "share_pct": 4.6
+   },
+   {
+    "year": 2021,
+    "other_undefined_k": 10.9,
+    "total_k": 227.9,
+    "share_pct": 4.78
+   },
+   {
+    "year": 2022,
+    "other_undefined_k": 10.3,
+    "total_k": 224.3,
+    "share_pct": 4.59
+   },
+   {
+    "year": 2023,
+    "other_undefined_k": 11.3,
+    "total_k": 228.7,
+    "share_pct": 4.94
+   },
+   {
+    "year": 2024,
+    "other_undefined_k": 9.9,
+    "total_k": 212.5,
+    "share_pct": 4.66
+   },
+   {
+    "year": 2025,
+    "other_undefined_k": 9.1,
+    "total_k": 201.0,
+    "share_pct": 4.53
+   }
+  ],
+  "key_years": {
+   "2011": {
+    "year": 2011,
+    "other_undefined_k": 7.1,
+    "total_k": 214.2,
+    "share_pct": 3.31
+   },
+   "2012": {
+    "year": 2012,
+    "other_undefined_k": 34.0,
+    "total_k": 209.6,
+    "share_pct": 16.22
+   },
+   "2013": {
+    "year": 2013,
+    "other_undefined_k": 34.7,
+    "total_k": 214.2,
+    "share_pct": 16.2
+   },
+   "2014": {
+    "year": 2014,
+    "other_undefined_k": 36.9,
+    "total_k": 223.1,
+    "share_pct": 16.54
+   },
+   "2015": {
+    "year": 2015,
+    "other_undefined_k": 9.3,
+    "total_k": 226.5,
+    "share_pct": 4.11
+   },
+   "2024": {
+    "year": 2024,
+    "other_undefined_k": 9.9,
+    "total_k": 212.5,
+    "share_pct": 4.66
+   },
+   "2025": {
+    "year": 2025,
+    "other_undefined_k": 9.1,
+    "total_k": 201.0,
+    "share_pct": 4.53
+   }
+  },
+  "baseline_2011_share_pct": 3.31,
+  "baseline_2015_share_pct": 4.11,
+  "total_2012_2014_k": 646.9,
+  "other_undefined_2012_2014_k": 105.6,
+  "expected_2012_2014_at_2011_share_k": 21.4,
+  "excess_2012_2014_vs_2011_k": 84.2,
+  "excess_2012_2014_vs_2011_pct_of_observed": 79.7,
+  "expected_2012_2014_at_2015_share_k": 26.6,
+  "excess_2012_2014_vs_2015_k": 79.0,
+  "peak_year": 2014,
+  "top5_2025": [
+   {
+    "type": "Soft tissue injury",
+    "claims_k": 134.2,
+    "share_pct": 66.77
+   },
+   {
+    "type": "Laceration, puncture, sting",
+    "claims_k": 31.8,
+    "share_pct": 15.82
+   },
+   {
+    "type": "Other and undefined",
+    "claims_k": 9.1,
+    "share_pct": 4.53
+   },
+   {
+    "type": "Fracture/dislocation",
+    "claims_k": 7.7,
+    "share_pct": 3.83
+   },
+   {
+    "type": "Foreign body in orifice/eye",
+    "claims_k": 4.8,
+    "share_pct": 2.39
+   }
+  ]
+ },
+ "denominator_break": {
+  "2015_2016": {
+   "claims_pct": 1.85,
+   "rate_pct": -2.78,
+   "implied_fte_k_2015": 2097.2,
+   "implied_fte_k_2016": 2197.1,
+   "implied_fte_pct": 4.76,
+   "claims_diff_k": 4.2,
+   "note": "claims rise while published incidence rate falls; HLFS redevelopment flagged in trends Table 1 note 3"
+  },
+  "2024_2025": {
+   "claims_pct": -5.41,
+   "rate_pct": -4.88,
+   "implied_fte_pct": -0.56,
+   "published_fte_k_2024": 2593.0,
+   "published_fte_k_2025": 2569.0,
+   "published_fte_pct": -0.93,
+   "note": "claims and rate falls of similar size; implied FTE fall smaller than published FTE fall because implied FTE is derived from rounded rate"
+  },
+  "published_vs_implied_fte": {
+   "2023": {
+    "published_fte_k": 2600.0,
+    "implied_fte_k": 2598.9,
+    "diff_k": 1.1,
+    "pct_diff": 0.04,
+    "published_rate": 88.0,
+    "rate_from_published_fte": 87.96
+   },
+   "2024": {
+    "published_fte_k": 2593.0,
+    "implied_fte_k": 2591.5,
+    "diff_k": 1.5,
+    "pct_diff": 0.06,
+    "published_rate": 82.0,
+    "rate_from_published_fte": 81.95
+   },
+   "2025": {
+    "published_fte_k": 2569.0,
+    "implied_fte_k": 2576.9,
+    "diff_k": -7.9,
+    "pct_diff": -0.31,
+    "published_rate": 78.0,
+    "rate_from_published_fte": 78.24
+   }
+  },
+  "rate_revisions_vs_claims": [
+   {
+    "year": 2018,
+    "claims_diff_k": 0.3,
+    "rate_diff": 0,
+    "implied_fte_2023release": 2352.4,
+    "implied_fte_2025release": 2355.3,
+    "implied_fte_pct_change": 0.12,
+    "note": "both numerator and denominator changed between releases; not decomposable"
+   },
+   {
+    "year": 2019,
+    "claims_diff_k": 0.2,
+    "rate_diff": 1.0,
+    "implied_fte_2023release": 2422.0,
+    "implied_fte_2025release": 2400.0,
+    "implied_fte_pct_change": -0.91,
+    "note": "both numerator and denominator changed between releases; not decomposable"
+   },
+   {
+    "year": 2020,
+    "claims_diff_k": 0.2,
+    "rate_diff": 0,
+    "implied_fte_2023release": 2431.9,
+    "implied_fte_2025release": 2434.1,
+    "implied_fte_pct_change": 0.09,
+    "note": "both numerator and denominator changed between releases; not decomposable"
+   },
+   {
+    "year": 2021,
+    "claims_diff_k": 0.2,
+    "rate_diff": 1.0,
+    "implied_fte_2023release": 2502.2,
+    "implied_fte_2025release": 2477.2,
+    "implied_fte_pct_change": -1.0,
+    "note": "both numerator and denominator changed between releases; not decomposable"
+   },
+   {
+    "year": 2022,
+    "claims_diff_k": -1.1,
+    "rate_diff": 1.0,
+    "implied_fte_2023release": 2561.4,
+    "implied_fte_2025release": 2520.2,
+    "implied_fte_pct_change": -1.61,
+    "note": "both numerator and denominator changed between releases; not decomposable"
+   },
+   {
+    "year": 2023,
+    "claims_diff_k": 2.1,
+    "rate_diff": 2.0,
+    "implied_fte_2023release": 2634.9,
+    "implied_fte_2025release": 2598.9,
+    "implied_fte_pct_change": -1.37,
+    "note": "both numerator and denominator changed between releases; not decomposable"
+   }
+  ]
+ },
+ "industry": {
+  "not_specified_series": [
+   {
+    "year": 2002,
+    "not_specified_k": 42.9,
+    "total_k": 258.4,
+    "share_pct": 16.6
+   },
+   {
+    "year": 2003,
+    "not_specified_k": 44.4,
+    "total_k": 258.1,
+    "share_pct": 17.2
+   },
+   {
+    "year": 2004,
+    "not_specified_k": 53.3,
+    "total_k": 261.1,
+    "share_pct": 20.41
+   },
+   {
+    "year": 2005,
+    "not_specified_k": 58.3,
+    "total_k": 262.0,
+    "share_pct": 22.25
+   },
+   {
+    "year": 2006,
+    "not_specified_k": 52.1,
+    "total_k": 253.6,
+    "share_pct": 20.54
+   },
+   {
+    "year": 2007,
+    "not_specified_k": 62.2,
+    "total_k": 252.6,
+    "share_pct": 24.62
+   },
+   {
+    "year": 2008,
+    "not_specified_k": 50.9,
+    "total_k": 243.5,
+    "share_pct": 20.9
+   },
+   {
+    "year": 2009,
+    "not_specified_k": 36.7,
+    "total_k": 226.8,
+    "share_pct": 16.18
+   },
+   {
+    "year": 2010,
+    "not_specified_k": 35.3,
+    "total_k": 222.1,
+    "share_pct": 15.89
+   },
+   {
+    "year": 2011,
+    "not_specified_k": 32.0,
+    "total_k": 214.2,
+    "share_pct": 14.94
+   },
+   {
+    "year": 2012,
+    "not_specified_k": 17.2,
+    "total_k": 209.6,
+    "share_pct": 8.21
+   },
+   {
+    "year": 2013,
+    "not_specified_k": 18.5,
+    "total_k": 214.2,
+    "share_pct": 8.64
+   },
+   {
+    "year": 2014,
+    "not_specified_k": 22.4,
+    "total_k": 223.1,
+    "share_pct": 10.04
+   },
+   {
+    "year": 2015,
+    "not_specified_k": 22.0,
+    "total_k": 226.5,
+    "share_pct": 9.71
+   },
+   {
+    "year": 2016,
+    "not_specified_k": 24.6,
+    "total_k": 230.7,
+    "share_pct": 10.66
+   },
+   {
+    "year": 2017,
+    "not_specified_k": 24.0,
+    "total_k": 235.5,
+    "share_pct": 10.19
+   },
+   {
+    "year": 2018,
+    "not_specified_k": 27.7,
+    "total_k": 242.6,
+    "share_pct": 11.42
+   },
+   {
+    "year": 2019,
+    "not_specified_k": 28.6,
+    "total_k": 242.4,
+    "share_pct": 11.8
+   },
+   {
+    "year": 2020,
+    "not_specified_k": 18.2,
+    "total_k": 221.5,
+    "share_pct": 8.22
+   },
+   {
+    "year": 2021,
+    "not_specified_k": 19.6,
+    "total_k": 227.9,
+    "share_pct": 8.6
+   },
+   {
+    "year": 2022,
+    "not_specified_k": 25.1,
+    "total_k": 224.3,
+    "share_pct": 11.19
+   },
+   {
+    "year": 2023,
+    "not_specified_k": 28.4,
+    "total_k": 228.7,
+    "share_pct": 12.42
+   },
+   {
+    "year": 2024,
+    "not_specified_k": 31.1,
+    "total_k": 212.5,
+    "share_pct": 14.64
+   },
+   {
+    "year": 2025,
+    "not_specified_k": 29.2,
+    "total_k": 201.0,
+    "share_pct": 14.53
+   }
+  ],
+  "key_years_share_pct": {
+   "2002": 16.6,
+   "2004": 20.41,
+   "2007": 24.62,
+   "2009": 16.18,
+   "2011": 14.94,
+   "2012": 8.21,
+   "2013": 8.64,
+   "2014": 10.04,
+   "2015": 9.71,
+   "2019": 11.8,
+   "2020": 8.22,
+   "2022": 11.19,
+   "2023": 12.42,
+   "2024": 14.64,
+   "2025": 14.53
+  },
+  "admin_support": {
+   "values_k": {
+    "2002": 8.1,
+    "2003": 8.2,
+    "2004": 7.7,
+    "2005": 7.4,
+    "2006": 7.5,
+    "2007": 7.0,
+    "2008": 4.1,
+    "2009": 3.1,
+    "2010": 3.1,
+    "2011": 3.2,
+    "2012": 3.3,
+    "2013": 3.4,
+    "2014": 3.3,
+    "2015": 3.4,
+    "2016": 3.3,
+    "2017": 3.7,
+    "2018": 3.8,
+    "2019": 3.9,
+    "2020": 3.7,
+    "2021": 3.7,
+    "2022": 9.6,
+    "2023": 9.3,
+    "2024": 8.0,
+    "2025": 7.1
+   },
+   "share_pct": {
+    "2002": 3.13,
+    "2003": 3.18,
+    "2004": 2.95,
+    "2005": 2.82,
+    "2006": 2.96,
+    "2007": 2.77,
+    "2008": 1.68,
+    "2009": 1.37,
+    "2010": 1.4,
+    "2011": 1.49,
+    "2012": 1.57,
+    "2013": 1.59,
+    "2014": 1.48,
+    "2015": 1.5,
+    "2016": 1.43,
+    "2017": 1.57,
+    "2018": 1.57,
+    "2019": 1.61,
+    "2020": 1.67,
+    "2021": 1.62,
+    "2022": 4.28,
+    "2023": 4.07,
+    "2024": 3.76,
+    "2025": 3.53
+   },
+   "change_2021_2022_pct": 159.46,
+   "change_2021_2025_pct": 91.89,
+   "change_2019_2021_pct": -5.13
+  },
+  "sum_minus_total_k": {
+   "2002": 14.6,
+   "2003": 12.2,
+   "2004": 11.7,
+   "2005": 12.0,
+   "2006": 12.0,
+   "2007": 0.1,
+   "2008": 0.1,
+   "2009": -0.1,
+   "2010": 0.0,
+   "2011": -0.1,
+   "2012": 0.0,
+   "2013": 0.0,
+   "2014": -0.3,
+   "2015": 0.1,
+   "2016": -0.1,
+   "2017": 0.1,
+   "2018": -0.2,
+   "2019": 0.1,
+   "2020": -0.2,
+   "2021": 0.1,
+   "2022": 0.1,
+   "2023": -0.1,
+   "2024": 0.0,
+   "2025": 0.1
+  },
+  "duplicate_rows_2002_2006": {
+   "2002": {
+    "health_care": 7.3,
+    "arts": 7.3,
+    "other": 7.3,
+    "all_equal": true
+   },
+   "2003": {
+    "health_care": 6.2,
+    "arts": 6.2,
+    "other": 6.2,
+    "all_equal": true
+   },
+   "2004": {
+    "health_care": 5.9,
+    "arts": 5.9,
+    "other": 5.9,
+    "all_equal": true
+   },
+   "2005": {
+    "health_care": 6.0,
+    "arts": 6.0,
+    "other": 6.0,
+    "all_equal": true
+   },
+   "2006": {
+    "health_care": 6.0,
+    "arts": 6.0,
+    "other": 6.0,
+    "all_equal": true
+   }
+  },
+  "excess_2002_2006_k": 62.5,
+  "max_abs_excess_2007_2025": 0.29999999999998295,
+  "industry_2025_table2": {
+   "total": {
+    "male": 135.8,
+    "female": 64.8,
+    "total": 201.0,
+    "pct": 100.0,
+    "fte_k": 2569.0,
+    "rate": 78.0
+   },
+   "n_level1": 20,
+   "sum_level1_k": 201.1,
+   "sum_level1_minus_total": 0.1,
+   "not_specified": {
+    "label": "Not specified",
+    "level": 1,
+    "male": 20.4,
+    "female": 8.7,
+    "total": 29.2,
+    "pct": 15.0,
+    "fte_k": 22.0,
+    "rate": null
+   },
+   "not_specified_share_calc_pct": 14.53,
+   "top5_by_total": [
+    {
+     "label": "Construction",
+     "total": 29.3,
+     "share_pct": 14.58
+    },
+    {
+     "label": "Not specified",
+     "total": 29.2,
+     "share_pct": 14.53
+    },
+    {
+     "label": "Manufacturing",
+     "total": 26.2,
+     "share_pct": 13.03
+    },
+    {
+     "label": "Agriculture, forestry, and fishing",
+     "total": 18.3,
+     "share_pct": 9.1
+    },
+    {
+     "label": "Health care and social assistance",
+     "total": 16.2,
+     "share_pct": 8.06
+    }
+   ],
+   "top5_by_rate": [
+    {
+     "label": "Agriculture, forestry, and fishing",
+     "rate": 132.0,
+     "total": 18.3
+    },
+    {
+     "label": "Arts and recreation services",
+     "rate": 123.0,
+     "total": 6.1
+    },
+    {
+     "label": "Manufacturing",
+     "rate": 113.0,
+     "total": 26.2
+    },
+    {
+     "label": "Construction",
+     "rate": 106.0,
+     "total": 29.3
+    },
+    {
+     "label": "Administrative and support services",
+     "rate": 83.0,
+     "total": 7.1
+    }
+   ],
+   "lowest3_by_rate": [
+    {
+     "label": "Financial and insurance services",
+     "rate": 8.0,
+     "total": 0.8
+    },
+    {
+     "label": "Professional, scientific, and technical services",
+     "rate": 18.0,
+     "total": 4.3
+    },
+    {
+     "label": "Information media and telecommunications",
+     "rate": 19.0,
+     "total": 0.6
+    }
+   ]
+  }
+ },
+ "reconciliation": {
+  "table1_blocks_2025": {
+   "ethnic": {
+    "n": 6,
+    "sum_k": 209.5,
+    "minus_total": 8.5,
+    "items": [
+     {
+      "label": "European",
+      "male": 72.2,
+      "female": 30.2,
+      "total": 102.4,
+      "pct": 51.0,
+      "fte_k": 1700.0,
+      "rate": 60.0
+     },
+     {
+      "label": "Māori",
+      "male": 14.9,
+      "female": 6.5,
+      "total": 21.4,
+      "pct": 11.0,
+      "fte_k": 355.0,
+      "rate": 60.0
+     },
+     {
+      "label": "Pacific peoples",
+      "male": 9.9,
+      "female": 3.4,
+      "total": 13.3,
+      "pct": 7.0,
+      "fte_k": 165.0,
+      "rate": 80.0
+     },
+     {
+      "label": "Asian",
+      "male": 18.0,
+      "female": 8.4,
+      "total": 26.5,
+      "pct": 13.0,
+      "fte_k": 533.0,
+      "rate": 50.0
+     },
+     {
+      "label": "Other(6)",
+      "male": 7.5,
+      "female": 3.5,
+      "total": 11.0,
+      "pct": 5.0,
+      "fte_k": 76.0,
+      "rate": 146.0
+     },
+     {
+      "label": "Not specified(7)(8)",
+      "male": 19.4,
+      "female": 15.2,
+      "total": 34.9,
+      "pct": 17.0,
+      "fte_k": null,
+      "rate": null
+     }
+    ]
+   },
+   "region": {
+    "n": 12,
+    "sum_k": 200.9,
+    "minus_total": -0.1,
+    "items": [
+     {
+      "label": "Northland",
+      "male": 5.8,
+      "female": 2.7,
+      "total": 8.5,
+      "pct": 4.0,
+      "fte_k": 80.0,
+      "rate": 107.0
+     },
+     {
+      "label": "Auckland",
+      "male": 38.1,
+      "female": 19.0,
+      "total": 57.3,
+      "pct": 28.0,
+      "fte_k": 890.0,
+      "rate": 64.0
+     },
+     {
+      "label": "Waikato",
+      "male": 14.1,
+      "female": 6.9,
+      "total": 21.0,
+      "pct": 10.0,
+      "fte_k": 237.0,
+      "rate": 89.0
+     },
+     {
+      "label": "Bay of Plenty",
+      "male": 9.3,
+      "female": 4.2,
+      "total": 13.4,
+      "pct": 7.0,
+      "fte_k": 160.0,
+      "rate": 84.0
+     },
+     {
+      "label": "Gisborne/Hawke's Bay",
+      "male": 8.7,
+      "female": 3.5,
+      "total": 12.2,
+      "pct": 6.0,
+      "fte_k": 104.0,
+      "rate": 117.0
+     },
+     {
+      "label": "Taranaki",
+      "male": 3.6,
+      "female": 1.7,
+      "total": 5.4,
+      "pct": 3.0,
+      "fte_k": 58.0,
+      "rate": 93.0
+     },
+     {
+      "label": "Manawatū-Whanganui",
+      "male": 7.3,
+      "female": 3.3,
+      "total": 10.7,
+      "pct": 5.0,
+      "fte_k": 123.0,
+      "rate": 87.0
+     },
+     {
+      "label": "Wellington",
+      "male": 9.7,
+      "female": 5.2,
+      "total": 15.0,
+      "pct": 7.0,
+      "fte_k": 290.0,
+      "rate": 52.0
+     },
+     {
+      "label": "Tasman/Nelson/Marlborough/West Coast",
+      "male": 5.9,
+      "female": 2.5,
+      "total": 8.4,
+      "pct": 4.0,
+      "fte_k": 95.0,
+      "rate": 89.0
+     },
+     {
+      "label": "Canterbury",
+      "male": 18.3,
+      "female": 8.8,
+      "total": 27.1,
+      "pct": 13.0,
+      "fte_k": 346.0,
+      "rate": 78.0
+     },
+     {
+      "label": "Otago/Southland",
+      "male": 14.0,
+      "female": 6.6,
+      "total": 20.6,
+      "pct": 10.0,
+      "fte_k": 186.0,
+      "rate": 111.0
+     },
+     {
+      "label": "Other(10) and unspecified",
+      "male": 0.9,
+      "female": 0.4,
+      "total": 1.3,
+      "pct": 1.0,
+      "fte_k": null,
+      "rate": null
+     }
+    ]
+   },
+   "scene": {
+    "n": 10,
+    "sum_k": 201.1,
+    "minus_total": 0.1,
+    "items": [
+     {
+      "label": "Home",
+      "male": 16.8,
+      "female": 8.9,
+      "total": 25.7,
+      "pct": 13.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "School",
+      "male": 0.9,
+      "female": 3.5,
+      "total": 4.4,
+      "pct": 2.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Place of medical treatment",
+      "male": 1.0,
+      "female": 3.4,
+      "total": 4.5,
+      "pct": 2.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Place of recreation or sports",
+      "male": 3.3,
+      "female": 1.6,
+      "total": 5.0,
+      "pct": 2.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Road or street",
+      "male": 3.2,
+      "female": 1.2,
+      "total": 4.4,
+      "pct": 2.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Commercial or service location",
+      "male": 47.2,
+      "female": 22.2,
+      "total": 69.5,
+      "pct": 35.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Industrial place",
+      "male": 34.8,
+      "female": 9.6,
+      "total": 44.6,
+      "pct": 22.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Farm",
+      "male": 9.6,
+      "female": 3.4,
+      "total": 13.0,
+      "pct": 6.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Other",
+      "male": 17.6,
+      "female": 10.0,
+      "total": 27.6,
+      "pct": 14.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Not specified",
+      "male": 1.4,
+      "female": 0.9,
+      "total": 2.4,
+      "pct": 1.0,
+      "fte_k": null,
+      "rate": null
+     }
+    ]
+   },
+   "body_site": {
+    "n": 10,
+    "sum_k": 200.8,
+    "minus_total": -0.2,
+    "items": [
+     {
+      "label": "Head and neck",
+      "male": 22.7,
+      "female": 8.6,
+      "total": 31.3,
+      "pct": 16.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Thorax (including chest, heart, lung, upper back/spine)",
+      "male": 6.6,
+      "female": 3.2,
+      "total": 9.8,
+      "pct": 5.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Abdomen (including pelvis, kidney, lower back/spine)",
+      "male": 25.4,
+      "female": 12.8,
+      "total": 38.2,
+      "pct": 19.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Unspecified internal organ",
+      "male": 0.6,
+      "female": 0.3,
+      "total": 0.8,
+      "pct": 0.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Upper limb/shoulder, excluding hand/wrist",
+      "male": 20.6,
+      "female": 10.5,
+      "total": 31.2,
+      "pct": 16.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Wrist and hand",
+      "male": 26.0,
+      "female": 11.2,
+      "total": 37.3,
+      "pct": 19.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Lower limb, excluding ankle and foot",
+      "male": 17.0,
+      "female": 8.5,
+      "total": 25.6,
+      "pct": 13.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Ankle and foot",
+      "male": 10.4,
+      "female": 6.2,
+      "total": 16.7,
+      "pct": 8.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Multiple locations",
+      "male": 0.5,
+      "female": 0.2,
+      "total": 0.7,
+      "pct": 0.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Unobtainable",
+      "male": 5.9,
+      "female": 3.3,
+      "total": 9.2,
+      "pct": 5.0,
+      "fte_k": null,
+      "rate": null
+     }
+    ]
+   },
+   "occupation": {
+    "n": 10,
+    "sum_k": 200.8,
+    "minus_total": -0.2,
+    "items": [
+     {
+      "label": "Legislators, administrators, and managers",
+      "male": 6.8,
+      "female": 4.8,
+      "total": 11.5,
+      "pct": 6.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Professionals",
+      "male": 6.5,
+      "female": 11.0,
+      "total": 17.5,
+      "pct": 9.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Technicians and associate professionals",
+      "male": 8.5,
+      "female": 9.1,
+      "total": 17.6,
+      "pct": 9.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Clerks",
+      "male": 2.7,
+      "female": 3.1,
+      "total": 5.7,
+      "pct": 3.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Service and sales workers",
+      "male": 10.9,
+      "female": 14.7,
+      "total": 25.7,
+      "pct": 13.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Agriculture and fishery workers",
+      "male": 20.6,
+      "female": 6.9,
+      "total": 27.5,
+      "pct": 14.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Trades workers",
+      "male": 30.4,
+      "female": 1.4,
+      "total": 31.8,
+      "pct": 16.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Plant and machine operators and assemblers",
+      "male": 25.3,
+      "female": 3.6,
+      "total": 28.9,
+      "pct": 14.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Elementary occupations",
+      "male": 14.2,
+      "female": 5.2,
+      "total": 19.4,
+      "pct": 10.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Not specified",
+      "male": 9.9,
+      "female": 5.2,
+      "total": 15.2,
+      "pct": 8.0,
+      "fte_k": null,
+      "rate": null
+     }
+    ]
+   },
+   "payment_type": {
+    "n": 4,
+    "sum_k": 201.0,
+    "minus_total": 0.0,
+    "items": [
+     {
+      "label": "Work-related fatalities",
+      "male": null,
+      "female": null,
+      "total": 0.1,
+      "pct": 0.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Independence allowance/rehabilitation payments(14)",
+      "male": null,
+      "female": null,
+      "total": 19.2,
+      "pct": 10.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Loss of earnings compensation(15)",
+      "male": null,
+      "female": null,
+      "total": 25.1,
+      "pct": 13.0,
+      "fte_k": null,
+      "rate": null
+     },
+     {
+      "label": "Medical fees only",
+      "male": null,
+      "female": null,
+      "total": 156.6,
+      "pct": 78.0,
+      "fte_k": null,
+      "rate": null
+     }
+    ]
+   }
+  },
+  "table2_2025": {
+   "type_subtotals": {
+    "Subtotal injury, poisoning, and consequences of external causes": 186.3,
+    "Subtotal gradual onset": 5.6
+   },
+   "type_subtotal_sum_k": 191.9,
+   "type_detail_rows_sum_k": 200.8,
+   "type_total_from_blocks_k": 201.0,
+   "industry_level1_sum_k": 201.1,
+   "industry_level1_minus_total": 0.1
+  },
+  "table3_2025": {
+   "age_sum_k": 201.1,
+   "age_minus_total": 0.1,
+   "employment_sum_k": 200.9,
+   "employment_minus_total": -0.1
+  },
+  "table7": {
+   "2025_provisional_2025": {
+    "total": 57.0,
+    "blocks": {
+     "sex": {
+      "sum": 57,
+      "diff": 0.0,
+      "n_items": 2
+     },
+     "age": {
+      "sum": 57,
+      "diff": 0.0,
+      "n_items": 7
+     },
+     "ethnic": {
+      "sum": 57,
+      "diff": 0.0,
+      "n_items": 6
+     },
+     "region": {
+      "sum": 57,
+      "diff": 0.0,
+      "n_items": 12
+     },
+     "industry": {
+      "sum": 54,
+      "diff": -3.0,
+      "n_items": 20
+     },
+     "occupation": {
+      "sum": 63,
+      "diff": 6.0,
+      "n_items": 10
+     }
+    },
+    "industry_not_specified": {
+     "count": 27.0,
+     "pct_printed": 47.0,
+     "pct_of_total_calc": 47.4
+    },
+    "occupation_not_specified": {
+     "count": 36.0,
+     "pct_printed": 63.0,
+     "pct_of_total_calc": 63.2
+    },
+    "male": {
+     "label": "Male",
+     "count": 51.0,
+     "pct": 89.0
+    },
+    "female": {
+     "label": "Female",
+     "count": 6.0,
+     "pct": 11.0
+    }
+   },
+   "2025_final_2024": {
+    "total": 69.0,
+    "blocks": {
+     "sex": {
+      "sum": 72,
+      "diff": 3.0,
+      "n_items": 2
+     },
+     "age": {
+      "sum": 69,
+      "diff": 0.0,
+      "n_items": 7
+     },
+     "ethnic": {
+      "sum": 75,
+      "diff": 6.0,
+      "n_items": 6
+     },
+     "region": {
+      "sum": 72,
+      "diff": 3.0,
+      "n_items": 12
+     },
+     "industry": {
+      "sum": 63,
+      "diff": -6.0,
+      "n_items": 20
+     },
+     "occupation": {
+      "sum": 69,
+      "diff": 0.0,
+      "n_items": 10
+     }
+    },
+    "industry_not_specified": {
+     "count": 33.0,
+     "pct_printed": 48.0,
+     "pct_of_total_calc": 47.8
+    },
+    "occupation_not_specified": {
+     "count": 48.0,
+     "pct_printed": 70.0,
+     "pct_of_total_calc": 69.6
+    },
+    "male": {
+     "label": "Male",
+     "count": 72.0,
+     "pct": 104.0
+    },
+    "female": {
+     "label": "Female",
+     "count": 0.0,
+     "pct": 0.0
+    }
+   },
+   "2025_final_2023": {
+    "total": 84.0,
+    "blocks": {
+     "sex": {
+      "sum": 87,
+      "diff": 3.0,
+      "n_items": 2
+     },
+     "age": {
+      "sum": 78,
+      "diff": -6.0,
+      "n_items": 7
+     },
+     "ethnic": {
+      "sum": 81,
+      "diff": -3.0,
+      "n_items": 6
+     },
+     "region": {
+      "sum": 84,
+      "diff": 0.0,
+      "n_items": 12
+     },
+     "industry": {
+      "sum": 78,
+      "diff": -6.0,
+      "n_items": 20
+     },
+     "occupation": {
+      "sum": 87,
+      "diff": 3.0,
+      "n_items": 10
+     }
+    },
+    "industry_not_specified": {
+     "count": 36.0,
+     "pct_printed": 43.0,
+     "pct_of_total_calc": 42.9
+    },
+    "occupation_not_specified": {
+     "count": 48.0,
+     "pct_printed": 57.0,
+     "pct_of_total_calc": 57.1
+    },
+    "male": {
+     "label": "Male",
+     "count": 78.0,
+     "pct": 93.0
+    },
+    "female": {
+     "label": "Female",
+     "count": 9.0,
+     "pct": 11.0
+    }
+   },
+   "2023_provisional_2023": {
+    "total": 54.0,
+    "blocks": {
+     "sex": {
+      "sum": 54,
+      "diff": 0.0,
+      "n_items": 2
+     },
+     "age": {
+      "sum": 57,
+      "diff": 3.0,
+      "n_items": 7
+     },
+     "ethnic": {
+      "sum": 54,
+      "diff": 0.0,
+      "n_items": 6
+     },
+     "region": {
+      "sum": 54,
+      "diff": 0.0,
+      "n_items": 12
+     },
+     "industry": {
+      "sum": 57,
+      "diff": 3.0,
+      "n_items": 20
+     },
+     "occupation": {
+      "sum": 54,
+      "diff": 0.0,
+      "n_items": 10
+     }
+    },
+    "industry_not_specified": {
+     "count": 21.0,
+     "pct_printed": 39.0,
+     "pct_of_total_calc": 38.9
+    },
+    "occupation_not_specified": {
+     "count": 27.0,
+     "pct_printed": 50.0,
+     "pct_of_total_calc": 50.0
+    },
+    "male": {
+     "label": "Male",
+     "count": 48.0,
+     "pct": 89.0
+    },
+    "female": {
+     "label": "Female",
+     "count": 6.0,
+     "pct": 11.0
+    }
+   },
+   "2023_final_2022": {
+    "total": 81.0,
+    "blocks": {
+     "sex": {
+      "sum": 81,
+      "diff": 0.0,
+      "n_items": 2
+     },
+     "age": {
+      "sum": 84,
+      "diff": 3.0,
+      "n_items": 7
+     },
+     "ethnic": {
+      "sum": 81,
+      "diff": 0.0,
+      "n_items": 6
+     },
+     "region": {
+      "sum": 81,
+      "diff": 0.0,
+      "n_items": 12
+     },
+     "industry": {
+      "sum": 87,
+      "diff": 6.0,
+      "n_items": 20
+     },
+     "occupation": {
+      "sum": 81,
+      "diff": 0.0,
+      "n_items": 10
+     }
+    },
+    "industry_not_specified": {
+     "count": 39.0,
+     "pct_printed": 48.0,
+     "pct_of_total_calc": 48.1
+    },
+    "occupation_not_specified": {
+     "count": 39.0,
+     "pct_printed": 48.0,
+     "pct_of_total_calc": 48.1
+    },
+    "male": {
+     "label": "Male",
+     "count": 75.0,
+     "pct": 93.0
+    },
+    "female": {
+     "label": "Female",
+     "count": 6.0,
+     "pct": 7.0
+    }
+   }
+  },
+  "table5_vs_table2_2025": [
+   {
+    "industry": "Agriculture, forestry, and fishing",
+    "table5_2025": 18.3,
+    "table2_2025": 18.3,
+    "match": true
+   },
+   {
+    "industry": "Mining",
+    "table5_2025": 0.5,
+    "table2_2025": 0.5,
+    "match": true
+   },
+   {
+    "industry": "Manufacturing",
+    "table5_2025": 26.2,
+    "table2_2025": 26.2,
+    "match": true
+   },
+   {
+    "industry": "Electricity, gas, water, and waste services",
+    "table5_2025": 1.7,
+    "table2_2025": 1.7,
+    "match": true
+   },
+   {
+    "industry": "Construction",
+    "table5_2025": 29.3,
+    "table2_2025": 29.3,
+    "match": true
+   },
+   {
+    "industry": "Wholesale trade",
+    "table5_2025": 6.9,
+    "table2_2025": 6.9,
+    "match": true
+   },
+   {
+    "industry": "Retail trade",
+    "table5_2025": 12.0,
+    "table2_2025": 12.0,
+    "match": true
+   },
+   {
+    "industry": "Accommodation and food services",
+    "table5_2025": 7.1,
+    "table2_2025": 7.1,
+    "match": true
+   },
+   {
+    "industry": "Transport, postal, and warehousing",
+    "table5_2025": 9.2,
+    "table2_2025": 9.2,
+    "match": true
+   },
+   {
+    "industry": "Information media and telecommunications",
+    "table5_2025": 0.6,
+    "table2_2025": 0.6,
+    "match": true
+   },
+   {
+    "industry": "Financial and insurance services",
+    "table5_2025": 0.8,
+    "table2_2025": 0.8,
+    "match": true
+   },
+   {
+    "industry": "Rental, hiring, and real estate services",
+    "table5_2025": 2.9,
+    "table2_2025": 2.9,
+    "match": true
+   },
+   {
+    "industry": "Professional, scientific, and technical services",
+    "table5_2025": 4.3,
+    "table2_2025": 4.3,
+    "match": true
+   },
+   {
+    "industry": "Administrative and support services",
+    "table5_2025": 7.1,
+    "table2_2025": 7.1,
+    "match": true
+   },
+   {
+    "industry": "Public administration and safety",
+    "table5_2025": 7.3,
+    "table2_2025": 7.3,
+    "match": true
+   },
+   {
+    "industry": "Education and training",
+    "table5_2025": 9.5,
+    "table2_2025": 9.5,
+    "match": true
+   },
+   {
+    "industry": "Health care and social assistance",
+    "table5_2025": 16.2,
+    "table2_2025": 16.2,
+    "match": true
+   },
+   {
+    "industry": "Arts and recreation services",
+    "table5_2025": 6.1,
+    "table2_2025": 6.1,
+    "match": true
+   },
+   {
+    "industry": "Other services",
+    "table5_2025": 5.9,
+    "table2_2025": 5.9,
+    "match": true
+   },
+   {
+    "industry": "Not specified",
+    "table5_2025": 29.2,
+    "table2_2025": 29.2,
+    "match": true
+   }
+  ],
+  "table5_vs_table2_trends_2009_2025": {
+   "cells": 340,
+   "mismatches": 0,
+   "mismatch_list": []
+  },
+  "rec_counts": {
+   "design": 10,
+   "rounding": 11,
+   "pass": 4,
+   "conflict": 7,
+   "gap": 3
+  }
+ },
+ "release_events": {
+  "2025_release": {
+   "published": "2026-09-23 10:45:00",
+   "contains": "provisional statistics for work-related claims for injuries in the 2025 calendar year; updated statistics for 2024 and 2023",
+   "next_release": "Injury statistics - work-related claims: 2026 will be released in September 2027",
+   "page_tokens": {
+    "A total of 201,000 work-related claims were made in 2025 (down 11,500 from 2024)": true,
+    "This release contains provisional statistics for work-related claims for injuries in the 2025 calendar year": true,
+    "will be released in September 2027": true
+   }
+  },
+  "2024_release_withdrawn": {
+   "page_date": "2025-10-17 10:45:00",
+   "notice_date": "23 September 2026",
+   "notice": "We have removed the Excel tables and key facts from this page because of errors in the data. See Injury statistics - work-related claims: 2025 for the corrected data, which are now included in the final tables for 2024, updated trend data, and the final tables for 2023.",
+   "no_xlsx_links": true,
+   "residual_next_release_sentence": true,
+   "tokens": {
+    "removed the Excel tables and key facts from this page because of errors in the data": true,
+    "23 September 2026": true,
+    "corrected data": true,
+    "final tables for 2024, updated trend data, and the final tables for 2023": true,
+    "will be released in September 2026": true
+   },
+   "quantification": "original 2024 release workbooks are unavailable; error magnitude, affected indicators and direction cannot be derived from the official page"
+  },
+  "2023_release_archive": {
+   "published": "2024-09-24 10:45:00",
+   "contains": "provisional statistics for work-related claims for injuries in the 2023 calendar year; final statistics for 2022",
+   "tokens": {
+    "A total of 226,600 work-related injury claims were made in 2023 (up 1,200 from 2022)": true,
+    "was 86 claims per 1,000 full-time equivalent employees": true,
+    "This is the lowest rate since the start of the series in 2002": true,
+    "There were 43,200 work-related injury claims involving entitlement payments in 2023, the same number as in 2022": true,
+    "The total number of fatal work-related injury claims in 2023 was 54": true,
+    "down from 81 in 2022": true,
+    "This is the lowest number of fatal claims in a single year since the start of the series in 2002": true,
+    "Trades workers had the highest number of claims by occupation in 2023, with 39,000 claims": true
+   }
+  },
+  "reporting_cutoff_conflict": {
+   "workbook_year_tables": "Reported by 20 June 2026",
+   "trends_table1_note2": "Claims are only included if they had been accepted and reported by 20 June 2026",
+   "datainfo_2025_data_collection": "Both these are as reported by 28 July 2026",
+   "datainfo_data_quality_general": "accepted by 20 June 2025; reference period says provisional 2024 and final 2023; as reported by 20 June 2025",
+   "distinct_dates": [
+    "2025-06-20",
+    "2026-06-20",
+    "2026-07-28"
+   ],
+   "resolution": "not resolved by official explanation; both 20 June 2026 and 28 July 2026 retained, no single date chosen"
+  },
+  "datainfo_historical_errors": {
+   "aep_from_2015": true,
+   "aep_overcount_2_6_pct": true,
+   "aep_overcount_releases": [
+    "2014 (2015-10-15)",
+    "2015 (2016-11-28)",
+    "2016 (2017-08-31)"
+   ],
+   "aep_corrected_in_2017_release": true,
+   "aep_type_2012_14": true,
+   "aep_body_site_2012_15": true,
+   "ed_under_3h_excluded": true,
+   "occupation_rates_unavailable": true,
+   "industry_below_l1_not_recommended": true,
+   "hlfs_redeveloped_2016": true,
+   "hlfs_rebase_2025_07_02": true,
+   "rates_revised_back_to_2018": true,
+   "percentages_from_unrounded_except_fatal": true,
+   "random_rounding_base_3": true,
+   "nonfatal_rounded_hundred": true
+  },
+  "sioi_context": {
+   "release_date": "2026-11-25",
+   "tokens": {
+    "undercounted by 12": true,
+    "undercounted by 17": true,
+    "2023 and 2024 releases have been removed": true,
+    "modernised data processing system for injury statistics": true,
+    "incorrect in the legacy system": true
+   },
+   "scoop_tokens": {
+    "undercounted by 12": true,
+    "undercounted by 17": true,
+    "2023 and 2024 releases have been removed": true
+   },
+   "boundary": "SIOI and WRC are separate products with different denominators, outcomes and release cycles; the 2023/2024 SIOI undercounts are context only and not an estimate of WRC error magnitude"
+  }
+ },
+ "robustness": {
+  "S1_2023_release_series_2002_2023": {
+   "purpose": "check whether pre-2024 conclusions depend on using the 2025 release series",
+   "claims_trend_2025release": {
+    "beta_log": -0.00623,
+    "se_hc1": 0.001421,
+    "annual_pct_change": -0.621,
+    "ci95_low": -0.897,
+    "ci95_high": -0.344,
+    "p_value": 1.163e-05,
+    "r2": 0.3388,
+    "n": 22
+   },
+   "claims_trend_2023release": {
+    "beta_log": -0.006316,
+    "se_hc1": 0.001393,
+    "annual_pct_change": -0.63,
+    "ci95_low": -0.901,
+    "ci95_high": -0.358,
+    "p_value": 5.816e-06,
+    "r2": 0.3477,
+    "n": 22
+   },
+   "rate_trend_2025release": {
+    "beta_log": -0.025908,
+    "se_hc1": 0.000877,
+    "annual_pct_change": -2.558,
+    "ci95_low": -2.725,
+    "ci95_high": -2.39,
+    "p_value": 0.0,
+    "r2": 0.9684,
+    "n": 22
+   },
+   "rate_trend_2023release": {
+    "beta_log": -0.02648,
+    "se_hc1": 0.000803,
+    "annual_pct_change": -2.613,
+    "ci95_low": -2.766,
+    "ci95_high": -2.46,
+    "p_value": 0.0,
+    "r2": 0.9717,
+    "n": 22
+   },
+   "claims_2023_2025release_k": 228.7,
+   "claims_2023_2023release_k": 226.6,
+   "rate_2023_2025release": 88.0,
+   "rate_2023_2023release": 86.0,
+   "endpoint_2002_2023_claims_pct_2025release": -11.49,
+   "endpoint_2002_2023_claims_pct_2023release": -12.31,
+   "direction_same": true
+  },
+  "S2_exclude_2020_2021": {
+   "purpose": "check whether pandemic years drive the 2002-2025 trends",
+   "years_n": 22,
+   "claims_trend": {
+    "beta_log": -0.007537,
+    "se_hc1": 0.001457,
+    "annual_pct_change": -0.751,
+    "ci95_low": -1.034,
+    "ci95_high": -0.467,
+    "p_value": 2.299e-07,
+    "r2": 0.4552,
+    "n": 22
+   },
+   "rate_trend": {
+    "beta_log": -0.026718,
+    "se_hc1": 0.000914,
+    "annual_pct_change": -2.636,
+    "ci95_low": -2.811,
+    "ci95_high": -2.462,
+    "p_value": 0.0,
+    "r2": 0.9719,
+    "n": 22
+   },
+   "claims_full_trend": {
+    "beta_log": -0.007269,
+    "se_hc1": 0.001339,
+    "annual_pct_change": -0.724,
+    "ci95_low": -0.985,
+    "ci95_high": -0.463,
+    "p_value": 5.721e-08,
+    "r2": 0.4569,
+    "n": 24
+   },
+   "rate_full_trend": {
+    "beta_log": -0.026733,
+    "se_hc1": 0.000829,
+    "annual_pct_change": -2.638,
+    "ci95_low": -2.796,
+    "ci95_high": -2.48,
+    "p_value": 0.0,
+    "r2": 0.9737,
+    "n": 24
+   },
+   "direction_same": true
+  },
+  "S3_exclude_2012_2014_type_anomaly": {
+   "purpose": "check whether the Other and undefined share outside 2012-2014 stays near the pre-break level",
+   "share_2011_pct": 3.31,
+   "share_2015_pct": 4.11,
+   "share_2025_pct": 4.53,
+   "share_excluding_2012_2014_min_pct": 2.79,
+   "share_excluding_2012_2014_min_year": 2002,
+   "share_excluding_2012_2014_max_pct": 4.94,
+   "share_excluding_2012_2014_max_year": 2023,
+   "mean_share_excluding_2012_2014_pct": 3.83,
+   "mean_share_all_24_yrs_pct": 5.39,
+   "excess_2012_2014_vs_2011_k": 84.2,
+   "excess_2012_2014_vs_2015_k": 79.0,
+   "conclusion": "outside 2012-2014 the share stays between 2.79% (2002) and 4.94% (2023)"
+  },
+  "S4_industry_2007_2025": {
+   "purpose": "avoid the 2002-2006 duplicated rows in trends Table 5",
+   "n_years": 19,
+   "not_specified_share_2007_pct": 24.62,
+   "not_specified_share_2009_pct": 16.18,
+   "not_specified_share_2025_pct": 14.53,
+   "not_specified_claims_trend_2007_2025": {
+    "beta_log": -0.026305,
+    "se_hc1": 0.015027,
+    "annual_pct_change": -2.596,
+    "ci95_low": -5.423,
+    "ci95_high": 0.315,
+    "p_value": 0.08003,
+    "r2": 0.1944,
+    "n": 19
+   },
+   "not_specified_claims_trend_2007_2025_linear_pp": {
+    "slope_per_year": -0.3761,
+    "se_hc1": 0.2085,
+    "ci95_low": -0.7847,
+    "ci95_high": 0.0326,
+    "p_value": 0.07126,
+    "n": 19
+   },
+   "max_abs_sum_excess_2007_2025_k": 0.3,
+   "direction_same_as_full": true
+  },
+  "S5_two_denominators": {
+   "purpose": "compare published FTE with implied FTE derived from claims/rate and recompute rates",
+   "years": {
+    "2023": {
+     "published_fte_k": 2600.0,
+     "implied_fte_k": 2598.9,
+     "diff_k": 1.1,
+     "pct_diff": 0.04,
+     "published_rate": 88.0,
+     "rate_from_published_fte": 87.96
+    },
+    "2024": {
+     "published_fte_k": 2593.0,
+     "implied_fte_k": 2591.5,
+     "diff_k": 1.5,
+     "pct_diff": 0.06,
+     "published_rate": 82.0,
+     "rate_from_published_fte": 81.95
+    },
+    "2025": {
+     "published_fte_k": 2569.0,
+     "implied_fte_k": 2576.9,
+     "diff_k": -7.9,
+     "pct_diff": -0.31,
+     "published_rate": 78.0,
+     "rate_from_published_fte": 78.24
+    }
+   },
+   "rate_diff_pp": {
+    "2023": {
+     "published_rate": 88.0,
+     "rate_from_published_fte": 87.96,
+     "diff": -0.04
+    },
+    "2024": {
+     "published_rate": 82.0,
+     "rate_from_published_fte": 81.95,
+     "diff": -0.05
+    },
+    "2025": {
+     "published_rate": 78.0,
+     "rate_from_published_fte": 78.24,
+     "diff": 0.24
+    }
+   },
+   "implied_fte_change_2002_2025_pct": 53.58,
+   "implied_fte_trend": {
+    "beta_log": 0.019464,
+    "se_hc1": 0.000673,
+    "annual_pct_change": 1.965,
+    "ci95_low": 1.831,
+    "ci95_high": 2.1,
+    "p_value": 0.0,
+    "r2": 0.9524,
+    "n": 24
+   },
+   "conclusion": "published FTE differs from implied FTE by at most 7.9 thousand (0.31%) and recomputed rates round to the published rates"
+  },
+  "S6_table5_vs_table2_2009_2025": {
+   "purpose": "check whether the experimental industry series matches the main Table 2 series where both are published",
+   "cells_compared": 340,
+   "cells_mismatched": 0,
+   "mismatches": [],
+   "conclusion": "all 340 cells (20 industries x 17 years) equal"
+  },
+  "S7_fatal_rounding_and_revision": {
+   "purpose": "quantify how random rounding to base 3 and provisional-to-final revision affect fatal claims",
+   "block_mismatch_diffs": {
+    "2025_provisional_2025": {
+     "industry": -3.0,
+     "occupation": 6.0
+    },
+    "2025_final_2024": {
+     "sex": 3.0,
+     "ethnic": 6.0,
+     "region": 3.0,
+     "industry": -6.0
+    },
+    "2025_final_2023": {
+     "sex": 3.0,
+     "age": -6.0,
+     "ethnic": -3.0,
+     "industry": -6.0,
+     "occupation": 3.0
+    },
+    "2023_provisional_2023": {
+     "age": 3.0,
+     "industry": 3.0
+    },
+    "2023_final_2022": {
+     "age": 3.0,
+     "industry": 6.0
+    }
+   },
+   "n_versions_with_any_block_mismatch": 5,
+   "2023_provisional_to_final": {
+    "provisional": 54.0,
+    "final": 84.0,
+    "diff": 30.0,
+    "pct": 55.56
+   },
+   "2024_male_vs_total": {
+    "male": 72.0,
+    "male_pct_printed": 104.0,
+    "total": 69
+   },
+   "2024_2025_change_pct": -17.39,
+   "conclusion": "all five fatal tables show at least one block not summing to total; 2023 provisional total 54 revised to 84 (+55.56%); 2025 total 57 is provisional"
+  }
+ },
+ "external_comparisons": {
+  "E1_2025_release_page_20_items": {
+   "n_items": 20,
+   "n_pass": 20,
+   "items": [
+    {
+     "id": "E1-01",
+     "fact": "total 201,000 claims in 2025",
+     "tokens": [
+      "A total of 201,000 work-related claims were made in 2025"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-02",
+     "fact": "down 11,500 from 2024",
+     "tokens": [
+      "down 11,500 from 2024"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-03",
+     "fact": "incidence rate 78 per 1,000 FTEs",
+     "tokens": [
+      "78 claims per 1,000 full-time equivalent employees"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-04",
+     "fact": "91 percent of claimants made only one claim",
+     "tokens": [
+      "91 percent of claimants made only one work-related injury claim"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-05",
+     "fact": "males 97 per 1,000 FTEs (68 percent)",
+     "tokens": [
+      "97 claims per 1,000 FTEs",
+      "(68 percent of total claims)"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-06",
+     "fact": "females 56 per 1,000 FTEs (32 percent)",
+     "tokens": [
+      "56 claims per 1,000 FTEs",
+      "(32 percent of total claims)"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-07",
+     "fact": "age 75+ rate 116",
+     "tokens": [
+      "116 claims per 1,000 FTEs"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-08",
+     "fact": "age 15-24 rate 101",
+     "tokens": [
+      "101 claims per 1,000 FTEs"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-09",
+     "fact": "trades workers 31,800 claims (16 percent)",
+     "tokens": [
+      "31,800 claims"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-10",
+     "fact": "clerks 5,700 claims (3 percent)",
+     "tokens": [
+      "5,700 claims"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-11",
+     "fact": "agriculture rate 132",
+     "tokens": [
+      "132 for agriculture, forestry, and fishing"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-12",
+     "fact": "arts rate 123",
+     "tokens": [
+      "123 for arts and recreation services"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-13",
+     "fact": "manufacturing rate 113",
+     "tokens": [
+      "113 for manufacturing"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-14",
+     "fact": "construction rate 106",
+     "tokens": [
+      "106 for construction"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-15",
+     "fact": "Gisborne/Hawke's Bay rate 117",
+     "tokens": [
+      "117 for Gisborne/Hawke"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-16",
+     "fact": "Otago/Southland rate 111",
+     "tokens": [
+      "111 for Otago/Southland"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-17",
+     "fact": "Northland rate 107",
+     "tokens": [
+      "107 for Northland"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-18",
+     "fact": "lowest rates Wellington 52 and Auckland 64",
+     "tokens": [
+      "52 for Wellington",
+      "64 for Auckland"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-19",
+     "fact": "abdomen 38,200 and wrist/hand 37,300",
+     "tokens": [
+      "38,200 claims",
+      "37,300 claims"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E1-20",
+     "fact": "soft tissue 134,200 and industrial deafness 3,700",
+     "tokens": [
+      "134,200 claims",
+      "3,700 claims"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    }
+   ]
+  },
+  "E2_2023_release_page_8_items": {
+   "n_items": 8,
+   "n_pass": 8,
+   "items": [
+    {
+     "id": "E2-01",
+     "fact": "226,600 claims in 2023",
+     "tokens": [
+      "A total of 226,600 work-related injury claims were made in 2023"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E2-02",
+     "fact": "up 1,200 from 2022",
+     "tokens": [
+      "up 1,200 from 2022"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E2-03",
+     "fact": "rate 86 per 1,000 FTEs",
+     "tokens": [
+      "was 86 claims per 1,000 full-time equivalent employees"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E2-04",
+     "fact": "lowest rate since 2002 (as published)",
+     "tokens": [
+      "This is the lowest rate since the start of the series in 2002"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E2-05",
+     "fact": "43,200 entitlement claims same as 2022",
+     "tokens": [
+      "There were 43,200 work-related injury claims involving entitlement payments in 2023, the same number as in 2022"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E2-06",
+     "fact": "fatal 54, down from 81 in 2022",
+     "tokens": [
+      "The total number of fatal work-related injury claims in 2023 was 54",
+      "down from 81 in 2022"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E2-07",
+     "fact": "lowest fatal claims since 2002 (as published)",
+     "tokens": [
+      "This is the lowest number of fatal claims in a single year since the start of the series in 2002"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    },
+    {
+     "id": "E2-08",
+     "fact": "trades workers 39,000 claims",
+     "tokens": [
+      "Trades workers had the highest number of claims by occupation in 2023, with 39,000 claims"
+     ],
+     "page_tokens_found": true,
+     "workbook_condition": true,
+     "pass": true
+    }
+   ]
+  },
+  "E3_datainfo_snapshots": {
+   "n_items": 8,
+   "n_pass": 8,
+   "items": [
+    {
+     "id": "E3-01",
+     "fact": "DataInfo+ 2025 data collection says as reported by 28 July 2026",
+     "pass": true
+    },
+    {
+     "id": "E3-02",
+     "fact": "Data Quality General still says accepted by 20 June 2025",
+     "pass": true
+    },
+    {
+     "id": "E3-03",
+     "fact": "Data Quality General still describes 2024 provisional and 2023 final reference period",
+     "pass": true
+    },
+    {
+     "id": "E3-04",
+     "fact": "AEP from 2015 and past 2.6% overcount documented",
+     "pass": true
+    },
+    {
+     "id": "E3-05",
+     "fact": "AEP type 2012-14 Other and undefined and body site 2012-15 Unobtainable documented",
+     "pass": true
+    },
+    {
+     "id": "E3-06",
+     "fact": "HLFS 2016 redevelopment and 2 July 2025 rebase documented; rates revised back to 2018",
+     "pass": true
+    },
+    {
+     "id": "E3-07",
+     "fact": "ED under 3 hours excluded; occupation rates unavailable; industry below L1 not recommended",
+     "pass": true
+    },
+    {
+     "id": "E3-08",
+     "fact": "rounding: fatal base 3 random, non-fatal nearest hundred, fatal pct from rounded data",
+     "pass": true
+    }
+   ]
+  },
+  "E4_sioi_context": {
+   "purpose": "SIOI 2000-2025 correction notice as timeline context only",
+   "release_date": "2026-11-25",
+   "tokens_found": {
+    "undercounted by 12": true,
+    "undercounted by 17": true,
+    "2023 and 2024 releases have been removed": true,
+    "modernised data processing system for injury statistics": true,
+    "incorrect in the legacy system": true
+   },
+   "scoop_tokens_found": {
+    "undercounted by 12": true,
+    "undercounted by 17": true,
+    "2023 and 2024 releases have been removed": true
+   },
+   "undercounted_2023": 12,
+   "undercounted_2024": 17,
+   "boundary": "SIOI and WRC are separate products with different denominators, outcomes and release cycles; the 2023/2024 SIOI undercounts are context only and not an estimate of WRC error magnitude",
+   "pass": true,
+   "cross_product_table": false
+  },
+  "E5_cross_table_totals": {
+   "purpose": "compare 2025 release and 2023 release Tables 1, 2 and 3 headline totals within each workbook",
+   "rows": [
+    {
+     "workbook": "2025_final_2023",
+     "target_year": 2023,
+     "status": "final",
+     "fields": {
+      "total": [
+       228.7,
+       228.7,
+       228.7
+      ],
+      "male": [
+       156.4,
+       156.4,
+       156.4
+      ],
+      "female": [
+       72.0,
+       72.0,
+       72.0
+      ],
+      "fte_k": [
+       2600.0,
+       2600.0,
+       2600.0
+      ],
+      "rate": [
+       88.0,
+       88.0,
+       88.0
+      ]
+     },
+     "pass": true
+    },
+    {
+     "workbook": "2025_final_2024",
+     "target_year": 2024,
+     "status": "final",
+     "fields": {
+      "total": [
+       212.5,
+       212.5,
+       212.5
+      ],
+      "male": [
+       143.9,
+       143.9,
+       143.9
+      ],
+      "female": [
+       68.2,
+       68.2,
+       68.2
+      ],
+      "fte_k": [
+       2593.0,
+       2593.0,
+       2593.0
+      ],
+      "rate": [
+       82.0,
+       82.0,
+       82.0
+      ]
+     },
+     "pass": true
+    },
+    {
+     "workbook": "2025_provisional_2025",
+     "target_year": 2025,
+     "status": "provisional",
+     "fields": {
+      "total": [
+       201.0,
+       201.0,
+       201.0
+      ],
+      "male": [
+       135.8,
+       135.8,
+       135.8
+      ],
+      "female": [
+       64.8,
+       64.8,
+       64.8
+      ],
+      "fte_k": [
+       2569.0,
+       2569.0,
+       2569.0
+      ],
+      "rate": [
+       78.0,
+       78.0,
+       78.0
+      ]
+     },
+     "pass": true
+    },
+    {
+     "workbook": "2023_final_2022",
+     "target_year": 2022,
+     "status": "final",
+     "fields": {
+      "total": [
+       225.4,
+       225.4,
+       225.4
+      ],
+      "male": [
+       155.4,
+       155.4,
+       155.4
+      ],
+      "female": [
+       69.9,
+       69.9,
+       69.9
+      ],
+      "fte_k": [
+       2548.0,
+       2548.0,
+       2548.0
+      ],
+      "rate": [
+       88.0,
+       88.0,
+       88.0
+      ]
+     },
+     "pass": true
+    },
+    {
+     "workbook": "2023_provisional_2023",
+     "target_year": 2023,
+     "status": "provisional",
+     "fields": {
+      "total": [
+       226.6,
+       226.6,
+       226.6
+      ],
+      "male": [
+       155.0,
+       155.0,
+       155.0
+      ],
+      "female": [
+       71.3,
+       71.3,
+       71.3
+      ],
+      "fte_k": [
+       2627.0,
+       2627.0,
+       2627.0
+      ],
+      "rate": [
+       86.0,
+       86.0,
+       86.0
+      ]
+     },
+     "pass": true
+    }
+   ],
+   "all_equal": true,
+   "pass": true,
+   "t7_vs_trends_fatal": {
+    "2023_final": {
+     "t7_total": 84.0,
+     "trends_fatal": 84.0
+    },
+    "2024_final": {
+     "t7_total": 69.0,
+     "trends_fatal": 69.0
+    },
+    "2025_provisional": {
+     "t7_total": 57.0,
+     "trends_fatal": 57.0
+    },
+    "2022_final": {
+     "t7_total": 81.0,
+     "trends_fatal": 81.0
+    },
+    "2023_provisional": {
+     "t7_total": 54.0,
+     "trends_fatal": 54.0
+    }
+   }
+  }
+ },
+ "stage1_corrections": [
+  {
+   "item": "type revision direction for Soft tissue injury 2023",
+   "stage1_brief": "2023 Soft tissue injury 149.2 thousand revised to 146.5 thousand",
+   "stage2_verified": "2023 release value 146.5 thousand revised to 2025 release value 149.2 thousand (+2.7); 146.5 is the 2022 value in the 2025 release",
+   "source": "trends Table 2 row 52 in both workbooks; type_revisions cells"
+  },
+  {
+   "item": "type revision direction for Other and undefined 2022 and 2023",
+   "stage1_brief": "2022 10.3 thousand revised to 11.1 thousand; 2023 11.3 thousand revised to 11.9 thousand",
+   "stage2_verified": "2023 release 11.1 revised to 2025 release 10.3 (-0.8) for 2022; 2023 release 11.9 revised to 2025 release 11.3 (-0.6) for 2023",
+   "source": "trends Table 2 Other and undefined row in both workbooks"
+  },
+  {
+   "item": "stage1 trend table narrative for 2023 type revisions",
+   "stage1_brief": "24 type-year cells differ between releases, concentrated in 2018-2023",
+   "stage2_verified": "24 cells confirmed, 2018-2023; full cell list in revisions.year_table_revisions.type_revisions.cells",
+   "source": "trends Table 2 374 overlapping cells"
+  }
+ ],
+ "stage3_conditions": [
+  "2025 figures are provisional (release 2026-09-23, final in 2027); fatal claims 2025 (57) may be revised (2023 went from 54 to 84)",
+  "2024 release tables were withdrawn on 2026-09-23 for data errors; error magnitude and affected indicators cannot be quantified; do not compare with the withdrawn 2024 release values",
+  "three reporting cutoff dates coexist (20 June 2026 on workbooks, 28 July 2026 in DataInfo+ 2025 data collection, 20 June 2025 in Data Quality General); keep all three, choose none",
+  "final figures are still revised: 2022 claims revised by -1.1 thousand and fatal by +3 in the 2025 release; main text should avoid calling all pre-2025 values immutable",
+  "2016 HLFS redevelopment break and 2 July 2025 population rebase: compare incidence rates across 2015-2016 with caution; rate revisions 2019-2023 cannot be split into numerator and denominator contributions",
+  "2012-2014 AEP type coding break: Other and undefined 16.22%-16.54% of claims; exclude from type-composition comparisons or flag explicitly",
+  "fatal Table 7 uses random rounding to base 3; block sums do not equal totals in every version (e.g. 2025 industry 54 vs 57, occupation 63 vs 57; 2024 male 72 vs total 69 printed 104%); never invert blocks to totals or rank fatal subgroups without warning",
+  "industry Table 5 is an experimental series with identical rows in 2002-2006 (sum exceeds total by 11.7-14.6 thousand) and is not comparable with main Table 2 before 2009; use 2007-2025 or 2009-2025 with caveats; 2022 Administrative and support services jump of 159.46% has no official explanation, record as signal only",
+  "do not use Table 1 type of payment fatal row (0.1 thousand) as a count; use Table 7",
+  "SIOI undercounts (12 and 17) are context only and must not be used to adjust WRC tables",
+  "Stage 1 brief direction of the 2023 Soft tissue revision is corrected: 146.5 to 149.2 (+2.7)"
+ ],
+ "decision": {
+  "decision": "GO into Stage 3",
+  "decision_rule": "GO if source freeze passes, all build assertions pass, at least 3 robustness and at least 1 external comparison pass, no imputation or causal claims or risk ranking, and Stage 2 documents pass writing_check/gate_text/writing-gate",
+  "criteria": {
+   "source_freeze_16_files": true,
+   "build_assertions_failed": 0,
+   "robustness_n": 7,
+   "external_comparisons_n": 5,
+   "no_imputation": true,
+   "no_causal_claims": true,
+   "docs_gates": "passed: writing_check pass, gate_text FAIL 0 / WARN 0, writing-gate PASS for 3 docs (see stage2_gates_log.json)"
+  },
+  "conditions_for_stage3": [
+   "2025 figures are provisional (release 2026-09-23, final in 2027); fatal claims 2025 (57) may be revised (2023 went from 54 to 84)",
+   "2024 release tables were withdrawn on 2026-09-23 for data errors; error magnitude and affected indicators cannot be quantified; do not compare with the withdrawn 2024 release values",
+   "three reporting cutoff dates coexist (20 June 2026 on workbooks, 28 July 2026 in DataInfo+ 2025 data collection, 20 June 2025 in Data Quality General); keep all three, choose none",
+   "final figures are still revised: 2022 claims revised by -1.1 thousand and fatal by +3 in the 2025 release; main text should avoid calling all pre-2025 values immutable",
+   "2016 HLFS redevelopment break and 2 July 2025 population rebase: compare incidence rates across 2015-2016 with caution; rate revisions 2019-2023 cannot be split into numerator and denominator contributions",
+   "2012-2014 AEP type coding break: Other and undefined 16.22%-16.54% of claims; exclude from type-composition comparisons or flag explicitly",
+   "fatal Table 7 uses random rounding to base 3; block sums do not equal totals in every version (e.g. 2025 industry 54 vs 57, occupation 63 vs 57; 2024 male 72 vs total 69 printed 104%); never invert blocks to totals or rank fatal subgroups without warning",
+   "industry Table 5 is an experimental series with identical rows in 2002-2006 (sum exceeds total by 11.7-14.6 thousand) and is not comparable with main Table 2 before 2009; use 2007-2025 or 2009-2025 with caveats; 2022 Administrative and support services jump of 159.46% has no official explanation, record as signal only",
+   "do not use Table 1 type of payment fatal row (0.1 thousand) as a count; use Table 7",
+   "SIOI undercounts (12 and 17) are context only and must not be used to adjust WRC tables",
+   "Stage 1 brief direction of the 2023 Soft tissue revision is corrected: 146.5 to 149.2 (+2.7)"
+  ]
+ },
+ "assertions_log": [
+  {
+   "label": "years25 24 rows 2002-2025",
+   "pass": true,
+   "detail": "[2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]"
+  },
+  {
+   "label": "years23 22 rows 2002-2023",
+   "pass": true,
+   "detail": "[2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]"
+  },
+  {
+   "label": "t1_25 all 7 indicators x 24 years",
+   "pass": true,
+   "detail": "{'claims': 24, 'rate': 24, 'people': 24, 'entitlement': 24, 'ent_rate': 24, 'ent_share': 24, 'fatal': 24}"
+  },
+  {
+   "label": "t1_23 all 7 indicators x 22 years",
+   "pass": true,
+   "detail": "{'claims': 22, 'rate': 22, 'people': 22, 'entitlement': 22, 'ent_rate': 22, 'ent_share': 22, 'fatal': 22}"
+  },
+  {
+   "label": "claims revisions 6 years exact",
+   "pass": true,
+   "detail": "[(2018, 0.3), (2019, 0.2), (2020, 0.2), (2021, 0.2), (2022, -1.1), (2023, 2.1)]"
+  },
+  {
+   "label": "rate revisions 4 years exact",
+   "pass": true,
+   "detail": "[(2019, 1.0), (2021, 1.0), (2022, 1.0), (2023, 2.0)]"
+  },
+  {
+   "label": "fatal revisions 5 years exact",
+   "pass": true,
+   "detail": "[(2018, 3.0), (2019, 3.0), (2021, -3.0), (2022, 3.0), (2023, 30.0)]"
+  },
+  {
+   "label": "no revisions before 2018 on any metric",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "label": "entitlement 3 changed years",
+   "pass": true,
+   "detail": "[(2020, 0.1), (2022, 0.3), (2023, 3.9)]"
+  },
+  {
+   "label": "people 6 changed years",
+   "pass": true,
+   "detail": "[(2018, 0.1), (2019, 0.2), (2020, 0.2), (2021, 0.2), (2022, -0.7), (2023, 2.0)]"
+  },
+  {
+   "label": "t2 17 types x 24 years",
+   "pass": true,
+   "detail": "(17, 24)"
+  },
+  {
+   "label": "t2_23 17 types x 22 years",
+   "pass": true,
+   "detail": "(17, 22)"
+  },
+  {
+   "label": "trends T2 total equals T1 claims all 24 years",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "label": "t5 20 industry rows incl Not specified",
+   "pass": true,
+   "detail": "['Agriculture, forestry, and fishing', 'Mining', 'Manufacturing', 'Electricity, gas, water, and waste services', 'Construction', 'Wholesale trade', 'Retail trade', 'Accommodation and food services', 'Transport, postal, and warehousing', 'Information media and telecommunications', 'Financial and insurance services', 'Rental, hiring, and real estate services', 'Professional, scientific, and technica"
+  },
+  {
+   "label": "t5 24 years",
+   "pass": true,
+   "detail": "24"
+  },
+  {
+   "label": "trends T5 total equals T1 claims all 24 years",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "label": "reported_by 2025_final_2023",
+   "pass": true,
+   "detail": "Reported by 20 June 2026"
+  },
+  {
+   "label": "reported_by 2025_final_2024",
+   "pass": true,
+   "detail": "Reported by 20 June 2026"
+  },
+  {
+   "label": "reported_by 2025_provisional_2025",
+   "pass": true,
+   "detail": "Reported by 20 June 2026"
+  },
+  {
+   "label": "reported_by 2023_final_2022",
+   "pass": true,
+   "detail": "Reported by 20 June 2024"
+  },
+  {
+   "label": "reported_by 2023_provisional_2023",
+   "pass": true,
+   "detail": "Reported by 20 June 2024"
+  },
+  {
+   "label": "type_panel 408 rows",
+   "pass": true,
+   "detail": "408"
+  },
+  {
+   "label": "industry_experimental_panel 480 rows",
+   "pass": true,
+   "detail": "480"
+  },
+  {
+   "label": "2025 Table 2 Level1 20 rows",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "label": "breakdowns_2025 63 rows (52 T1 + 11 T3)",
+   "pass": true,
+   "detail": "63"
+  },
+  {
+   "label": "fatal_table7_panel rows",
+   "pass": true,
+   "detail": "290"
+  },
+  {
+   "label": "claims 2002->2025 -22.21%",
+   "pass": true,
+   "detail": "{'from': 258.4, 'to': 201.0, 'diff': -57.4, 'pct': -22.21}"
+  },
+  {
+   "label": "rate 2002->2025 -49.35%",
+   "pass": true,
+   "detail": "{'from': 154.0, 'to': 78.0, 'diff': -76.0, 'pct': -49.35}"
+  },
+  {
+   "label": "claims 2024->2025 -11.5k",
+   "pass": true,
+   "detail": "{'from': 212.5, 'to': 201.0, 'diff': -11.5, 'pct': -5.41}"
+  },
+  {
+   "label": "claims 2015->2016 +1.85%",
+   "pass": true,
+   "detail": "{'from': 226.5, 'to': 230.7, 'diff': 4.2, 'pct': 1.85}"
+  },
+  {
+   "label": "rate 2015->2016 -2.78%",
+   "pass": true,
+   "detail": "{'from': 108.0, 'to': 105.0, 'diff': -3.0, 'pct': -2.78}"
+  },
+  {
+   "label": "implied FTE 2015->2016 +4.76%",
+   "pass": true,
+   "detail": "{'from': 2097.2, 'to': 2197.1, 'diff': 99.9, 'pct': 4.76}"
+  },
+  {
+   "label": "fatal 2024->2025 -12",
+   "pass": true,
+   "detail": "{'from': 69.0, 'to': 57.0, 'diff': -12.0, 'pct': -17.39}"
+  },
+  {
+   "label": "entitlement 2024->2025 -4.09%",
+   "pass": true,
+   "detail": "{'from': 46.5, 'to': 44.6, 'diff': -1.9, 'pct': -4.09}"
+  },
+  {
+   "label": "2023 claims +2.1k",
+   "pass": true,
+   "detail": "{'provisional': 226.6, 'final': 228.7, 'diff': 2.1, 'pct': 0.93}"
+  },
+  {
+   "label": "2023 claims +0.93%",
+   "pass": true,
+   "detail": "{'provisional': 226.6, 'final': 228.7, 'diff': 2.1, 'pct': 0.93}"
+  },
+  {
+   "label": "2023 entitlement +9.03%",
+   "pass": true,
+   "detail": "{'provisional': 43.2, 'final': 47.1, 'diff': 3.9, 'pct': 9.03}"
+  },
+  {
+   "label": "2023 fatal 54->84 +55.56%",
+   "pass": true,
+   "detail": "{'provisional': 54.0, 'final': 84.0, 'diff': 30.0, 'pct': 55.56}"
+  },
+  {
+   "label": "2023 rate 86->88 +2.33%",
+   "pass": true,
+   "detail": "{'provisional': 86.0, 'final': 88.0, 'diff': 2.0, 'pct': 2.33}"
+  },
+  {
+   "label": "2023 FTE 2627->2600 -1.03%",
+   "pass": true,
+   "detail": "{'provisional': 2627.0, 'final': 2600.0, 'diff': -27.0, 'pct': -1.03}"
+  },
+  {
+   "label": "2022 claims -1.1k",
+   "pass": true,
+   "detail": "{'2023release': 225.4, '2025release': 224.3, 'diff': -1.1, 'pct': -0.49}"
+  },
+  {
+   "label": "2022 fatal 81->84",
+   "pass": true,
+   "detail": "{'2023release': 81.0, '2025release': 84.0, 'diff': 3.0, 'pct': 3.7}"
+  },
+  {
+   "label": "type overlap cells 374",
+   "pass": true,
+   "detail": "374"
+  },
+  {
+   "label": "type cells differing 24",
+   "pass": true,
+   "detail": "24"
+  },
+  {
+   "label": "type diffs concentrated 2018-2023",
+   "pass": true,
+   "detail": "(2018, 2023)"
+  },
+  {
+   "label": "soft tissue 2023 146.5->149.2 (+2.7); stage1 brief had direction reversed",
+   "pass": true,
+   "detail": "{'type': 'Soft tissue injury', 'year': 2023, 'old': 146.5, 'new': 149.2, 'diff': 2.7}"
+  },
+  {
+   "label": "2011 Other share 3.31%",
+   "pass": true,
+   "detail": "{'year': 2011, 'other_undefined_k': 7.1, 'total_k': 214.2, 'share_pct': 3.31}"
+  },
+  {
+   "label": "2012-2014 shares 16.22/16.20/16.54",
+   "pass": true,
+   "detail": "[{'year': 2012, 'other_undefined_k': 34.0, 'total_k': 209.6, 'share_pct': 16.22}, {'year': 2013, 'other_undefined_k': 34.7, 'total_k': 214.2, 'share_pct': 16.2}, {'year': 2014, 'other_undefined_k': 36.9, 'total_k': 223.1, 'share_pct': 16.54}]"
+  },
+  {
+   "label": "2015 4.11%, 2025 4.53%",
+   "pass": true,
+   "detail": "({'year': 2015, 'other_undefined_k': 9.3, 'total_k': 226.5, 'share_pct': 4.11}, {'year': 2025, 'other_undefined_k': 9.1, 'total_k': 201.0, 'share_pct': 4.53})"
+  },
+  {
+   "label": "peak year 2014",
+   "pass": true,
+   "detail": "2014"
+  },
+  {
+   "label": "excess 84.2k",
+   "pass": true,
+   "detail": "84.2"
+  },
+  {
+   "label": "2016 opposite direction",
+   "pass": true,
+   "detail": "{'claims_pct': 1.85, 'rate_pct': -2.78, 'implied_fte_k_2015': 2097.2, 'implied_fte_k_2016': 2197.1, 'implied_fte_pct': 4.76, 'claims_diff_k': 4.2, 'note': 'claims rise while published incidence rate falls; HLFS redevelopment flagged in trends Table 1 note 3'}"
+  },
+  {
+   "label": "2016 implied FTE +4.76%",
+   "pass": true,
+   "detail": "4.76"
+  },
+  {
+   "label": "published FTE 2024->2025 -0.93%",
+   "pass": true,
+   "detail": "-0.93"
+  },
+  {
+   "label": "2002-2006 three rows identical",
+   "pass": true,
+   "detail": "{'2002': {'health_care': 7.3, 'arts': 7.3, 'other': 7.3, 'all_equal': True}, '2003': {'health_care': 6.2, 'arts': 6.2, 'other': 6.2, 'all_equal': True}, '2004': {'health_care': 5.9, 'arts': 5.9, 'other': 5.9, 'all_equal': True}, '2005': {'health_care': 6.0, 'arts': 6.0, 'other': 6.0, 'all_equal': True}, '2006': {'health_care': 6.0, 'arts': 6.0, 'other': 6.0, 'all_equal': True}}"
+  },
+  {
+   "label": "2007 arts/other 0.0 and health 6.2",
+   "pass": true,
+   "detail": "[6.2, 0.0, 0.0]"
+  },
+  {
+   "label": "admin 2021->2022 +159.46%",
+   "pass": true,
+   "detail": "159.46"
+  },
+  {
+   "label": "admin 2021->2025 +91.89%",
+   "pass": true,
+   "detail": "91.89"
+  },
+  {
+   "label": "Not specified shares key years",
+   "pass": true,
+   "detail": "[16.18, 8.21, 14.53]"
+  },
+  {
+   "label": "2002-2006 excess sum 62.5k",
+   "pass": true,
+   "detail": "62.5"
+  },
+  {
+   "label": "2007-2025 excess <=0.3k",
+   "pass": true,
+   "detail": "0.29999999999998295"
+  },
+  {
+   "label": "2025 T2 L1 sum 201.1",
+   "pass": true,
+   "detail": "201.1"
+  },
+  {
+   "label": "2025 T2 NS share 14.53%",
+   "pass": true,
+   "detail": "14.53"
+  },
+  {
+   "label": "T2 2025 subtotals + other = 201.0",
+   "pass": true,
+   "detail": "(191.9, 201.0)"
+  },
+  {
+   "label": "fatal totals 57/69/84/54/81",
+   "pass": true,
+   "detail": "{'2025_provisional_2025': 57.0, '2025_final_2024': 69.0, '2025_final_2023': 84.0, '2023_provisional_2023': 54.0, '2023_final_2022': 81.0}"
+  },
+  {
+   "label": "2025 industry 54 occupation 63",
+   "pass": true,
+   "detail": "{'sex': {'sum': 57, 'diff': 0.0, 'n_items': 2}, 'age': {'sum': 57, 'diff': 0.0, 'n_items': 7}, 'ethnic': {'sum': 57, 'diff': 0.0, 'n_items': 6}, 'region': {'sum': 57, 'diff': 0.0, 'n_items': 12}, 'industry': {'sum': 54, 'diff': -3.0, 'n_items': 20}, 'occupation': {'sum': 63, 'diff': 6.0, 'n_items': 10}}"
+  },
+  {
+   "label": "2024 male 72 (104%) vs total 69",
+   "pass": true,
+   "detail": "{'label': 'Male', 'count': 72.0, 'pct': 104.0}"
+  },
+  {
+   "label": "2023 final sex sum 87 vs 84",
+   "pass": true,
+   "detail": "{'sum': 87, 'diff': 3.0, 'n_items': 2}"
+  },
+  {
+   "label": "2025 NS industry 27 occupation 36",
+   "pass": true,
+   "detail": "({'count': 27.0, 'pct_printed': 47.0, 'pct_of_total_calc': 47.4}, {'count': 36.0, 'pct_printed': 63.0, 'pct_of_total_calc': 63.2})"
+  },
+  {
+   "label": "T5 2025 vs T2 2025 all 20 industries match",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "label": "T5 vs T2 overlap 340 cells",
+   "pass": true,
+   "detail": "340"
+  },
+  {
+   "label": "T5 vs T2 2009-2025 all equal",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "label": "2025 page tokens",
+   "pass": true,
+   "detail": "{'A total of 201,000 work-related claims were made in 2025 (down 11,500 from 2024)': True, 'This release contains provisional statistics for work-related claims for injuries in the 2025 calendar year': True, 'will be released in September 2027': True}"
+  },
+  {
+   "label": "2024 withdrawn page tokens and no xlsx",
+   "pass": true,
+   "detail": "{'page_date': '2025-10-17 10:45:00', 'notice_date': '23 September 2026', 'notice': 'We have removed the Excel tables and key facts from this page because of errors in the data. See Injury statistics - work-related claims: 2025 for the corrected data, which are now included in the final tables for 2024, updated trend data, and the final tables for 2023.', 'no_xlsx_links': True, 'residual_next_relea"
+  },
+  {
+   "label": "2023 page tokens",
+   "pass": true,
+   "detail": "{'A total of 226,600 work-related injury claims were made in 2023 (up 1,200 from 2022)': True, 'was 86 claims per 1,000 full-time equivalent employees': True, 'This is the lowest rate since the start of the series in 2002': True, 'There were 43,200 work-related injury claims involving entitlement payments in 2023, the same number as in 2022': True, 'The total number of fatal work-related injury cl"
+  },
+  {
+   "label": "SIOI tokens",
+   "pass": true,
+   "detail": "{'undercounted by 12': True, 'undercounted by 17': True, '2023 and 2024 releases have been removed': True, 'modernised data processing system for injury statistics': True, 'incorrect in the legacy system': True}"
+  },
+  {
+   "label": "Scoop tokens",
+   "pass": true,
+   "detail": "{'undercounted by 12': True, 'undercounted by 17': True, '2023 and 2024 releases have been removed': True}"
+  },
+  {
+   "label": "DataInfo+ 28 July 2026",
+   "pass": true,
+   "detail": "dc"
+  },
+  {
+   "label": "DataInfo+ stale reference period",
+   "pass": true,
+   "detail": "dq"
+  },
+  {
+   "label": "workbook reported_by 20 June 2026",
+   "pass": true,
+   "detail": "Reported by 20 June 2026"
+  },
+  {
+   "label": "all 2025 year tables reported by 20 June 2026",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "label": "DataInfo+ historical error tokens",
+   "pass": true,
+   "detail": "{}"
+  },
+  {
+   "label": "S1 direction same",
+   "pass": true,
+   "detail": "{'purpose': 'check whether pre-2024 conclusions depend on using the 2025 release series', 'claims_trend_2025release': {'beta_log': -0.00623, 'se_hc1': 0.001421, 'annual_pct_change': -0.621, 'ci95_low': -0.897, 'ci95_high': -0.344, 'p_value': 1.163e-05, 'r2': 0.3388, 'n': 22}, 'claims_trend_2023release': {'beta_log': -0.006316, 'se_hc1': 0.001393, 'annual_pct_change': -0.63, 'ci95_low': -0.901, 'ci"
+  },
+  {
+   "label": "S2 negative direction",
+   "pass": true,
+   "detail": "{'purpose': 'check whether pandemic years drive the 2002-2025 trends', 'years_n': 22, 'claims_trend': {'beta_log': -0.007537, 'se_hc1': 0.001457, 'annual_pct_change': -0.751, 'ci95_low': -1.034, 'ci95_high': -0.467, 'p_value': 2.299e-07, 'r2': 0.4552, 'n': 22}, 'rate_trend': {'beta_log': -0.026718, 'se_hc1': 0.000914, 'annual_pct_change': -2.636, 'ci95_low': -2.811, 'ci95_high': -2.462, 'p_value':"
+  },
+  {
+   "label": "S3 clean share max <=5.0",
+   "pass": true,
+   "detail": "4.94"
+  },
+  {
+   "label": "S4 2025 share below 2007",
+   "pass": true,
+   "detail": "{'purpose': 'avoid the 2002-2006 duplicated rows in trends Table 5', 'n_years': 19, 'not_specified_share_2007_pct': 24.62, 'not_specified_share_2009_pct': 16.18, 'not_specified_share_2025_pct': 14.53, 'not_specified_claims_trend_2007_2025': {'beta_log': -0.026305, 'se_hc1': 0.015027, 'annual_pct_change': -2.596, 'ci95_low': -5.423, 'ci95_high': 0.315, 'p_value': 0.08003, 'r2': 0.1944, 'n': 19}, 'n"
+  },
+  {
+   "label": "S5 rate from published FTE within 0.5",
+   "pass": true,
+   "detail": "{'2023': {'published_rate': 88.0, 'rate_from_published_fte': 87.96, 'diff': -0.04}, '2024': {'published_rate': 82.0, 'rate_from_published_fte': 81.95, 'diff': -0.05}, '2025': {'published_rate': 78.0, 'rate_from_published_fte': 78.24, 'diff': 0.24}}"
+  },
+  {
+   "label": "S6 0 mismatch",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "label": "S7 all 5 versions have block mismatch",
+   "pass": true,
+   "detail": "{'2025_provisional_2025': {'industry': -3.0, 'occupation': 6.0}, '2025_final_2024': {'sex': 3.0, 'ethnic': 6.0, 'region': 3.0, 'industry': -6.0}, '2025_final_2023': {'sex': 3.0, 'age': -6.0, 'ethnic': -3.0, 'industry': -6.0, 'occupation': 3.0}, '2023_provisional_2023': {'age': 3.0, 'industry': 3.0}, '2023_final_2022': {'age': 3.0, 'industry': 6.0}}"
+  },
+  {
+   "label": "S7 2023 fatal revision +55.56%",
+   "pass": true,
+   "detail": "{'provisional': 54.0, 'final': 84.0, 'diff': 30.0, 'pct': 55.56}"
+  },
+  {
+   "label": "E1 20 page items",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "label": "E2 8 page items",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "label": "E3 DataInfo+ items",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "label": "E4 SIOI context",
+   "pass": true,
+   "detail": "{'purpose': 'SIOI 2000-2025 correction notice as timeline context only', 'release_date': '2026-11-25', 'tokens_found': {'undercounted by 12': True, 'undercounted by 17': True, '2023 and 2024 releases have been removed': True, 'modernised data processing system for injury statistics': True, 'incorrect in the legacy system': True}, 'scoop_tokens_found': {'undercounted by 12': True, 'undercounted by "
+  },
+  {
+   "label": "E5 T1/T2/T3 totals equal in all 5 workbooks",
+   "pass": true,
+   "detail": "[{'workbook': '2025_final_2023', 'target_year': 2023, 'status': 'final', 'fields': {'total': [228.7, 228.7, 228.7], 'male': [156.4, 156.4, 156.4], 'female': [72.0, 72.0, 72.0], 'fte_k': [2600.0, 2600.0, 2600.0], 'rate': [88.0, 88.0, 88.0]}, 'pass': True}, {'workbook': '2025_final_2024', 'target_year': 2024, 'status': 'final', 'fields': {'total': [212.5, 212.5, 212.5], 'male': [143.9, 143.9, 143.9]"
+  },
+  {
+   "label": "E5 T7 total equals trends fatal for all year tables",
+   "pass": true,
+   "detail": "{'2023_final': {'t7_total': 84.0, 'trends_fatal': 84.0}, '2024_final': {'t7_total': 69.0, 'trends_fatal': 69.0}, '2025_provisional': {'t7_total': 57.0, 'trends_fatal': 57.0}, '2022_final': {'t7_total': 81.0, 'trends_fatal': 81.0}, '2023_provisional': {'t7_total': 54.0, 'trends_fatal': 54.0}}"
+  },
+  {
+   "label": "all build assertions passed",
+   "pass": true,
+   "detail": "{'total': 96, 'passed': 96, 'failed': 0}"
+  }
+ ]
+}

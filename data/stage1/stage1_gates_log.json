@@ -1,0 +1,135 @@
+{
+ "generated_at": "2026-12-27T21:09:44",
+ "documents": {
+  "目标刊与自引核对_SHAW.md": {
+   "bytes": 15587,
+   "sha256": "d04f6f1f82dcd21485f41fc5018d4e79cdb595807968903994d59d9f7727b765"
+  },
+  "创新性评估.md": {
+   "bytes": 19903,
+   "sha256": "787127bbcdddd7abf4fbd77ede55e3d76e695064ff8f1cfa30b8098af4c1dd76"
+  },
+  "2026-12-27-工作相关索赔测量审计-阶段1正式查新与可行性简报.md": {
+   "bytes": 40490,
+   "sha256": "1721fe4dcd10a485cb9ac6468f76d140bc1255e53825917a5b77a8fce587ea74"
+  }
+ },
+ "writing_check": {
+  "status": "PASS",
+  "details": {
+   "目标刊与自引核对_SHAW.md": {
+    "rc": 0,
+    "dash": 0,
+    "semi": 0,
+    "ellipsis": 0,
+    "ai": "无",
+    "conclusion": "通过"
+   },
+   "创新性评估.md": {
+    "rc": 0,
+    "dash": 0,
+    "semi": 0,
+    "ellipsis": 0,
+    "ai": "无",
+    "conclusion": "通过"
+   },
+   "2026-12-27-工作相关索赔测量审计-阶段1正式查新与可行性简报.md": {
+    "rc": 0,
+    "dash": 0,
+    "semi": 0,
+    "ellipsis": 0,
+    "ai": "无",
+    "conclusion": "通过"
+   }
+  }
+ },
+ "gate_text": {
+  "status": "PASS",
+  "details": {
+   "目标刊与自引核对_SHAW.md": {
+    "rc": 0,
+    "fail": 0,
+    "warn": 0,
+    "tail": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   },
+   "创新性评估.md": {
+    "rc": 0,
+    "fail": 0,
+    "warn": 0,
+    "tail": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   },
+   "2026-12-27-工作相关索赔测量审计-阶段1正式查新与可行性简报.md": {
+    "rc": 0,
+    "fail": 0,
+    "warn": 0,
+    "tail": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+   }
+  }
+ },
+ "writing_gate": {
+  "status": "PASS",
+  "details": {
+   "目标刊与自引核对_SHAW.md": {
+    "rc": 0,
+    "ai_rate": 50.2,
+    "band": "low",
+    "verdict": "PASS",
+    "warnings": []
+   },
+   "创新性评估.md": {
+    "rc": 0,
+    "ai_rate": 48.5,
+    "band": "low",
+    "verdict": "PASS",
+    "warnings": []
+   },
+   "2026-12-27-工作相关索赔测量审计-阶段1正式查新与可行性简报.md": {
+    "rc": 0,
+    "ai_rate": 48.2,
+    "band": "low",
+    "verdict": "PASS",
+    "warnings": []
+   }
+  },
+  "note": "PASS_WITH_WARN accepted after reviewing warning list; any non_claim_repetition warning should be fixed"
+ },
+ "doc_numbers": {
+  "status": "PASS",
+  "total_tokens": 2567,
+  "unmatched": 0,
+  "per_doc": {
+   "目标刊与自引核对_SHAW.md": {
+    "tokens": 290,
+    "unmatched": 0
+   },
+   "创新性评估.md": {
+    "tokens": 666,
+    "unmatched": 0
+   },
+   "2026-12-27-工作相关索赔测量审计-阶段1正式查新与可行性简报.md": {
+    "tokens": 1611,
+    "unmatched": 0
+   }
+  },
+  "key_assertions_failed": 0
+ },
+ "data_assertions": {
+  "check": {
+   "total": 251,
+   "failed": 0
+  },
+  "independent_validation": {
+   "total": 364,
+   "failed": 0
+  }
+ },
+ "refs": {
+  "journal_self_citations": 8,
+  "journal_self_citations_verified": 8,
+  "core_references_verified": 10,
+  "core_reference_note": "1 core reference Sultana 2007 verified via paper_get/Europe PMC, not in Crossref",
+  "search_queries": 11,
+  "journal_self_citations_clear": 8
+ },
+ "result": "PASS"
+}

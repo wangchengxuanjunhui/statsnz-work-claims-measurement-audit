@@ -1,0 +1,77 @@
+{
+  "task": "B-38",
+  "date": "2026-12-27",
+  "journal": "Safety and Health at Work",
+  "issn": "2093-7911",
+  "selection_rule": "at least 3 target-journal articles, directly relevant, DOI verified, cited substantively in text",
+  "n_selected": 5,
+  "all_verified": true,
+  "retraction_watch_result": "13 DOIs checked, 0 changed",
+  "records": [
+    {
+      "doi": "10.1016/j.shaw.2026.07.005",
+      "first_author": "Wangupadcha",
+      "year": 2026,
+      "title": "Occupational Morbidity and Fatal Injuries in Thailand, 2007–2024: A Nationwide Time-trend Study Using Workers’ Compensation Records",
+      "journal": "Safety and Health at Work",
+      "volume": "17",
+      "issue": "3",
+      "pages": "348-356",
+      "reference_verify": "VERIFIED",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered notification. Clear is absence of a registered notice, not proof of validity."
+    },
+    {
+      "doi": "10.1016/j.shaw.2023.10.003",
+      "first_author": "Kaur",
+      "year": 2023,
+      "title": "Occupational Injuries Among Construction Workers by Age and Related Economic Loss: Findings From Ohio Workers' Compensation, USA: 2007–2017",
+      "journal": "Safety and Health at Work",
+      "volume": "14",
+      "issue": "4",
+      "pages": "406-414",
+      "reference_verify": "VERIFIED",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered notification. Clear is absence of a registered notice, not proof of validity."
+    },
+    {
+      "doi": "10.1016/j.shaw.2020.01.004",
+      "first_author": "Lucas",
+      "year": 2020,
+      "title": "Using Workers' Compensation Claims Data to Describe Nonfatal Injuries among Workers in Alaska",
+      "journal": "Safety and Health at Work",
+      "volume": "11",
+      "issue": "2",
+      "pages": "165-172",
+      "reference_verify": "VERIFIED",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered notification. Clear is absence of a registered notice, not proof of validity."
+    },
+    {
+      "doi": "10.1016/j.shaw.2026.05.002",
+      "first_author": "Lee",
+      "year": 2026,
+      "title": "Impact of the Serious Accidents Punishment Act on Occupational Injury Rates in Korea’s Manufacturing Sector: An Interrupted Time-Series Analysis",
+      "journal": "Safety and Health at Work",
+      "volume": "17",
+      "issue": "3",
+      "pages": "375-382",
+      "reference_verify": "VERIFIED",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered notification. Clear is absence of a registered notice, not proof of validity."
+    },
+    {
+      "doi": "10.1016/j.shaw.2022.09.003",
+      "first_author": "Hauke",
+      "year": 2022,
+      "title": "Trend Analysis by Risk Observation: How the German Statutory Accident Insurance Prepares for the Future in Occupational Safety and Health",
+      "journal": "Safety and Health at Work",
+      "volume": "13",
+      "issue": "4",
+      "pages": "429-439",
+      "reference_verify": "VERIFIED",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered notification. Clear is absence of a registered notice, not proof of validity."
+    }
+  ]
+}

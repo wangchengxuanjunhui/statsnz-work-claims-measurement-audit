@@ -1,0 +1,1830 @@
+{
+ "stage": "阶段1-B-工作相关索赔测量审计",
+ "date": "2026-12-27",
+ "method": "Independent OOXML zip/XML parse (zipfile + ElementTree, no openpyxl); recomputed series and CSV cross-check",
+ "n_checks": 364,
+ "n_failed": 0,
+ "failed": [],
+ "checks": [
+  {
+   "name": "raw_sha_page_2025_release.html",
+   "ok": true,
+   "detail": "page_2025_release.html"
+  },
+  {
+   "name": "raw_sha_page_2023_release_archive.html",
+   "ok": true,
+   "detail": "page_2023_release_archive.html"
+  },
+  {
+   "name": "raw_sha_page_2024_release_withdrawn.html",
+   "ok": true,
+   "detail": "page_2024_release_withdrawn.html"
+  },
+  {
+   "name": "raw_sha_workbook_2025_final-tables-for-2023.xlsx",
+   "ok": true,
+   "detail": "workbook_2025_final-tables-for-2023.xlsx"
+  },
+  {
+   "name": "raw_sha_workbook_2025_final-tables-for-2024.xlsx",
+   "ok": true,
+   "detail": "workbook_2025_final-tables-for-2024.xlsx"
+  },
+  {
+   "name": "raw_sha_workbook_2025_provisional-tables-for-2025.xlsx",
+   "ok": true,
+   "detail": "workbook_2025_provisional-tables-for-2025.xlsx"
+  },
+  {
+   "name": "raw_sha_workbook_2025_trends-tables-for-2002-2025.xlsx",
+   "ok": true,
+   "detail": "workbook_2025_trends-tables-for-2002-2025.xlsx"
+  },
+  {
+   "name": "raw_sha_workbook_2023_final-tables-for-2022.xlsx",
+   "ok": true,
+   "detail": "workbook_2023_final-tables-for-2022.xlsx"
+  },
+  {
+   "name": "raw_sha_workbook_2023_provisional-tables-for-2023.xlsx",
+   "ok": true,
+   "detail": "workbook_2023_provisional-tables-for-2023.xlsx"
+  },
+  {
+   "name": "raw_sha_workbook_2023_trends-tables-for-2002-2023.xlsx",
+   "ok": true,
+   "detail": "workbook_2023_trends-tables-for-2002-2023.xlsx"
+  },
+  {
+   "name": "xml_t1_years",
+   "ok": true,
+   "detail": "[2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]"
+  },
+  {
+   "name": "xml_annual_claims_k_2002",
+   "ok": true,
+   "detail": "(258.4, 258.4)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2002",
+   "ok": true,
+   "detail": "(154.0, 154)"
+  },
+  {
+   "name": "xml_annual_people_k_2002",
+   "ok": true,
+   "detail": "(221.6, 221.6)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2002",
+   "ok": true,
+   "detail": "(33.4, 33.4)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2002",
+   "ok": true,
+   "detail": "(20.0, 20)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2002",
+   "ok": true,
+   "detail": "(13.0, 13)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2002",
+   "ok": true,
+   "detail": "(123.0, 123)"
+  },
+  {
+   "name": "xml_annual_claims_k_2003",
+   "ok": true,
+   "detail": "(258.1, 258.1)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2003",
+   "ok": true,
+   "detail": "(150.0, 150)"
+  },
+  {
+   "name": "xml_annual_people_k_2003",
+   "ok": true,
+   "detail": "(222.1, 222.1)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2003",
+   "ok": true,
+   "detail": "(35.2, 35.2)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2003",
+   "ok": true,
+   "detail": "(20.0, 20)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2003",
+   "ok": true,
+   "detail": "(14.0, 14)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2003",
+   "ok": true,
+   "detail": "(126.0, 126)"
+  },
+  {
+   "name": "xml_annual_claims_k_2004",
+   "ok": true,
+   "detail": "(261.1, 261.1)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2004",
+   "ok": true,
+   "detail": "(146.0, 146)"
+  },
+  {
+   "name": "xml_annual_people_k_2004",
+   "ok": true,
+   "detail": "(224.6, 224.6)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2004",
+   "ok": true,
+   "detail": "(36.2, 36.2)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2004",
+   "ok": true,
+   "detail": "(20.0, 20)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2004",
+   "ok": true,
+   "detail": "(14.0, 14)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2004",
+   "ok": true,
+   "detail": "(132.0, 132)"
+  },
+  {
+   "name": "xml_annual_claims_k_2005",
+   "ok": true,
+   "detail": "(262.0, 262)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2005",
+   "ok": true,
+   "detail": "(142.0, 142)"
+  },
+  {
+   "name": "xml_annual_people_k_2005",
+   "ok": true,
+   "detail": "(226.0, 226)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2005",
+   "ok": true,
+   "detail": "(36.5, 36.5)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2005",
+   "ok": true,
+   "detail": "(20.0, 20)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2005",
+   "ok": true,
+   "detail": "(14.0, 14)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2005",
+   "ok": true,
+   "detail": "(159.0, 159)"
+  },
+  {
+   "name": "xml_annual_claims_k_2006",
+   "ok": true,
+   "detail": "(253.6, 253.6)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2006",
+   "ok": true,
+   "detail": "(134.0, 134)"
+  },
+  {
+   "name": "xml_annual_people_k_2006",
+   "ok": true,
+   "detail": "(220.6, 220.6)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2006",
+   "ok": true,
+   "detail": "(36.9, 36.9)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2006",
+   "ok": true,
+   "detail": "(20.0, 20)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2006",
+   "ok": true,
+   "detail": "(15.0, 15)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2006",
+   "ok": true,
+   "detail": "(156.0, 156)"
+  },
+  {
+   "name": "xml_annual_claims_k_2007",
+   "ok": true,
+   "detail": "(252.6, 252.6)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2007",
+   "ok": true,
+   "detail": "(132.0, 132)"
+  },
+  {
+   "name": "xml_annual_people_k_2007",
+   "ok": true,
+   "detail": "(220.5, 220.5)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2007",
+   "ok": true,
+   "detail": "(36.9, 36.9)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2007",
+   "ok": true,
+   "detail": "(19.0, 19)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2007",
+   "ok": true,
+   "detail": "(15.0, 15)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2007",
+   "ok": true,
+   "detail": "(123.0, 123)"
+  },
+  {
+   "name": "xml_annual_claims_k_2008",
+   "ok": true,
+   "detail": "(243.5, 243.5)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2008",
+   "ok": true,
+   "detail": "(127.0, 127)"
+  },
+  {
+   "name": "xml_annual_people_k_2008",
+   "ok": true,
+   "detail": "(213.5, 213.5)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2008",
+   "ok": true,
+   "detail": "(36.0, 36)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2008",
+   "ok": true,
+   "detail": "(19.0, 19)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2008",
+   "ok": true,
+   "detail": "(15.0, 15)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2008",
+   "ok": true,
+   "detail": "(120.0, 120)"
+  },
+  {
+   "name": "xml_annual_claims_k_2009",
+   "ok": true,
+   "detail": "(226.8, 226.8)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2009",
+   "ok": true,
+   "detail": "(120.0, 120)"
+  },
+  {
+   "name": "xml_annual_people_k_2009",
+   "ok": true,
+   "detail": "(200.5, 200.5)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2009",
+   "ok": true,
+   "detail": "(31.2, 31.2)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2009",
+   "ok": true,
+   "detail": "(17.0, 17)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2009",
+   "ok": true,
+   "detail": "(14.0, 14)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2009",
+   "ok": true,
+   "detail": "(138.0, 138)"
+  },
+  {
+   "name": "xml_annual_claims_k_2010",
+   "ok": true,
+   "detail": "(222.1, 222.1)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2010",
+   "ok": true,
+   "detail": "(117.0, 117)"
+  },
+  {
+   "name": "xml_annual_people_k_2010",
+   "ok": true,
+   "detail": "(195.9, 195.9)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2010",
+   "ok": true,
+   "detail": "(27.7, 27.7)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2010",
+   "ok": true,
+   "detail": "(15.0, 15)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2010",
+   "ok": true,
+   "detail": "(12.0, 12)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2010",
+   "ok": true,
+   "detail": "(135.0, 135)"
+  },
+  {
+   "name": "xml_annual_claims_k_2011",
+   "ok": true,
+   "detail": "(214.2, 214.2)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2011",
+   "ok": true,
+   "detail": "(111.0, 111)"
+  },
+  {
+   "name": "xml_annual_people_k_2011",
+   "ok": true,
+   "detail": "(189.4, 189.4)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2011",
+   "ok": true,
+   "detail": "(25.2, 25.2)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2011",
+   "ok": true,
+   "detail": "(13.0, 13)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2011",
+   "ok": true,
+   "detail": "(12.0, 12)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2011",
+   "ok": true,
+   "detail": "(171.0, 171)"
+  },
+  {
+   "name": "xml_annual_claims_k_2012",
+   "ok": true,
+   "detail": "(209.6, 209.6)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2012",
+   "ok": true,
+   "detail": "(110.0, 110)"
+  },
+  {
+   "name": "xml_annual_people_k_2012",
+   "ok": true,
+   "detail": "(185.4, 185.4)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2012",
+   "ok": true,
+   "detail": "(25.4, 25.4)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2012",
+   "ok": true,
+   "detail": "(13.0, 13)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2012",
+   "ok": true,
+   "detail": "(12.0, 12)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2012",
+   "ok": true,
+   "detail": "(102.0, 102)"
+  },
+  {
+   "name": "xml_annual_claims_k_2013",
+   "ok": true,
+   "detail": "(214.2, 214.2)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2013",
+   "ok": true,
+   "detail": "(109.0, 109)"
+  },
+  {
+   "name": "xml_annual_people_k_2013",
+   "ok": true,
+   "detail": "(189.2, 189.2)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2013",
+   "ok": true,
+   "detail": "(26.8, 26.8)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2013",
+   "ok": true,
+   "detail": "(14.0, 14)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2013",
+   "ok": true,
+   "detail": "(13.0, 13)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2013",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "xml_annual_claims_k_2014",
+   "ok": true,
+   "detail": "(223.1, 223.1)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2014",
+   "ok": true,
+   "detail": "(109.0, 109)"
+  },
+  {
+   "name": "xml_annual_people_k_2014",
+   "ok": true,
+   "detail": "(197.2, 197.2)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2014",
+   "ok": true,
+   "detail": "(30.0, 30)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2014",
+   "ok": true,
+   "detail": "(15.0, 15)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2014",
+   "ok": true,
+   "detail": "(13.0, 13)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2014",
+   "ok": true,
+   "detail": "(108.0, 108)"
+  },
+  {
+   "name": "xml_annual_claims_k_2015",
+   "ok": true,
+   "detail": "(226.5, 226.5)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2015",
+   "ok": true,
+   "detail": "(108.0, 108)"
+  },
+  {
+   "name": "xml_annual_people_k_2015",
+   "ok": true,
+   "detail": "(200.4, 200.4)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2015",
+   "ok": true,
+   "detail": "(32.2, 32.2)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2015",
+   "ok": true,
+   "detail": "(15.0, 15)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2015",
+   "ok": true,
+   "detail": "(14.0, 14)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2015",
+   "ok": true,
+   "detail": "(93.0, 93)"
+  },
+  {
+   "name": "xml_annual_claims_k_2016",
+   "ok": true,
+   "detail": "(230.7, 230.7)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2016",
+   "ok": true,
+   "detail": "(105.0, 105)"
+  },
+  {
+   "name": "xml_annual_people_k_2016",
+   "ok": true,
+   "detail": "(204.5, 204.5)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2016",
+   "ok": true,
+   "detail": "(34.1, 34.1)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2016",
+   "ok": true,
+   "detail": "(15.0, 15)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2016",
+   "ok": true,
+   "detail": "(15.0, 15)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2016",
+   "ok": true,
+   "detail": "(105.0, 105)"
+  },
+  {
+   "name": "xml_annual_claims_k_2017",
+   "ok": true,
+   "detail": "(235.5, 235.5)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2017",
+   "ok": true,
+   "detail": "(103.0, 103)"
+  },
+  {
+   "name": "xml_annual_people_k_2017",
+   "ok": true,
+   "detail": "(209.2, 209.2)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2017",
+   "ok": true,
+   "detail": "(36.5, 36.5)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2017",
+   "ok": true,
+   "detail": "(16.0, 16)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2017",
+   "ok": true,
+   "detail": "(15.0, 15)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2017",
+   "ok": true,
+   "detail": "(105.0, 105)"
+  },
+  {
+   "name": "xml_annual_claims_k_2018",
+   "ok": true,
+   "detail": "(242.6, 242.6)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2018",
+   "ok": true,
+   "detail": "(103.0, 103)"
+  },
+  {
+   "name": "xml_annual_people_k_2018",
+   "ok": true,
+   "detail": "(215.5, 215.5)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2018",
+   "ok": true,
+   "detail": "(38.2, 38.2)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2018",
+   "ok": true,
+   "detail": "(16.0, 16)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2018",
+   "ok": true,
+   "detail": "(16.0, 16)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2018",
+   "ok": true,
+   "detail": "(96.0, 96)"
+  },
+  {
+   "name": "xml_annual_claims_k_2019",
+   "ok": true,
+   "detail": "(242.4, 242.4)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2019",
+   "ok": true,
+   "detail": "(101.0, 101)"
+  },
+  {
+   "name": "xml_annual_people_k_2019",
+   "ok": true,
+   "detail": "(216.3, 216.3)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2019",
+   "ok": true,
+   "detail": "(40.2, 40.2)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2019",
+   "ok": true,
+   "detail": "(17.0, 17)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2019",
+   "ok": true,
+   "detail": "(17.0, 17)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2019",
+   "ok": true,
+   "detail": "(108.0, 108)"
+  },
+  {
+   "name": "xml_annual_claims_k_2020",
+   "ok": true,
+   "detail": "(221.5, 221.5)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2020",
+   "ok": true,
+   "detail": "(91.0, 91)"
+  },
+  {
+   "name": "xml_annual_people_k_2020",
+   "ok": true,
+   "detail": "(199.3, 199.3)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2020",
+   "ok": true,
+   "detail": "(38.6, 38.6)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2020",
+   "ok": true,
+   "detail": "(16.0, 16)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2020",
+   "ok": true,
+   "detail": "(17.0, 17)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2020",
+   "ok": true,
+   "detail": "(81.0, 81)"
+  },
+  {
+   "name": "xml_annual_claims_k_2021",
+   "ok": true,
+   "detail": "(227.9, 227.9)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2021",
+   "ok": true,
+   "detail": "(92.0, 92)"
+  },
+  {
+   "name": "xml_annual_people_k_2021",
+   "ok": true,
+   "detail": "(204.4, 204.4)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2021",
+   "ok": true,
+   "detail": "(41.7, 41.7)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2021",
+   "ok": true,
+   "detail": "(17.0, 17)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2021",
+   "ok": true,
+   "detail": "(18.0, 18)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2021",
+   "ok": true,
+   "detail": "(69.0, 69)"
+  },
+  {
+   "name": "xml_annual_claims_k_2022",
+   "ok": true,
+   "detail": "(224.3, 224.3)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2022",
+   "ok": true,
+   "detail": "(89.0, 89)"
+  },
+  {
+   "name": "xml_annual_people_k_2022",
+   "ok": true,
+   "detail": "(202.0, 202)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2022",
+   "ok": true,
+   "detail": "(43.5, 43.5)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2022",
+   "ok": true,
+   "detail": "(17.0, 17)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2022",
+   "ok": true,
+   "detail": "(19.0, 19)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2022",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "xml_annual_claims_k_2023",
+   "ok": true,
+   "detail": "(228.7, 228.7)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2023",
+   "ok": true,
+   "detail": "(88.0, 88)"
+  },
+  {
+   "name": "xml_annual_people_k_2023",
+   "ok": true,
+   "detail": "(205.9, 205.9)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2023",
+   "ok": true,
+   "detail": "(47.1, 47.1)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2023",
+   "ok": true,
+   "detail": "(18.0, 18)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2023",
+   "ok": true,
+   "detail": "(21.0, 21)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2023",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "xml_annual_claims_k_2024",
+   "ok": true,
+   "detail": "(212.5, 212.5)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2024",
+   "ok": true,
+   "detail": "(82.0, 82)"
+  },
+  {
+   "name": "xml_annual_people_k_2024",
+   "ok": true,
+   "detail": "(192.0, 192)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2024",
+   "ok": true,
+   "detail": "(46.5, 46.5)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2024",
+   "ok": true,
+   "detail": "(18.0, 18)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2024",
+   "ok": true,
+   "detail": "(22.0, 22)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2024",
+   "ok": true,
+   "detail": "(69.0, 69)"
+  },
+  {
+   "name": "xml_annual_claims_k_2025",
+   "ok": true,
+   "detail": "(201.0, 201)"
+  },
+  {
+   "name": "xml_annual_rate_per_1000_fte_2025",
+   "ok": true,
+   "detail": "(78.0, 78)"
+  },
+  {
+   "name": "xml_annual_people_k_2025",
+   "ok": true,
+   "detail": "(182.0, 182)"
+  },
+  {
+   "name": "xml_annual_entitlement_k_2025",
+   "ok": true,
+   "detail": "(44.6, 44.6)"
+  },
+  {
+   "name": "xml_annual_entitlement_rate_2025",
+   "ok": true,
+   "detail": "(17.0, 17)"
+  },
+  {
+   "name": "xml_annual_entitlement_share_published_pct_2025",
+   "ok": true,
+   "detail": "(22.0, 22)"
+  },
+  {
+   "name": "xml_annual_fatal_claims_2025",
+   "ok": true,
+   "detail": "(57.0, 57)"
+  },
+  {
+   "name": "xml_implied_fte_2002",
+   "ok": true,
+   "detail": "(1677.9, 1677.9)"
+  },
+  {
+   "name": "xml_implied_fte_2015",
+   "ok": true,
+   "detail": "(2097.2, 2097.2)"
+  },
+  {
+   "name": "xml_implied_fte_2016",
+   "ok": true,
+   "detail": "(2197.1, 2197.1)"
+  },
+  {
+   "name": "xml_implied_fte_2024",
+   "ok": true,
+   "detail": "(2591.5, 2591.5)"
+  },
+  {
+   "name": "xml_implied_fte_2025",
+   "ok": true,
+   "detail": "(2576.9, 2576.9)"
+  },
+  {
+   "name": "xml_change_claims_2002_2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_change_rate_2002_2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_change_claims_2024_2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_change_rate_2024_2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_change_claims_2015_2016",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_change_rate_2015_2016",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_t1_2023_years",
+   "ok": true,
+   "detail": "[2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]"
+  },
+  {
+   "name": "xml_rev_claims_2002",
+   "ok": true,
+   "detail": "(2002, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2002",
+   "ok": true,
+   "detail": "(2002, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2002",
+   "ok": true,
+   "detail": "(2002,)"
+  },
+  {
+   "name": "xml_rev_claims_2003",
+   "ok": true,
+   "detail": "(2003, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2003",
+   "ok": true,
+   "detail": "(2003, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2003",
+   "ok": true,
+   "detail": "(2003,)"
+  },
+  {
+   "name": "xml_rev_claims_2004",
+   "ok": true,
+   "detail": "(2004, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2004",
+   "ok": true,
+   "detail": "(2004, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2004",
+   "ok": true,
+   "detail": "(2004,)"
+  },
+  {
+   "name": "xml_rev_claims_2005",
+   "ok": true,
+   "detail": "(2005, 0)"
+  },
+  {
+   "name": "xml_rev_fatal_2005",
+   "ok": true,
+   "detail": "(2005, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2005",
+   "ok": true,
+   "detail": "(2005,)"
+  },
+  {
+   "name": "xml_rev_claims_2006",
+   "ok": true,
+   "detail": "(2006, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2006",
+   "ok": true,
+   "detail": "(2006, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2006",
+   "ok": true,
+   "detail": "(2006,)"
+  },
+  {
+   "name": "xml_rev_claims_2007",
+   "ok": true,
+   "detail": "(2007, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2007",
+   "ok": true,
+   "detail": "(2007, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2007",
+   "ok": true,
+   "detail": "(2007,)"
+  },
+  {
+   "name": "xml_rev_claims_2008",
+   "ok": true,
+   "detail": "(2008, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2008",
+   "ok": true,
+   "detail": "(2008, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2008",
+   "ok": true,
+   "detail": "(2008,)"
+  },
+  {
+   "name": "xml_rev_claims_2009",
+   "ok": true,
+   "detail": "(2009, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2009",
+   "ok": true,
+   "detail": "(2009, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2009",
+   "ok": true,
+   "detail": "(2009,)"
+  },
+  {
+   "name": "xml_rev_claims_2010",
+   "ok": true,
+   "detail": "(2010, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2010",
+   "ok": true,
+   "detail": "(2010, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2010",
+   "ok": true,
+   "detail": "(2010,)"
+  },
+  {
+   "name": "xml_rev_claims_2011",
+   "ok": true,
+   "detail": "(2011, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2011",
+   "ok": true,
+   "detail": "(2011, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2011",
+   "ok": true,
+   "detail": "(2011,)"
+  },
+  {
+   "name": "xml_rev_claims_2012",
+   "ok": true,
+   "detail": "(2012, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2012",
+   "ok": true,
+   "detail": "(2012, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2012",
+   "ok": true,
+   "detail": "(2012,)"
+  },
+  {
+   "name": "xml_rev_claims_2013",
+   "ok": true,
+   "detail": "(2013, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2013",
+   "ok": true,
+   "detail": "(2013, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2013",
+   "ok": true,
+   "detail": "(2013,)"
+  },
+  {
+   "name": "xml_rev_claims_2014",
+   "ok": true,
+   "detail": "(2014, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2014",
+   "ok": true,
+   "detail": "(2014, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2014",
+   "ok": true,
+   "detail": "(2014,)"
+  },
+  {
+   "name": "xml_rev_claims_2015",
+   "ok": true,
+   "detail": "(2015, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2015",
+   "ok": true,
+   "detail": "(2015, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2015",
+   "ok": true,
+   "detail": "(2015,)"
+  },
+  {
+   "name": "xml_rev_claims_2016",
+   "ok": true,
+   "detail": "(2016, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2016",
+   "ok": true,
+   "detail": "(2016, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2016",
+   "ok": true,
+   "detail": "(2016,)"
+  },
+  {
+   "name": "xml_rev_claims_2017",
+   "ok": true,
+   "detail": "(2017, 0.0)"
+  },
+  {
+   "name": "xml_rev_fatal_2017",
+   "ok": true,
+   "detail": "(2017, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2017",
+   "ok": true,
+   "detail": "(2017,)"
+  },
+  {
+   "name": "xml_rev_claims_2018",
+   "ok": true,
+   "detail": "(2018, 0.29999999999998295)"
+  },
+  {
+   "name": "xml_rev_fatal_2018",
+   "ok": true,
+   "detail": "(2018, 3)"
+  },
+  {
+   "name": "xml_rev_ent_2018",
+   "ok": true,
+   "detail": "(2018,)"
+  },
+  {
+   "name": "xml_rev_claims_2019",
+   "ok": true,
+   "detail": "(2019, 0.20000000000001705)"
+  },
+  {
+   "name": "xml_rev_fatal_2019",
+   "ok": true,
+   "detail": "(2019, 3)"
+  },
+  {
+   "name": "xml_rev_ent_2019",
+   "ok": true,
+   "detail": "(2019,)"
+  },
+  {
+   "name": "xml_rev_claims_2020",
+   "ok": true,
+   "detail": "(2020, 0.19999999999998863)"
+  },
+  {
+   "name": "xml_rev_fatal_2020",
+   "ok": true,
+   "detail": "(2020, 0)"
+  },
+  {
+   "name": "xml_rev_ent_2020",
+   "ok": true,
+   "detail": "(2020,)"
+  },
+  {
+   "name": "xml_rev_claims_2021",
+   "ok": true,
+   "detail": "(2021, 0.20000000000001705)"
+  },
+  {
+   "name": "xml_rev_fatal_2021",
+   "ok": true,
+   "detail": "(2021, -3)"
+  },
+  {
+   "name": "xml_rev_ent_2021",
+   "ok": true,
+   "detail": "(2021,)"
+  },
+  {
+   "name": "xml_rev_claims_2022",
+   "ok": true,
+   "detail": "(2022, -1.0999999999999943)"
+  },
+  {
+   "name": "xml_rev_fatal_2022",
+   "ok": true,
+   "detail": "(2022, 3)"
+  },
+  {
+   "name": "xml_rev_ent_2022",
+   "ok": true,
+   "detail": "(2022,)"
+  },
+  {
+   "name": "xml_rev_claims_2023",
+   "ok": true,
+   "detail": "(2023, 2.0999999999999943)"
+  },
+  {
+   "name": "xml_rev_fatal_2023",
+   "ok": true,
+   "detail": "(2023, 30)"
+  },
+  {
+   "name": "xml_rev_ent_2023",
+   "ok": true,
+   "detail": "(2023,)"
+  },
+  {
+   "name": "xml_ou_row",
+   "ok": true,
+   "detail": "71"
+  },
+  {
+   "name": "xml_ou_2002",
+   "ok": true,
+   "detail": "(7.2, 7.2)"
+  },
+  {
+   "name": "xml_ou_share_2002",
+   "ok": true,
+   "detail": "(2.79, 2.79)"
+  },
+  {
+   "name": "xml_ou_2003",
+   "ok": true,
+   "detail": "(7.4, 7.4)"
+  },
+  {
+   "name": "xml_ou_share_2003",
+   "ok": true,
+   "detail": "(2.87, 2.87)"
+  },
+  {
+   "name": "xml_ou_2004",
+   "ok": true,
+   "detail": "(7.5, 7.5)"
+  },
+  {
+   "name": "xml_ou_share_2004",
+   "ok": true,
+   "detail": "(2.87, 2.87)"
+  },
+  {
+   "name": "xml_ou_2005",
+   "ok": true,
+   "detail": "(7.8, 7.8)"
+  },
+  {
+   "name": "xml_ou_share_2005",
+   "ok": true,
+   "detail": "(2.98, 2.98)"
+  },
+  {
+   "name": "xml_ou_2006",
+   "ok": true,
+   "detail": "(7.9, 7.9)"
+  },
+  {
+   "name": "xml_ou_share_2006",
+   "ok": true,
+   "detail": "(3.12, 3.12)"
+  },
+  {
+   "name": "xml_ou_2007",
+   "ok": true,
+   "detail": "(8.0, 8)"
+  },
+  {
+   "name": "xml_ou_share_2007",
+   "ok": true,
+   "detail": "(3.17, 3.17)"
+  },
+  {
+   "name": "xml_ou_2008",
+   "ok": true,
+   "detail": "(7.6, 7.6)"
+  },
+  {
+   "name": "xml_ou_share_2008",
+   "ok": true,
+   "detail": "(3.12, 3.12)"
+  },
+  {
+   "name": "xml_ou_2009",
+   "ok": true,
+   "detail": "(7.1, 7.1)"
+  },
+  {
+   "name": "xml_ou_share_2009",
+   "ok": true,
+   "detail": "(3.13, 3.13)"
+  },
+  {
+   "name": "xml_ou_2010",
+   "ok": true,
+   "detail": "(6.9, 6.9)"
+  },
+  {
+   "name": "xml_ou_share_2010",
+   "ok": true,
+   "detail": "(3.11, 3.11)"
+  },
+  {
+   "name": "xml_ou_2011",
+   "ok": true,
+   "detail": "(7.1, 7.1)"
+  },
+  {
+   "name": "xml_ou_share_2011",
+   "ok": true,
+   "detail": "(3.31, 3.31)"
+  },
+  {
+   "name": "xml_ou_2012",
+   "ok": true,
+   "detail": "(34.0, 34)"
+  },
+  {
+   "name": "xml_ou_share_2012",
+   "ok": true,
+   "detail": "(16.22, 16.22)"
+  },
+  {
+   "name": "xml_ou_2013",
+   "ok": true,
+   "detail": "(34.7, 34.7)"
+  },
+  {
+   "name": "xml_ou_share_2013",
+   "ok": true,
+   "detail": "(16.2, 16.2)"
+  },
+  {
+   "name": "xml_ou_2014",
+   "ok": true,
+   "detail": "(36.9, 36.9)"
+  },
+  {
+   "name": "xml_ou_share_2014",
+   "ok": true,
+   "detail": "(16.54, 16.54)"
+  },
+  {
+   "name": "xml_ou_2015",
+   "ok": true,
+   "detail": "(9.3, 9.3)"
+  },
+  {
+   "name": "xml_ou_share_2015",
+   "ok": true,
+   "detail": "(4.11, 4.11)"
+  },
+  {
+   "name": "xml_ou_2016",
+   "ok": true,
+   "detail": "(9.8, 9.8)"
+  },
+  {
+   "name": "xml_ou_share_2016",
+   "ok": true,
+   "detail": "(4.25, 4.25)"
+  },
+  {
+   "name": "xml_ou_2017",
+   "ok": true,
+   "detail": "(10.3, 10.3)"
+  },
+  {
+   "name": "xml_ou_share_2017",
+   "ok": true,
+   "detail": "(4.37, 4.37)"
+  },
+  {
+   "name": "xml_ou_2018",
+   "ok": true,
+   "detail": "(10.8, 10.8)"
+  },
+  {
+   "name": "xml_ou_share_2018",
+   "ok": true,
+   "detail": "(4.45, 4.45)"
+  },
+  {
+   "name": "xml_ou_2019",
+   "ok": true,
+   "detail": "(11.3, 11.3)"
+  },
+  {
+   "name": "xml_ou_share_2019",
+   "ok": true,
+   "detail": "(4.66, 4.66)"
+  },
+  {
+   "name": "xml_ou_2020",
+   "ok": true,
+   "detail": "(10.2, 10.2)"
+  },
+  {
+   "name": "xml_ou_share_2020",
+   "ok": true,
+   "detail": "(4.6, 4.6)"
+  },
+  {
+   "name": "xml_ou_2021",
+   "ok": true,
+   "detail": "(10.9, 10.9)"
+  },
+  {
+   "name": "xml_ou_share_2021",
+   "ok": true,
+   "detail": "(4.78, 4.78)"
+  },
+  {
+   "name": "xml_ou_2022",
+   "ok": true,
+   "detail": "(10.3, 10.3)"
+  },
+  {
+   "name": "xml_ou_share_2022",
+   "ok": true,
+   "detail": "(4.59, 4.59)"
+  },
+  {
+   "name": "xml_ou_2023",
+   "ok": true,
+   "detail": "(11.3, 11.3)"
+  },
+  {
+   "name": "xml_ou_share_2023",
+   "ok": true,
+   "detail": "(4.94, 4.94)"
+  },
+  {
+   "name": "xml_ou_2024",
+   "ok": true,
+   "detail": "(9.9, 9.9)"
+  },
+  {
+   "name": "xml_ou_share_2024",
+   "ok": true,
+   "detail": "(4.66, 4.66)"
+  },
+  {
+   "name": "xml_ou_2025",
+   "ok": true,
+   "detail": "(9.1, 9.1)"
+  },
+  {
+   "name": "xml_ou_share_2025",
+   "ok": true,
+   "detail": "(4.53, 4.53)"
+  },
+  {
+   "name": "xml_t5_rows",
+   "ok": true,
+   "detail": "(22, 28, 29)"
+  },
+  {
+   "name": "xml_admin_2009",
+   "ok": true,
+   "detail": "3.1"
+  },
+  {
+   "name": "xml_admin_2012",
+   "ok": true,
+   "detail": "3.3"
+  },
+  {
+   "name": "xml_admin_2021",
+   "ok": true,
+   "detail": "3.7"
+  },
+  {
+   "name": "xml_admin_2022",
+   "ok": true,
+   "detail": "9.6"
+  },
+  {
+   "name": "xml_admin_2025",
+   "ok": true,
+   "detail": "7.1"
+  },
+  {
+   "name": "xml_admin_jump",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_notspec_exp_2009",
+   "ok": true,
+   "detail": "16.18"
+  },
+  {
+   "name": "xml_notspec_exp_2012",
+   "ok": true,
+   "detail": "8.21"
+  },
+  {
+   "name": "xml_notspec_exp_2025",
+   "ok": true,
+   "detail": "14.53"
+  },
+  {
+   "name": "xml_dup_2002",
+   "ok": true,
+   "detail": "(7.3, 7.3, 7.3)"
+  },
+  {
+   "name": "xml_dup_2003",
+   "ok": true,
+   "detail": "(6.2, 6.2, 6.2)"
+  },
+  {
+   "name": "xml_dup_2004",
+   "ok": true,
+   "detail": "(5.9, 5.9, 5.9)"
+  },
+  {
+   "name": "xml_dup_2005",
+   "ok": true,
+   "detail": "(6, 6, 6)"
+  },
+  {
+   "name": "xml_dup_2006",
+   "ok": true,
+   "detail": "(6, 6, 6)"
+  },
+  {
+   "name": "xml_excess_2002",
+   "ok": true,
+   "detail": "(14.6, 14.6)"
+  },
+  {
+   "name": "xml_excess_2006",
+   "ok": true,
+   "detail": "(12.0, 12.0)"
+  },
+  {
+   "name": "xml_excess_2007",
+   "ok": true,
+   "detail": "(0.1, 0.1)"
+  },
+  {
+   "name": "xml_excess_2025",
+   "ok": true,
+   "detail": "(0.1, 0.1)"
+  },
+  {
+   "name": "xml_t1_total_2025_final_2023",
+   "ok": true,
+   "detail": "(228.7, 228.7)"
+  },
+  {
+   "name": "xml_t7_total_2025_final_2023",
+   "ok": true,
+   "detail": "(84, 84.0)"
+  },
+  {
+   "name": "xml_reported_by_2025_final_2023",
+   "ok": true,
+   "detail": "('Reported by 20 June 2026', 'Reported by 20 June 2026')"
+  },
+  {
+   "name": "xml_t1_total_2025_final_2024",
+   "ok": true,
+   "detail": "(212.5, 212.5)"
+  },
+  {
+   "name": "xml_t7_total_2025_final_2024",
+   "ok": true,
+   "detail": "(69, 69.0)"
+  },
+  {
+   "name": "xml_reported_by_2025_final_2024",
+   "ok": true,
+   "detail": "('Reported by 20 June 2026', 'Reported by 20 June 2026')"
+  },
+  {
+   "name": "xml_t1_total_2025_provisional_2025",
+   "ok": true,
+   "detail": "(201, 201.0)"
+  },
+  {
+   "name": "xml_t7_total_2025_provisional_2025",
+   "ok": true,
+   "detail": "(57, 57.0)"
+  },
+  {
+   "name": "xml_reported_by_2025_provisional_2025",
+   "ok": true,
+   "detail": "('Reported by 20 June 2026', 'Reported by 20 June 2026')"
+  },
+  {
+   "name": "xml_t1_total_2023_final_2022",
+   "ok": true,
+   "detail": "(225.4, 225.4)"
+  },
+  {
+   "name": "xml_t7_total_2023_final_2022",
+   "ok": true,
+   "detail": "(81, 81.0)"
+  },
+  {
+   "name": "xml_reported_by_2023_final_2022",
+   "ok": true,
+   "detail": "('Reported by 20 June 2024', 'Reported by 20 June 2024')"
+  },
+  {
+   "name": "xml_t1_total_2023_provisional_2023",
+   "ok": true,
+   "detail": "(226.6, 226.6)"
+  },
+  {
+   "name": "xml_t7_total_2023_provisional_2023",
+   "ok": true,
+   "detail": "(54, 54.0)"
+  },
+  {
+   "name": "xml_reported_by_2023_provisional_2023",
+   "ok": true,
+   "detail": "('Reported by 20 June 2024', 'Reported by 20 June 2024')"
+  },
+  {
+   "name": "xml_t2_l1_n",
+   "ok": true,
+   "detail": "20"
+  },
+  {
+   "name": "xml_t2_l1_sum",
+   "ok": true,
+   "detail": "201.1"
+  },
+  {
+   "name": "xml_t2_notspec",
+   "ok": true,
+   "detail": "('Not specified', 29.2, '..')"
+  },
+  {
+   "name": "xml_t2_notspec_share",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_t2_agri_rate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_t2_finance_rate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_t7_male_female",
+   "ok": true,
+   "detail": "{'Male': 51, 'Female': 6}"
+  },
+  {
+   "name": "xml_t7_notspec_ind_occ",
+   "ok": true,
+   "detail": "[('ind', 27), ('occ', 36)]"
+  },
+  {
+   "name": "csv_annual_rows",
+   "ok": true,
+   "detail": "24"
+  },
+  {
+   "name": "csv_annual_2002",
+   "ok": true,
+   "detail": "{'year': '2002', 'claims_k': '258.4', 'rate_per_1000_fte': '154.0', 'people_k': '221.6', 'entitlement_k': '33.4', 'entitlement_rate': '20.0', 'entitlement_share_published_pct': '13.0', 'entitlement_share_calc_pct': '12.93', 'fatal_claims': '123.0', 'implied_fte_k': '1677.9', 'implied_rate_calc': '15"
+  },
+  {
+   "name": "csv_annual_2025",
+   "ok": true,
+   "detail": "{'year': '2025', 'claims_k': '201.0', 'rate_per_1000_fte': '78.0', 'people_k': '182.0', 'entitlement_k': '44.6', 'entitlement_rate': '17.0', 'entitlement_share_published_pct': '22.0', 'entitlement_share_calc_pct': '22.19', 'fatal_claims': '57.0', 'implied_fte_k': '2576.9', 'implied_rate_calc': '78.0"
+  },
+  {
+   "name": "csv_rev_rows",
+   "ok": true,
+   "detail": "22"
+  },
+  {
+   "name": "csv_rev_2023_fatal",
+   "ok": true,
+   "detail": "{'year': '2023', 'claims_2023release': '226.6', 'claims_2025release': '228.7', 'claims_diff': '2.1', 'claims_pct': '0.93', 'rate_2023release': '86.0', 'rate_2025release': '88.0', 'rate_diff': '2.0', 'rate_pct': '2.33', 'people_2023release': '203.9', 'people_2025release': '205.9', 'people_diff': '2.0"
+  },
+  {
+   "name": "csv_type_rows",
+   "ok": true,
+   "detail": "408"
+  },
+  {
+   "name": "csv_ind_rows",
+   "ok": true,
+   "detail": "20"
+  },
+  {
+   "name": "csv_bd_rows",
+   "ok": true,
+   "detail": "52"
+  },
+  {
+   "name": "csv_fatal_rows",
+   "ok": true,
+   "detail": "24"
+  },
+  {
+   "name": "csv_fatal_2023",
+   "ok": true,
+   "detail": "{'year': '2023', 'fatal_claims': '84.0', 'fatal_change': '0.0'}"
+  },
+  {
+   "name": "xml_dq_sha_datainfo_wri_2025_datacollection.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_dq_sha_datainfo_data_quality_general.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_dq_sha_datainfo_wri_2025_dataset.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_dq_sha_datainfo_wri_concept.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_sioi_sha_page_sioi_2025_release.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "xml_sioi_sha_scoop_sioi_2025_correction.md",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "stage": "阶段1-B-工作相关索赔测量审计",
+ "date": "2026-12-27",
+ "journal_self_citations_SHAW": [
+  {
+   "doi": "10.1016/j.shaw.2026.07.005",
+   "first_author": "Wangupadcha",
+   "year": 2026,
+   "title": "Occupational Morbidity and Fatal Injuries in Thailand, 2007–2024: A Nationwide Time-trend Study Using Workers’ Compensation Records",
+   "reference_verify": "VERIFIED",
+   "retraction_check": "clear"
+  },
+  {
+   "doi": "10.1016/j.shaw.2023.10.003",
+   "first_author": "Kaur",
+   "year": 2023,
+   "title": "Occupational Injuries Among Construction Workers by Age and Related Economic Loss: Findings From Ohio Workers' Compensation, USA: 2007–2017",
+   "reference_verify": "VERIFIED",
+   "retraction_check": "clear"
+  },
+  {
+   "doi": "10.1016/j.shaw.2020.01.004",
+   "first_author": "Lucas",
+   "year": 2020,
+   "title": "Using Workers' Compensation Claims Data to Describe Nonfatal Injuries among Workers in Alaska",
+   "reference_verify": "VERIFIED",
+   "retraction_check": "clear"
+  },
+  {
+   "doi": "10.1016/j.shaw.2026.05.002",
+   "first_author": "Lee",
+   "year": 2026,
+   "title": "Impact of the Serious Accidents Punishment Act on Occupational Injury Rates in Korea’s Manufacturing Sector: An Interrupted Time-Series Analysis",
+   "reference_verify": "VERIFIED",
+   "retraction_check": "clear"
+  },
+  {
+   "doi": "10.1016/j.shaw.2022.09.003",
+   "first_author": "Hauke",
+   "year": 2022,
+   "title": "Trend Analysis by Risk Observation: How the German Statutory Accident Insurance Prepares for the Future in Occupational Safety and Health",
+   "reference_verify": "VERIFIED",
+   "retraction_check": "clear"
+  },
+  {
+   "doi": "10.5491/shaw.2011.2.1.52",
+   "first_author": "Kang",
+   "year": 2011,
+   "title": "Occupational Injury Statistics in Korea",
+   "reference_verify": "VERIFIED",
+   "retraction_check": "clear"
+  },
+  {
+   "doi": "10.5491/shaw.2011.2.2.148",
+   "first_author": "Shin",
+   "year": 2011,
+   "title": "Workers’ Compensation Insurance and Occupational Injuries",
+   "reference_verify": "VERIFIED",
+   "retraction_check": "clear"
+  },
+  {
+   "doi": "10.1016/j.shaw.2020.05.003",
+   "first_author": "Lee",
+   "year": 2020,
+   "title": "Developing Concentration Index of Industrial and Occupational Accidents: The Case of European Countries",
+   "reference_verify": "VERIFIED",
+   "retraction_check": "clear"
+  }
+ ],
+ "core_references": [
+  {
+   "id": "PMID:18157189",
+   "first_author": "Sultana",
+   "year": 2007,
+   "title": "Non-fatal work-related motor vehicle traffic crash injuries in New Zealand: analysis of a national claims database",
+   "venue": "New Zealand Medical Journal",
+   "status": "verified via paper_get (Europe PMC, OpenAlex) and paper_search (PMID 18157189); reference_verify could not find title in Crossref/OpenAlex (NZMJ item lacks Crossref record) — not treated as fabricated; verified through PubMed/Europe PMC record"
+  },
+  {
+   "doi": "10.5271/sjweh.882",
+   "first_author": "'t Mannetje",
+   "year": 2005,
+   "title": "Quantitative estimates of work-related death, disease and injury in New Zealand",
+   "reference_verify": "VERIFIED"
+  },
+  {
+   "doi": "10.26635/6965.6878",
+   "first_author": "Sampath",
+   "year": 2025,
+   "title": "Trends in thoracic spine injury rates in New Zealand: an eleven-year (2013– 2023) analysis of ACC claims",
+   "reference_verify": "VERIFIED"
+  },
+  {
+   "doi": "10.1186/s40621-019-0193-z",
+   "first_author": "Lilley",
+   "year": 2019,
+   "reference_verify": "VERIFIED"
+  },
+  {
+   "doi": "10.1136/jech-2024-222808",
+   "first_author": "Akuhata",
+   "year": 2025,
+   "reference_verify": "VERIFIED"
+  },
+  {
+   "doi": "10.1186/s12891-022-06094-y",
+   "first_author": "Laird",
+   "year": 2022,
+   "reference_verify": "VERIFIED"
+  },
+  {
+   "doi": "10.26635/6965.5821",
+   "first_author": "Theadom",
+   "year": 2022,
+   "reference_verify": "VERIFIED"
+  },
+  {
+   "doi": "10.1177/20552076231176695",
+   "first_author": "Di Donato",
+   "year": 2023,
+   "reference_verify": "VERIFIED"
+  },
+  {
+   "doi": "10.1186/s12889-023-15487-0",
+   "first_author": "Kyung",
+   "year": 2023,
+   "reference_verify": "VERIFIED"
+  },
+  {
+   "doi": "10.26686/wgtn.17139905",
+   "first_author": "Duncan",
+   "year": 2021,
+   "reference_verify": "VERIFIED"
+  },
+  {
+   "doi": "10.1136/OEM-2019-EPI.178",
+   "first_author": "Khieu",
+   "year": 2019,
+   "reference_verify": "VERIFIED"
+  }
+ ],
+ "retraction_watch": {
+  "dois": [
+   "10.1016/j.shaw.2026.07.005",
+   "10.1016/j.shaw.2023.10.003",
+   "10.1016/j.shaw.2020.01.004",
+   "10.1016/j.shaw.2026.05.002",
+   "10.1016/j.shaw.2022.09.003",
+   "10.5491/shaw.2011.2.1.52",
+   "10.5491/shaw.2011.2.2.148",
+   "10.1016/j.shaw.2020.05.003"
+  ],
+  "result": "0 changed",
+  "individual_checks": "all 8 clear (Crossref has no registered update notice; clear is absence of evidence)"
+ }
+}

@@ -1,0 +1,1328 @@
+{
+ "stage": "阶段1-B-工作相关索赔测量审计",
+ "date": "2026-12-27",
+ "source": "Stats NZ Injury statistics - work-related claims: 2025 release (published 2026-09-23); 2023 release archived workbooks; 2024 release withdrawn page; DataInfo+ text snapshots; SIOI 2000-2025 correction notice (context)",
+ "n_checks": 251,
+ "n_failed": 0,
+ "failed": [],
+ "checks": [
+  {
+   "name": "manifest_items_n",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "cache_exists_page_2025_release.html",
+   "ok": true,
+   "detail": "page_2025_release.html"
+  },
+  {
+   "name": "cache_sha_page_2025_release.html",
+   "ok": true,
+   "detail": "2fa229dd245867e2"
+  },
+  {
+   "name": "cache_bytes_page_2025_release.html",
+   "ok": true,
+   "detail": "66198"
+  },
+  {
+   "name": "cache_exists_page_2023_release_archive.html",
+   "ok": true,
+   "detail": "page_2023_release_archive.html"
+  },
+  {
+   "name": "cache_sha_page_2023_release_archive.html",
+   "ok": true,
+   "detail": "8c24b5162003af01"
+  },
+  {
+   "name": "cache_bytes_page_2023_release_archive.html",
+   "ok": true,
+   "detail": "83973"
+  },
+  {
+   "name": "cache_exists_page_2024_release_withdrawn.html",
+   "ok": true,
+   "detail": "page_2024_release_withdrawn.html"
+  },
+  {
+   "name": "cache_sha_page_2024_release_withdrawn.html",
+   "ok": true,
+   "detail": "b7f1525394fc49cd"
+  },
+  {
+   "name": "cache_bytes_page_2024_release_withdrawn.html",
+   "ok": true,
+   "detail": "57569"
+  },
+  {
+   "name": "cache_exists_workbook_2025_final-tables-for-2023.xlsx",
+   "ok": true,
+   "detail": "workbook_2025_final-tables-for-2023.xlsx"
+  },
+  {
+   "name": "cache_sha_workbook_2025_final-tables-for-2023.xlsx",
+   "ok": true,
+   "detail": "58e46c595765efd6"
+  },
+  {
+   "name": "cache_bytes_workbook_2025_final-tables-for-2023.xlsx",
+   "ok": true,
+   "detail": "79620"
+  },
+  {
+   "name": "cache_exists_workbook_2025_final-tables-for-2024.xlsx",
+   "ok": true,
+   "detail": "workbook_2025_final-tables-for-2024.xlsx"
+  },
+  {
+   "name": "cache_sha_workbook_2025_final-tables-for-2024.xlsx",
+   "ok": true,
+   "detail": "e5651a9d65a1fd89"
+  },
+  {
+   "name": "cache_bytes_workbook_2025_final-tables-for-2024.xlsx",
+   "ok": true,
+   "detail": "80634"
+  },
+  {
+   "name": "cache_exists_workbook_2025_provisional-tables-for-2025.xlsx",
+   "ok": true,
+   "detail": "workbook_2025_provisional-tables-for-2025.xlsx"
+  },
+  {
+   "name": "cache_sha_workbook_2025_provisional-tables-for-2025.xlsx",
+   "ok": true,
+   "detail": "f644be0597050d2c"
+  },
+  {
+   "name": "cache_bytes_workbook_2025_provisional-tables-for-2025.xlsx",
+   "ok": true,
+   "detail": "81771"
+  },
+  {
+   "name": "cache_exists_workbook_2025_trends-tables-for-2002-2025.xlsx",
+   "ok": true,
+   "detail": "workbook_2025_trends-tables-for-2002-2025.xlsx"
+  },
+  {
+   "name": "cache_sha_workbook_2025_trends-tables-for-2002-2025.xlsx",
+   "ok": true,
+   "detail": "276ed15a49d1314f"
+  },
+  {
+   "name": "cache_bytes_workbook_2025_trends-tables-for-2002-2025.xlsx",
+   "ok": true,
+   "detail": "82953"
+  },
+  {
+   "name": "cache_exists_workbook_2023_final-tables-for-2022.xlsx",
+   "ok": true,
+   "detail": "workbook_2023_final-tables-for-2022.xlsx"
+  },
+  {
+   "name": "cache_sha_workbook_2023_final-tables-for-2022.xlsx",
+   "ok": true,
+   "detail": "332f41e01a9230b0"
+  },
+  {
+   "name": "cache_bytes_workbook_2023_final-tables-for-2022.xlsx",
+   "ok": true,
+   "detail": "101038"
+  },
+  {
+   "name": "cache_exists_workbook_2023_provisional-tables-for-2023.xlsx",
+   "ok": true,
+   "detail": "workbook_2023_provisional-tables-for-2023.xlsx"
+  },
+  {
+   "name": "cache_sha_workbook_2023_provisional-tables-for-2023.xlsx",
+   "ok": true,
+   "detail": "6d9f141d501c4408"
+  },
+  {
+   "name": "cache_bytes_workbook_2023_provisional-tables-for-2023.xlsx",
+   "ok": true,
+   "detail": "99909"
+  },
+  {
+   "name": "cache_exists_workbook_2023_trends-tables-for-2002-2023.xlsx",
+   "ok": true,
+   "detail": "workbook_2023_trends-tables-for-2002-2023.xlsx"
+  },
+  {
+   "name": "cache_sha_workbook_2023_trends-tables-for-2002-2023.xlsx",
+   "ok": true,
+   "detail": "a4aa82234cf45a7b"
+  },
+  {
+   "name": "cache_bytes_workbook_2023_trends-tables-for-2002-2023.xlsx",
+   "ok": true,
+   "detail": "89258"
+  },
+  {
+   "name": "workbooks_n",
+   "ok": true,
+   "detail": "7"
+  },
+  {
+   "name": "workbooks_all_match_radar_cache",
+   "ok": true,
+   "detail": "[True, True, True, True, True, True, True]"
+  },
+  {
+   "name": "workbooks_2025_release_n",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "workbooks_2023_release_n",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "datainfo_snapshots_n",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "name": "datainfo_sha_datainfo_wri_2025_datacollection.md",
+   "ok": true,
+   "detail": "datainfo_wri_2025_datacollection.md"
+  },
+  {
+   "name": "datainfo_sha_datainfo_data_quality_general.md",
+   "ok": true,
+   "detail": "datainfo_data_quality_general.md"
+  },
+  {
+   "name": "datainfo_sha_datainfo_wri_2025_dataset.md",
+   "ok": true,
+   "detail": "datainfo_wri_2025_dataset.md"
+  },
+  {
+   "name": "datainfo_sha_datainfo_wri_concept.md",
+   "ok": true,
+   "detail": "datainfo_wri_concept.md"
+  },
+  {
+   "name": "sheets_2025T",
+   "ok": true,
+   "detail": "['Contents', 'Table 1', 'Table 2', 'Table 3', 'Table 4', 'Table 5']"
+  },
+  {
+   "name": "sheets_2023T",
+   "ok": true,
+   "detail": "['Contents', 'Table 1', 'Table 2', 'Table 3 ', 'Table 4', 'Table 5 ']"
+  },
+  {
+   "name": "sheets_2025p25_9tables",
+   "ok": true,
+   "detail": "['Contents', 'Table 1', 'Table 2', 'Table 3', 'Table 4', 'Table 5', 'Table 6', 'Table 7', 'Table 8', 'Table 9']"
+  },
+  {
+   "name": "sheets_2025f24_9tables",
+   "ok": true,
+   "detail": "['Contents', 'Table 1', 'Table 2', 'Table 3', 'Table 4', 'Table 5', 'Table 6', 'Table 7', 'Table 8', 'Table 9']"
+  },
+  {
+   "name": "sheets_2025f23_9tables",
+   "ok": true,
+   "detail": "['Contents', 'Table 1', 'Table 2', 'Table 3', 'Table 4', 'Table 5', 'Table 6', 'Table 7', 'Table 8', 'Table 9']"
+  },
+  {
+   "name": "sheets_2023p23_9tables",
+   "ok": true,
+   "detail": "['Contents', 'Table 1', 'Table 2', 'Table 3', 'Table 4', 'Table 5', 'Table 6', 'Table 7', 'Table 8', 'Table 9']"
+  },
+  {
+   "name": "sheets_2023f22_9tables",
+   "ok": true,
+   "detail": "['Contents', 'Table 1', 'Table 2', 'Table 3', 'Table 4', 'Table 5', 'Table 6', 'Table 7', 'Table 8', 'Table 9']"
+  },
+  {
+   "name": "t1_2025_years",
+   "ok": true,
+   "detail": "24"
+  },
+  {
+   "name": "t1_2023_years",
+   "ok": true,
+   "detail": "22"
+  },
+  {
+   "name": "t1_2025_header_provisional",
+   "ok": true,
+   "detail": "2025 (P)"
+  },
+  {
+   "name": "t1_2023_header_provisional",
+   "ok": true,
+   "detail": "2023 (P)"
+  },
+  {
+   "name": "t1_2025_claims_2002",
+   "ok": true,
+   "detail": "258.4"
+  },
+  {
+   "name": "t1_2025_claims_2011",
+   "ok": true,
+   "detail": "214.2"
+  },
+  {
+   "name": "t1_2025_claims_2012",
+   "ok": true,
+   "detail": "209.6"
+  },
+  {
+   "name": "t1_2025_claims_2015",
+   "ok": true,
+   "detail": "226.5"
+  },
+  {
+   "name": "t1_2025_claims_2016",
+   "ok": true,
+   "detail": "230.7"
+  },
+  {
+   "name": "t1_2025_claims_2022",
+   "ok": true,
+   "detail": "224.3"
+  },
+  {
+   "name": "t1_2025_claims_2023",
+   "ok": true,
+   "detail": "228.7"
+  },
+  {
+   "name": "t1_2025_claims_2024",
+   "ok": true,
+   "detail": "212.5"
+  },
+  {
+   "name": "t1_2025_claims_2025",
+   "ok": true,
+   "detail": "201"
+  },
+  {
+   "name": "t1_2025_rate_2002",
+   "ok": true,
+   "detail": "154"
+  },
+  {
+   "name": "t1_2025_rate_2011",
+   "ok": true,
+   "detail": "111"
+  },
+  {
+   "name": "t1_2025_rate_2012",
+   "ok": true,
+   "detail": "110"
+  },
+  {
+   "name": "t1_2025_rate_2015",
+   "ok": true,
+   "detail": "108"
+  },
+  {
+   "name": "t1_2025_rate_2016",
+   "ok": true,
+   "detail": "105"
+  },
+  {
+   "name": "t1_2025_rate_2022",
+   "ok": true,
+   "detail": "89"
+  },
+  {
+   "name": "t1_2025_rate_2023",
+   "ok": true,
+   "detail": "88"
+  },
+  {
+   "name": "t1_2025_rate_2024",
+   "ok": true,
+   "detail": "82"
+  },
+  {
+   "name": "t1_2025_rate_2025",
+   "ok": true,
+   "detail": "78"
+  },
+  {
+   "name": "t1_2025_entitlement_2002",
+   "ok": true,
+   "detail": "33.4"
+  },
+  {
+   "name": "t1_2025_entitlement_2011",
+   "ok": true,
+   "detail": "25.2"
+  },
+  {
+   "name": "t1_2025_entitlement_2023",
+   "ok": true,
+   "detail": "47.1"
+  },
+  {
+   "name": "t1_2025_entitlement_2025",
+   "ok": true,
+   "detail": "44.6"
+  },
+  {
+   "name": "t1_2025_fatal_2002",
+   "ok": true,
+   "detail": "123"
+  },
+  {
+   "name": "t1_2025_fatal_2011",
+   "ok": true,
+   "detail": "171"
+  },
+  {
+   "name": "t1_2025_fatal_2021",
+   "ok": true,
+   "detail": "69"
+  },
+  {
+   "name": "t1_2025_fatal_2022",
+   "ok": true,
+   "detail": "84"
+  },
+  {
+   "name": "t1_2025_fatal_2023",
+   "ok": true,
+   "detail": "84"
+  },
+  {
+   "name": "t1_2025_fatal_2024",
+   "ok": true,
+   "detail": "69"
+  },
+  {
+   "name": "t1_2025_fatal_2025",
+   "ok": true,
+   "detail": "57"
+  },
+  {
+   "name": "t1_2023_claims_2023",
+   "ok": true,
+   "detail": "226.6"
+  },
+  {
+   "name": "t1_2023_rate_2023",
+   "ok": true,
+   "detail": "86"
+  },
+  {
+   "name": "t1_2023_fatal_2023",
+   "ok": true,
+   "detail": "54"
+  },
+  {
+   "name": "t1_2023_fatal_2022",
+   "ok": true,
+   "detail": "81"
+  },
+  {
+   "name": "t1_2023_entitlement_2023",
+   "ok": true,
+   "detail": "43.2"
+  },
+  {
+   "name": "t1_2023_claims_2022",
+   "ok": true,
+   "detail": "225.4"
+  },
+  {
+   "name": "change_claims_2002_2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "change_rate_2002_2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "change_claims_2024_2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "change_rate_2024_2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "change_claims_2015_2016",
+   "ok": true,
+   "detail": "1.85"
+  },
+  {
+   "name": "change_rate_2015_2016",
+   "ok": true,
+   "detail": "-2.78"
+  },
+  {
+   "name": "claims_2024_minus_2025_10k",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "implied_fte_2002",
+   "ok": true,
+   "detail": "1677.9"
+  },
+  {
+   "name": "implied_fte_2015",
+   "ok": true,
+   "detail": "2097.2"
+  },
+  {
+   "name": "implied_fte_2016",
+   "ok": true,
+   "detail": "2197.1"
+  },
+  {
+   "name": "implied_fte_2025",
+   "ok": true,
+   "detail": "2576.9"
+  },
+  {
+   "name": "implied_fte_change_2015_2016",
+   "ok": true,
+   "detail": "4.76"
+  },
+  {
+   "name": "implied_fte_change_2002_2025",
+   "ok": true,
+   "detail": "53.6"
+  },
+  {
+   "name": "rev_claims",
+   "ok": true,
+   "detail": "{2018: 0.3, 2019: 0.2, 2020: 0.2, 2021: 0.2, 2022: -1.1, 2023: 2.1}"
+  },
+  {
+   "name": "rev_rate",
+   "ok": true,
+   "detail": "{2019: 1, 2021: 1, 2022: 1, 2023: 2}"
+  },
+  {
+   "name": "rev_fatal",
+   "ok": true,
+   "detail": "{2018: 3, 2019: 3, 2021: -3, 2022: 3, 2023: 30}"
+  },
+  {
+   "name": "rev_entitlement",
+   "ok": true,
+   "detail": "{2020: 0.1, 2022: 0.3, 2023: 3.9}"
+  },
+  {
+   "name": "rev_fatal_2023_pct",
+   "ok": true,
+   "detail": "55.56"
+  },
+  {
+   "name": "rev_claims_2023_pct",
+   "ok": true,
+   "detail": "0.93"
+  },
+  {
+   "name": "rev_claims_2022_pct",
+   "ok": true,
+   "detail": "-0.49"
+  },
+  {
+   "name": "rev_entitlement_2023_pct",
+   "ok": true,
+   "detail": "9.03"
+  },
+  {
+   "name": "rev_rate_2023_pct",
+   "ok": true,
+   "detail": "2.33"
+  },
+  {
+   "name": "t2_total_row",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "name": "t2_ou_row",
+   "ok": true,
+   "detail": "71"
+  },
+  {
+   "name": "ou_2011",
+   "ok": true,
+   "detail": "(7.1, 3.31)"
+  },
+  {
+   "name": "ou_2012",
+   "ok": true,
+   "detail": "34"
+  },
+  {
+   "name": "ou_2013",
+   "ok": true,
+   "detail": "34.7"
+  },
+  {
+   "name": "ou_2014",
+   "ok": true,
+   "detail": "36.9"
+  },
+  {
+   "name": "ou_2015",
+   "ok": true,
+   "detail": "9.3"
+  },
+  {
+   "name": "ou_2024",
+   "ok": true,
+   "detail": "9.9"
+  },
+  {
+   "name": "ou_2025",
+   "ok": true,
+   "detail": "9.1"
+  },
+  {
+   "name": "ou_peak_2014",
+   "ok": true,
+   "detail": "2014"
+  },
+  {
+   "name": "ou_2012_vs_2011_ratio",
+   "ok": true,
+   "detail": "4.89"
+  },
+  {
+   "name": "soft_2025_k",
+   "ok": true,
+   "detail": "134.2"
+  },
+  {
+   "name": "deaf_2025_k",
+   "ok": true,
+   "detail": "3.7"
+  },
+  {
+   "name": "t5_rows_found",
+   "ok": true,
+   "detail": "{'Health care and social assistance': 25, 'Arts and recreation services': 26, 'Other services': 27, 'Administrative and support services': 22, 'Not specified': 28, 'Total': 29}"
+  },
+  {
+   "name": "admin_2021",
+   "ok": true,
+   "detail": "3.7"
+  },
+  {
+   "name": "admin_2022",
+   "ok": true,
+   "detail": "9.6"
+  },
+  {
+   "name": "admin_jump_pct",
+   "ok": true,
+   "detail": "159.46"
+  },
+  {
+   "name": "admin_2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "notspec_exp_2009",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "notspec_exp_2012",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "notspec_exp_2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t5_dup_rows_2002_2006",
+   "ok": true,
+   "detail": "{2002: (7.3, 7.3, 7.3), 2003: (6.2, 6.2, 6.2), 2004: (5.9, 5.9, 5.9), 2005: (6, 6, 6), 2006: (6, 6, 6)}"
+  },
+  {
+   "name": "t5_arts_other_zero_2007",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t5_excess_2002_2006_high",
+   "ok": true,
+   "detail": "{2002: 14.6, 2003: 12.2, 2004: 11.7, 2005: 12.0, 2006: 12.0, 2007: 0.1, 2008: 0.1, 2009: -0.1, 2010: -0.0, 2011: -0.1, 2012: 0.0, 2013: -0.0, 2014: -0.3, 2015: 0.1, 2016: -0.1, 2017: 0.1, 2018: -0.2, 2019: 0.1, 2020: -0.2, 2021: 0.1, 2022: 0.1, 2023: -0.1, 2024: 0.0, 2025: 0.1}"
+  },
+  {
+   "name": "t5_excess_late_small",
+   "ok": true,
+   "detail": "{2002: 14.6, 2003: 12.2, 2004: 11.7, 2005: 12.0, 2006: 12.0}"
+  },
+  {
+   "name": "t1_tot_25p",
+   "ok": true,
+   "detail": "{'male': 135.8, 'female': 64.8, 'total': 201, 'pct': 100, 'fte_k': 2569, 'rate': 78}"
+  },
+  {
+   "name": "t1_tot_24f",
+   "ok": true,
+   "detail": "{'male': 143.9, 'female': 68.2, 'total': 212.5, 'pct': 100, 'fte_k': 2593, 'rate': 82}"
+  },
+  {
+   "name": "t1_tot_23f",
+   "ok": true,
+   "detail": "{'male': 156.4, 'female': 72, 'total': 228.7, 'pct': 100, 'fte_k': 2600, 'rate': 88}"
+  },
+  {
+   "name": "t1_tot_23p",
+   "ok": true,
+   "detail": "{'male': 155, 'female': 71.3, 'total': 226.6, 'pct': 100, 'fte_k': 2627, 'rate': 86}"
+  },
+  {
+   "name": "t1_tot_22f",
+   "ok": true,
+   "detail": "{'male': 155.4, 'female': 69.9, 'total': 225.4, 'pct': 100, 'fte_k': 2548, 'rate': 88}"
+  },
+  {
+   "name": "t1_fte_rev_2023",
+   "ok": true,
+   "detail": "-1.03"
+  },
+  {
+   "name": "t1_fte_24_25",
+   "ok": true,
+   "detail": "-0.93"
+  },
+  {
+   "name": "reported_2025_tables",
+   "ok": true,
+   "detail": "['Reported by 20 June 2026', 'Reported by 20 June 2026', 'Reported by 20 June 2026']"
+  },
+  {
+   "name": "reported_2023_tables",
+   "ok": true,
+   "detail": "['Reported by 20 June 2024', 'Reported by 20 June 2024']"
+  },
+  {
+   "name": "t1_region_sum",
+   "ok": true,
+   "detail": "200.9"
+  },
+  {
+   "name": "t1_scene_sum",
+   "ok": true,
+   "detail": "201.1"
+  },
+  {
+   "name": "t1_body_sum",
+   "ok": true,
+   "detail": "200.8"
+  },
+  {
+   "name": "t1_occ_sum",
+   "ok": true,
+   "detail": "200.8"
+  },
+  {
+   "name": "t1_pay_sum",
+   "ok": true,
+   "detail": "201.0"
+  },
+  {
+   "name": "t1_eth_sum_over_total",
+   "ok": true,
+   "detail": "209.5"
+  },
+  {
+   "name": "t1_eth_sum_gt_total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t1_medical_fees",
+   "ok": true,
+   "detail": "{'Work-related fatalities': 0.1, 'Independence allowance/rehabilitation payments(14)': 19.2, 'Loss of earnings compensation(15)': 25.1, 'Medical fees only': 156.6}"
+  },
+  {
+   "name": "t1_medical_fees_share",
+   "ok": true,
+   "detail": "77.91"
+  },
+  {
+   "name": "t1_gisborne",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t1_wellington",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t1_abdomen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t1_wrist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t2_ind_l1_n",
+   "ok": true,
+   "detail": "20"
+  },
+  {
+   "name": "t2_ind_l1_sum",
+   "ok": true,
+   "detail": "201.1"
+  },
+  {
+   "name": "t2_notspec",
+   "ok": true,
+   "detail": "29.2"
+  },
+  {
+   "name": "t2_notspec_share",
+   "ok": true,
+   "detail": "14.53"
+  },
+  {
+   "name": "t2_rates_top",
+   "ok": true,
+   "detail": "{'Agriculture, forestry, and fishing': 132, 'Mining': 57, 'Manufacturing': 113, 'Electricity, gas, water, and waste services': 54, 'Construction': 106, 'Wholesale trade': 71, 'Retail trade': 60, 'Accommodation and food services': 56, 'Transport, postal, and warehousing': 81, 'Information media and telecommunications': 19, 'Financial and insurance services': 8, 'Rental, hiring, and real estate serv"
+  },
+  {
+   "name": "t2_rate_finance",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "t2_total_fte",
+   "ok": true,
+   "detail": "2569"
+  },
+  {
+   "name": "t3_age_sum",
+   "ok": true,
+   "detail": "201.1"
+  },
+  {
+   "name": "t3_emp_sum",
+   "ok": true,
+   "detail": "200.9"
+  },
+  {
+   "name": "t3_75plus",
+   "ok": true,
+   "detail": "(2.6, 116)"
+  },
+  {
+   "name": "t3_15_24",
+   "ok": true,
+   "detail": "(29.2, 101)"
+  },
+  {
+   "name": "t3_emp_worker",
+   "ok": true,
+   "detail": "{'Employee': 174.1, 'Self-employed': 26.8, 'Other(8)': 0}"
+  },
+  {
+   "name": "t7_2025_total",
+   "ok": true,
+   "detail": "{'count': 57, 'pct': 100, 'rate': 2}"
+  },
+  {
+   "name": "t7_2024_total",
+   "ok": true,
+   "detail": "{'count': 69, 'pct': 100, 'rate': 3}"
+  },
+  {
+   "name": "t7_2023_total",
+   "ok": true,
+   "detail": "{'count': 84, 'pct': 100, 'rate': 3}"
+  },
+  {
+   "name": "t7_2023p_total",
+   "ok": true,
+   "detail": "{'count': 54, 'pct': 100, 'rate': 2}"
+  },
+  {
+   "name": "t7_2022_total",
+   "ok": true,
+   "detail": "{'count': 81, 'pct': 100, 'rate': 3}"
+  },
+  {
+   "name": "t7_2025_sex",
+   "ok": true,
+   "detail": "{'Male': 51, 'Female': 6}"
+  },
+  {
+   "name": "t7_2024_sex_rounding",
+   "ok": true,
+   "detail": "{'Male': 72, 'Female': 0}"
+  },
+  {
+   "name": "t7_2023_sex_rounding",
+   "ok": true,
+   "detail": "{'Male': 78, 'Female': 9}"
+  },
+  {
+   "name": "t7_2025_ind_notspec",
+   "ok": true,
+   "detail": "27"
+  },
+  {
+   "name": "t7_2025_ind_share",
+   "ok": true,
+   "detail": "47.4"
+  },
+  {
+   "name": "t7_2025_occ_notspec",
+   "ok": true,
+   "detail": "36"
+  },
+  {
+   "name": "t7_2025_occ_share",
+   "ok": true,
+   "detail": "63.2"
+  },
+  {
+   "name": "t7_2024_ind_notspec",
+   "ok": true,
+   "detail": "33"
+  },
+  {
+   "name": "t7_2024_occ_notspec",
+   "ok": true,
+   "detail": "48"
+  },
+  {
+   "name": "txt25_tok_up to two years",
+   "ok": true,
+   "detail": "up to two years"
+  },
+  {
+   "name": "txt25_tok_Random rounding to base 3",
+   "ok": true,
+   "detail": "Random rounding to base 3"
+  },
+  {
+   "name": "txt25_tok_Household Labour Force Survey ",
+   "ok": true,
+   "detail": "Household Labour Force Survey (HLFS) redevelopment"
+  },
+  {
+   "name": "txt25_tok_rounded to the nearest hundred",
+   "ok": true,
+   "detail": "rounded to the nearest hundred"
+  },
+  {
+   "name": "txt25_tok_Other and undefined",
+   "ok": true,
+   "detail": "Other and undefined"
+  },
+  {
+   "name": "txt25_tok_other and unspecified",
+   "ok": true,
+   "detail": "other and unspecified"
+  },
+  {
+   "name": "txt25_tok_full-time equivalent employees",
+   "ok": true,
+   "detail": "full-time equivalent employees (FTEs)"
+  },
+  {
+   "name": "txt25_fatal_final_note",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "txt25_hlfs_note",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "txt23_provisional_note",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "p25_tok_A total of 201,000 work-rela",
+   "ok": true,
+   "detail": "A total of 201,000 work-related claims were made in 2025 (down 11,500 from 2024)"
+  },
+  {
+   "name": "p25_tok_78 claims per 1,000 full-tim",
+   "ok": true,
+   "detail": "78 claims per 1,000 full-time equivalent employees"
+  },
+  {
+   "name": "p25_tok_91 percent of claimants made",
+   "ok": true,
+   "detail": "91 percent of claimants made only one work-related injury claim"
+  },
+  {
+   "name": "p25_tok_97 claims per 1,000 FTEs",
+   "ok": true,
+   "detail": "97 claims per 1,000 FTEs"
+  },
+  {
+   "name": "p25_tok_56 claims per 1,000 FTEs",
+   "ok": true,
+   "detail": "56 claims per 1,000 FTEs"
+  },
+  {
+   "name": "p25_tok_116 claims per 1,000 FTEs",
+   "ok": true,
+   "detail": "116 claims per 1,000 FTEs"
+  },
+  {
+   "name": "p25_tok_101 claims per 1,000 FTEs",
+   "ok": true,
+   "detail": "101 claims per 1,000 FTEs"
+  },
+  {
+   "name": "p25_tok_132 for agriculture, forestr",
+   "ok": true,
+   "detail": "132 for agriculture, forestry, and fishing"
+  },
+  {
+   "name": "p25_tok_123 for arts and recreation ",
+   "ok": true,
+   "detail": "123 for arts and recreation services"
+  },
+  {
+   "name": "p25_tok_113 for manufacturing",
+   "ok": true,
+   "detail": "113 for manufacturing"
+  },
+  {
+   "name": "p25_tok_106 for construction",
+   "ok": true,
+   "detail": "106 for construction"
+  },
+  {
+   "name": "p25_tok_117 for Gisborne/Hawke",
+   "ok": true,
+   "detail": "117 for Gisborne/Hawke"
+  },
+  {
+   "name": "p25_tok_111 for Otago/Southland",
+   "ok": true,
+   "detail": "111 for Otago/Southland"
+  },
+  {
+   "name": "p25_tok_107 for Northland",
+   "ok": true,
+   "detail": "107 for Northland"
+  },
+  {
+   "name": "p25_tok_52 for Wellington",
+   "ok": true,
+   "detail": "52 for Wellington"
+  },
+  {
+   "name": "p25_tok_64 for Auckland",
+   "ok": true,
+   "detail": "64 for Auckland"
+  },
+  {
+   "name": "p25_tok_38,200 claims",
+   "ok": true,
+   "detail": "38,200 claims"
+  },
+  {
+   "name": "p25_tok_37,300 claims",
+   "ok": true,
+   "detail": "37,300 claims"
+  },
+  {
+   "name": "p25_tok_134,200 claims",
+   "ok": true,
+   "detail": "134,200 claims"
+  },
+  {
+   "name": "p25_tok_3,700 claims",
+   "ok": true,
+   "detail": "3,700 claims"
+  },
+  {
+   "name": "p25_tok_provisional statistics for w",
+   "ok": true,
+   "detail": "provisional statistics for work-related claims for injuries in the 2025 calendar year"
+  },
+  {
+   "name": "p25_placeholder",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "p24_tok_removed the Excel tables and",
+   "ok": true,
+   "detail": "removed the Excel tables and key facts from this page because of errors in the data"
+  },
+  {
+   "name": "p24_tok_23 September 2026",
+   "ok": true,
+   "detail": "23 September 2026"
+  },
+  {
+   "name": "p24_tok_corrected data",
+   "ok": true,
+   "detail": "corrected data"
+  },
+  {
+   "name": "p24_tok_final tables for 2024, updat",
+   "ok": true,
+   "detail": "final tables for 2024, updated trend data, and the final tables for 2023"
+  },
+  {
+   "name": "p24_no_xlsx_links",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "p23_tok_226,600 work-related injury ",
+   "ok": true,
+   "detail": "226,600 work-related injury claims"
+  },
+  {
+   "name": "p23_tok_86 claims per 1,000 full-tim",
+   "ok": true,
+   "detail": "86 claims per 1,000 full-time equivalent employees"
+  },
+  {
+   "name": "p23_tok_43,200 work-related injury c",
+   "ok": true,
+   "detail": "43,200 work-related injury claims involving entitlement payments"
+  },
+  {
+   "name": "p23_tok_total number of fatal work-r",
+   "ok": true,
+   "detail": "total number of fatal work-related injury claims in 2023 was 54"
+  },
+  {
+   "name": "p23_tok_down from 81 in 2022",
+   "ok": true,
+   "detail": "down from 81 in 2022"
+  },
+  {
+   "name": "p23_tok_lowest number of fatal claim",
+   "ok": true,
+   "detail": "lowest number of fatal claims in a single year since the start of the series in 2002"
+  },
+  {
+   "name": "dc_tok_as reported by 28 July 2026",
+   "ok": true,
+   "detail": "as reported by 28 July 2026"
+  },
+  {
+   "name": "dc_tok_Work-related injury claims 202",
+   "ok": true,
+   "detail": "Work-related injury claims 2025 data collection"
+  },
+  {
+   "name": "dc_tok_2025 figures are provisional; ",
+   "ok": true,
+   "detail": "2025 figures are provisional; final figures for 2025 will be published in 2027"
+  },
+  {
+   "name": "dq_tok_accepted by 20 June 2025",
+   "ok": true,
+   "detail": "accepted by 20 June 2025"
+  },
+  {
+   "name": "dq_tok_provisional statistics for wor",
+   "ok": true,
+   "detail": "provisional statistics for work-related claims for injuries in the 2024 calendar year"
+  },
+  {
+   "name": "dq_tok_It also includes final statist",
+   "ok": true,
+   "detail": "It also includes final statistics for injuries in the 2023 calendar year"
+  },
+  {
+   "name": "dq_tok_Before 2015 we excluded them b",
+   "ok": true,
+   "detail": "Before 2015 we excluded them because of data quality issues"
+  },
+  {
+   "name": "dq_tok_categorised as 'Other and unde",
+   "ok": true,
+   "detail": "categorised as 'Other and undefined' for 2012-14"
+  },
+  {
+   "name": "dq_tok_categorised as 'Unobtainable' ",
+   "ok": true,
+   "detail": "categorised as 'Unobtainable' for 2012-15"
+  },
+  {
+   "name": "dq_tok_over counted by approximately ",
+   "ok": true,
+   "detail": "over counted by approximately 2.6% on average each year"
+  },
+  {
+   "name": "dq_tok_was redeveloped",
+   "ok": true,
+   "detail": "was redeveloped"
+  },
+  {
+   "name": "dq_tok_On 2 July 2025, the HLFS under",
+   "ok": true,
+   "detail": "On 2 July 2025, the HLFS underwent a population rebase"
+  },
+  {
+   "name": "dq_tok_random rounding to base 3",
+   "ok": true,
+   "detail": "random rounding to base 3"
+  },
+  {
+   "name": "dq_tok_rounded to the nearest hundred",
+   "ok": true,
+   "detail": "rounded to the nearest hundred"
+  },
+  {
+   "name": "dq_tok_Treatment lasting less than th",
+   "ok": true,
+   "detail": "Treatment lasting less than three hours"
+  },
+  {
+   "name": "dq_tok_Level 1 ANZSIC",
+   "ok": true,
+   "detail": "Level 1 ANZSIC"
+  },
+  {
+   "name": "dq_tok_we do not recommend comparing ",
+   "ok": true,
+   "detail": "we do not recommend comparing the results from Injury statistics - work-related claims: 2017 release"
+  },
+  {
+   "name": "dq_stale_ref_period",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dq_conflict_reporting_cutoff",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "concept_occupation_rates_unavailable",
+   "ok": true,
+   "detail": "concept snapshot"
+  },
+  {
+   "name": "concept_aep_from_2015",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "concept_provisional_two_years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sioi_tok_undercounted by 12",
+   "ok": true,
+   "detail": "undercounted by 12"
+  },
+  {
+   "name": "sioi_tok_undercounted by 17",
+   "ok": true,
+   "detail": "undercounted by 17"
+  },
+  {
+   "name": "sioi_tok_2023 and 2024 releases have be",
+   "ok": true,
+   "detail": "2023 and 2024 releases have been removed"
+  },
+  {
+   "name": "sioi_tok_modernised data processing sys",
+   "ok": true,
+   "detail": "modernised data processing system for injury statistics"
+  },
+  {
+   "name": "sioi_tok_incorrect in the legacy system",
+   "ok": true,
+   "detail": "incorrect in the legacy system"
+  }
+ ],
+ "manifest_summary": {
+  "workbooks": [
+   {
+    "release": "2025",
+    "name": "final-tables-for-2023",
+    "bytes": 79620,
+    "sha256": "58e46c595765efd6c6816c23dddf482af0ca6bffda9224d369547f27ca403477"
+   },
+   {
+    "release": "2025",
+    "name": "final-tables-for-2024",
+    "bytes": 80634,
+    "sha256": "e5651a9d65a1fd89fb95882f9dac3569aa03a7a8cf09350f711454465f87b484"
+   },
+   {
+    "release": "2025",
+    "name": "provisional-tables-for-2025",
+    "bytes": 81771,
+    "sha256": "f644be0597050d2cbb48d69aba1bf135a41838ff5fb0ddc9b40d73b4341b838e"
+   },
+   {
+    "release": "2025",
+    "name": "trends-tables-for-2002-2025",
+    "bytes": 82953,
+    "sha256": "276ed15a49d1314f2397deeb4913e8cbf09d71e06a7486f4e0e1d9df14a6a809"
+   },
+   {
+    "release": "2023",
+    "name": "final-tables-for-2022",
+    "bytes": 101038,
+    "sha256": "332f41e01a9230b0ee12beb01826df2e0c2eeb3d6e164d012d8ebe855541c20e"
+   },
+   {
+    "release": "2023",
+    "name": "provisional-tables-for-2023",
+    "bytes": 99909,
+    "sha256": "6d9f141d501c440892edd0efba78cdad11b01948ebbc1678d477d1ec41796e0c"
+   },
+   {
+    "release": "2023",
+    "name": "trends-tables-for-2002-2023",
+    "bytes": 89258,
+    "sha256": "a4aa82234cf45a7b989fbc3182986a5f777c8167134422605b37911447a34305"
+   }
+  ],
+  "pages": [
+   {
+    "file": "page_2025_release.html",
+    "bytes": 66198,
+    "sha256": "2fa229dd245867e27a152b9c5970ec93a82cd75eda6cd92fc0315be2e3d348ae"
+   },
+   {
+    "file": "page_2023_release_archive.html",
+    "bytes": 83973,
+    "sha256": "8c24b5162003af012b4b0ebd6185cc50a2fca5e477143a4448d5e4dda68f2fb4"
+   },
+   {
+    "file": "page_2024_release_withdrawn.html",
+    "bytes": 57569,
+    "sha256": "b7f1525394fc49cd6abf3f93deb9ae80c291ed5ce4973869a638f3261f88b7e7"
+   }
+  ]
+ }
+}

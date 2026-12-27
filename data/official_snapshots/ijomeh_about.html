@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="all,index,follow" />
+
+
+	<link rel="shortcut icon" href="https://ijomeh.eu/_static/favi2.ico" type="image/x-icon" />
+
+<link rel="stylesheet" href="https://ijomeh.eu/es-static/esfontsv5/styles.css?v6" />
+
+<link rel="stylesheet" href="https://ijomeh.eu/es-static/common/bootstrap-4.6.0-dist/css/bootstrap.css" />
+<style>
+
+a {color: #0682E7;}
+a:link {text-decoration:none;color: #0682E7;}
+a:visited {text-decoration:none;color: #0682E7;}
+a:focus {text-decoration:underline;color: #0682E7;}
+a:active {text-decoration:none;color: #0682E7;}
+a:hover {text-decoration:underline;color: #0682E7;}
+
+</style>
+<link rel="stylesheet" type="text/css" href="https://ijomeh.eu/es-static/css/styles_v2.css?v4.1" />
+<link rel="stylesheet" type="text/css" href="https://ijomeh.eu/es-static/css/v2-box.css?v1.1" />
+
+
+<script src="https://ijomeh.eu/es-static/common/jquery-3.6.0.min.js"></script>
+<script src="https://ijomeh.eu/es-static/common/bootstrap-4.6.0-dist/js/bootstrap.min.js"></script>
+<script src="https://ijomeh.eu/es-static/common/jquery.fancybox.min.js?v=3"></script>
+<link rel="stylesheet" href="https://ijomeh.eu/es-static/common/jquery.fancybox.min.css?v=3" type="text/css" media="screen" />
+
+<script src="https://ijomeh.eu/es-static/js/scripts.js?v=v2.12345"></script>
+
+
+<style>
+
+
+
+@media (min-width: 1px) {
+	img.articleImg		{width: 100px;}
+	img.articleImgList	{width: 100px;}
+	div.articleInfo {}	
+}
+@media (min-width: 768px) {
+	img.articleImg		{width: 190px;}
+	img.articleImgList	{width: 110px;}
+	div.articleInfo {width: calc(100% - 200px); float: left;}	
+}
+
+
+.issuePdfButton					{display:inline-block; background:#c30a00; padding:7px 14px;color:#ffffff !important; }
+
+
+
+
+
+
+div.topMenuIn							{background-color: #c30a00; }
+div.topMenuIn .submenu					{background-color: #c30a00; }
+div.searchArea							{background-color: #c30a00; }
+div.mMenu	 							{background: #c30a00; }
+a.mMenu.collapsed  						{ background-color: #c30a00; }
+a.mMenu  								{ color: #c30a00;}
+a.mSearch.collapsed  					{ background-color: #c30a00; }
+a.mSearch			  					{ color: #c30a00;}
+
+
+
+
+
+
+
+
+
+
+div.magBibliography2 a:hover 					{color: #0682E7;}
+
+div.rightBox0:hover .boxIcon	{color:#EF3F35;}
+div.rightBox1:hover .boxIcon	{color:#EF3F35;}
+
+div.articleTopInner	 a.articleTopL:hover		{border-bottom:2px solid #0682E7; color: #0682E7;}
+a.articleNavArrow:hover							{color: #0682E7;}
+
+a.download-pdf							{color: #0682E7;}
+a.download-pdf:hover					{color: #0682E7;}
+
+a.magStats:hover				{color:  #0682E7;}
+a.advSearch:hover				{color:  #0682E7;}
+div.logosMore a:hover			{color:  #0682E7;}
+
+a.cookieAccept					{background:  #0682E7;}
+a.cookieDecline					{color:  #0682E7;border:1px solid #0682E7;}
+a.cookieMore					{color:  #0682E7;}
+
+div.refExternalLink	.icon			{color:  #0682E7;}
+div.otherArticles a:hover				{color: #0682E7;}
+div.scrollArrow	a:hover				{color: #0682E7;}
+
+.bgMain								{background-color: #EF3F35 !important;}
+
+
+a.magArticleTitle:hover			{color:  #0682E7;}
+div.topMenuFullClose a:hover	{color:  #0682E7;}
+a.cookieAlertClose:hover		{color:  #0682E7;}
+div.topMenuFull a.menuOpt:hover	{color:  #0682E7;}
+
+div.tabsIn a.tabCur				{border-top: 1px solid #EF3F35;}
+	
+div.impOptionsBorder {border-color: #EF3F35;}
+a.impOptionSubmit {background: #EF3F35;}
+
+
+a.impOptionSubmit:hover {background: #b92c23;}
+
+a.impOption {border-color: #EF3F35; color: #EF3F35;}
+a.impOption:hover {background: #EF3F35;}
+div.menu a.menuCurrentPos   {border-color: #EF3F35;}
+div.pagingDiv a {color: #EF3F35; }
+div.pagingDiv a:hover {background: #EF3F35; border: 1px solid #EF3F35; }
+div.pagingDiv b {background: #EF3F35;}
+div.subtitleUnderline { border-bottom: 2px solid #EF3F35;}
+
+div.rightBoxOptLine 	{ border-bottom:2px solid #EF3F35; }
+div.logosMoreLine		{ border-bottom:2px solid #EF3F35; }
+
+div.highlights ul li::before { color: #EF3F35;}	
+
+ul.tops li.current 			{ border-bottom-color:#EF3F35;}
+div.header 					{ background: #ffffff; }
+div.metricValueImp 			{ color:#EF3F35;}
+div.metrics a				{ color:#0682E7;}
+
+input.emailAlertsButton 	{color: #0682E7;}
+
+
+div.linksColorBackground	{background: #0682E7;}
+
+div.whiteLogoOut				{background: #ffffff;}
+
+div.abstractSup				{background: #0682E7;}
+div.abstractSupLink			{color: #0682E7; }	
+div.abstractSupLink:hover	{background: #0682E7; color:#fff; }	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+div.highlights		{background: #ffffff; padding: 15px 20px 0px 0px; margin-bottom: 23px; margin-left: 0px; margin-right: 0px;}
+</style>
+
+<script>
+
+function countStats(articleId, countType) {
+	$.get('https://ijomeh.eu/CountStats/'+articleId+'/'+countType+'/');
+}
+
+function pdfStats(articleId) {
+	countStats(articleId, 'PDF');
+}
+
+jQuery(document).ready(function() {	
+	$(".db-orcid").each(function(){
+        var elementContent = $(this).html();
+        elementContent = '<div class="icon icon-orcid"></div>'+elementContent;
+        $(this).html(elementContent);
+    });
+	
+	$(".db-googlescholar").each(function(){
+        var elementContent = $(this).html();
+        elementContent = '<div class="icon icon-googlescholar"></div>'+elementContent;
+        $(this).html(elementContent);
+    });
+	
+	$(".db-researcherid").each(function(){
+        var elementContent = $(this).html();
+        elementContent = '<div class="icon icon-researcher-id"></div>'+elementContent;
+        $(this).html(elementContent);
+    });
+    
+	$(".db-scopus").each(function(){
+        var elementContent = $(this).html();
+        elementContent = '<div class="icon icon-scopus"></div>'+elementContent;
+        $(this).html(elementContent);
+    });
+    
+});
+
+</script><script src="https://ijomeh.eu/es-static/common/jcanvas.min.js"></script>
+<script src="https://ijomeh.eu/es-static/common/es.canvas.js?v2"></script>
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+<title>International Journal of Occupational Medicine and Environmental Health - About the Journal</title>
+
+<script src="https://platform-api.sharethis.com/js/sharethis.js#property=647f0be740353a0019caf2e3&product=inline-share-buttons&source=platform" async="async"></script>
+
+<!-- Google Analytics -->
+			<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-90553849-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+	<script>
+
+
+MathJax = {
+  tex: {
+    inlineMath: [['$$', '$$'], ['\\(', '\\)']]
+  }
+};
+
+
+</script>
+
+<script type="text/javascript" id="MathJax-script" async
+   src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>	
+
+    	</head>
+<body>
+<div id="skipLinks">
+	<a href="#contentId">Skip to content</a>
+</div>
+
+<div class="container-fluid">
+
+<div class="d-none d-md-block">
+<!--div style="position:fixed; top:354px; right:0;float:right; transform: rotate(90deg);transform-origin: right top 0; background:#888; z-index: 2000;"><a href="http://ijomeh.eu/Buy-print,156.html" style="color:#fff; text-decoration:none; display:block; padding:10px 15px 10px 15px; font-size: 12px; font-weight:bold;">Buy print</a></div-->
+</div>
+<div class="d-block d-md-none"><!-- mobile menu -->
+	<div class="mMenu">
+	
+	
+
+		   <a href="#" onclick="$('#mMenuCollapse').slideToggle(400); $('#mSearchCollapse').hide();  return false;" class="dirRight menuOpt mobileMenuIcoOpt">
+		   		<div class="icon icon-reorder"></div>
+		   </a>
+		   <a href="#" onclick="$('#mSearchCollapse').slideToggle(150); $('#mMenuCollapse').hide(); return false;" class="dirRight menuOpt mobileMenuIcoOpt">
+		   		<div class="icon icon-search"></div>
+		   </a>
+		   				<div class="dirRight">
+		 		<a href="https://www.facebook.com/oficynawydawniczaimp" target="_blank" class="menuOpt menuOptIcon">
+		 			<div class="menuIcon icon icon-facebook"></div>
+		 		</a>
+		 	</div>
+		 			 	
+		 			 	
+		 			 
+		   			 	
+		 			 	
+		 			 	
+					 			   
+		   				
+		   <div class="clearAll">&nbsp;</div>
+		   <div class="mobileMenuHiddenDiv" id="mMenuCollapse">
+		     	 <div class="mobileMenu">
+											<a href="https://ijomeh.eu/" class="menuOpt  ">Online first</a>
+								
+															<a href="https://ijomeh.eu/Current-issue" class="menuOpt  ">Current issue</a>
+								
+															<a href="https://ijomeh.eu/Archive" class="menuOpt  ">Archive</a>
+								
+															<a href="https://ijomeh.eu/Most-cited-2026,521.html" class="menuOpt  ">Most cited 2026</a>
+								
+															<a href="https://ijomeh.eu/About-the-Journal,119.html" class="menuOpt menuCurrentGroup menuCurrentPos">About the Journal</a>
+								
+									<a href="https://ijomeh.eu/Editorial-Board,123.html" class="menuOpt menuSub menuCurrentGroup ">Editorial Board</a>
+									<a href="https://ijomeh.eu/Editorial-Office,122.html" class="menuOpt menuSub menuCurrentGroup ">Editorial Office</a>
+									<a href="https://ijomeh.eu/Copyright-and-self-archiving-policy,259.html" class="menuOpt menuSub menuCurrentGroup ">Copyright and self-archiving policy</a>
+									<a href="https://ijomeh.eu/Information-clause-on-the-processing-of-personal-data,2098.html" class="menuOpt menuSub menuCurrentGroup ">Information clause on the processing of personal data</a>
+									<a href="https://ijomeh.eu/Conflict-of-interest-and-informed-consent,3550.html" class="menuOpt menuSub menuCurrentGroup ">Conflict of interest and informed consent</a>
+									<a href="https://ijomeh.eu/Declaration-of-accessibility,3690.html" class="menuOpt menuSub menuCurrentGroup ">Declaration of accessibility</a>
+															<a href="https://ijomeh.eu/Instructions-for-Authors,120.html" class="menuOpt  ">Instructions for Authors</a>
+								
+															<a href="https://ijomeh.eu/Instructions-for-Reviewers,121.html" class="menuOpt  ">Instructions for Reviewers</a>
+								
+															<a href="https://ijomeh.eu/Contact,124.html" class="menuOpt  ">Contact</a>
+								
+															<a href="https://ijomeh.eu/Reviewers,125.html" class="menuOpt  ">Reviewers</a>
+								
+									<a href="https://ijomeh.eu/2024,5204.html" class="menuOpt menuSub  ">2024</a>
+									<a href="https://ijomeh.eu/2023,4568.html" class="menuOpt menuSub  ">2023</a>
+									<a href="https://ijomeh.eu/2022,3993.html" class="menuOpt menuSub  ">2022</a>
+									<a href="https://ijomeh.eu/2021,3213.html" class="menuOpt menuSub  ">2021</a>
+									<a href="https://ijomeh.eu/2020,2796.html" class="menuOpt menuSub  ">2020</a>
+									<a href="https://ijomeh.eu/2019,2172.html" class="menuOpt menuSub  ">2019</a>
+									<a href="https://ijomeh.eu/2018,1630.html" class="menuOpt menuSub  ">2018</a>
+									<a href="https://ijomeh.eu/2017,910.html" class="menuOpt menuSub  ">2017</a>
+									<a href="https://ijomeh.eu/2015,251.html" class="menuOpt menuSub  ">2015</a>
+									<a href="https://ijomeh.eu/2016,471.html" class="menuOpt menuSub  ">2016</a>
+									<a href="https://ijomeh.eu/2014,126.html" class="menuOpt menuSub  ">2014</a>
+									<a href="https://ijomeh.eu/2013,127.html" class="menuOpt menuSub  ">2013</a>
+															<a href="https://ijomeh.eu/Editing-and-translations,3115.html" class="menuOpt  ">Editing and translations</a>
+								
+										</div>		   </div>
+		   <div class="mobileMenuHiddenDiv" id="mSearchCollapse">
+		     	<div class="mobileSearch">
+<div class="divRelative">
+	<form action="https://ijomeh.eu/Search/" name="searchFormmobile" method="get">
+		<input name="s" type="text" class="mobileSearchInput" value=""/>
+		<div class="searchBut"><a href="#" onclick="document.searchFormmobile.submit();return false;"><div class="icon icon-angle-right"></div></a></div>
+					<div class="clearAll">&nbsp;</div>
+			<div class="advSearchLink dirRight"><a href="https://ijomeh.eu/Advanced-search/">ADVANCED SEARCH</a></div>
+			<div class="clearAll">&nbsp;</div>
+			</form>
+	</div>
+</div>		   </div>
+	</div>
+</div>
+
+<div class="row d-none d-md-block">
+	<div class="col-12">
+		<div class="topMenuUnder"></div>
+		<div class="topMenu" id="topMenuId">
+			<div class="topMenuIn">
+		 			 	
+		 	<a href="#" class="menuOpt dirRight" id="searchButtonId" onclick="toggleSearchForm(); return false;"><div class="menuIcon icon icon-search" aria-hidden="true"></div></a>
+		 	
+		 	<div class="searchArea" id="searchAreaId"><div class="searchAreaIn">
+		 		<div class="searchButton">
+		 			<a href="#" onclick="document.getElementById('searchFormId').submit();">SEARCH</a>
+		 		</div>
+		 		<form action="https://ijomeh.eu/Search/" id="searchFormId" name="searchForm" method="get">
+					<input name="s" id="searchInputId" type="text" value=""/>
+				</form>
+		 	</div></div>
+		 	
+		 	<script>
+			
+		
+				function toggleSearchForm(){
+					$('#searchAreaId').toggle(); 
+					$('#searchButtonId').toggleClass('menuOptSubmenuOpen'); 
+					document.getElementById('searchInputId').focus(); 
+				}
+				
+				function hideSearchForm() { 
+					$('#searchAreaId').hide(); 
+					$('#searchButtonId').removeClass('menuOptSubmenuOpen'); 
+			    }
+				
+				function setSubmenuWidth(menuPosId) { 
+					$("#submenu"+menuPosId).css("min-width", $("#menuPos"+menuPosId).outerWidth() + "px");
+				}
+				
+				$(window).scroll(function () { 
+					hideSearchForm();
+			    });
+			
+			
+			</script>
+		 	
+										<div class="dirLeft" >
+										<a id="menuPos116" href="https://ijomeh.eu/" class="menuOpt ">
+						<div class="dirLeft icon icon-home" aria-hidden="true"></div> Online first
+					</a>
+										
+								
+				</div>
+													<div class="dirLeft" >
+										<a id="menuPos117" href="https://ijomeh.eu/Current-issue" class="menuOpt ">
+						 Current issue
+					</a>
+										
+								
+				</div>
+													<div class="dirLeft" >
+										<a id="menuPos118" href="https://ijomeh.eu/Archive" class="menuOpt ">
+						 Archive
+					</a>
+										
+								
+				</div>
+													<div class="dirLeft" >
+										<a id="menuPos521" href="https://ijomeh.eu/Most-cited-2026,521.html" class="menuOpt ">
+						 Most cited 2026
+					</a>
+										
+								
+				</div>
+													<div class="dirLeft" onmouseover="$('#submenu119').show(0, setSubmenuWidth(119)); $('#menuPos119').addClass('menuOptSubmenuOpen');"  onmouseout="$('#submenu119').hide(); $('#menuPos119').removeClass('menuOptSubmenuOpen');">
+										<a id="menuPos119" href="https://ijomeh.eu/About-the-Journal,119.html" class="menuOpt menuCurrentPos">
+						 About the Journal
+					</a>
+										
+											<div class="submenu" id="submenu119"><div class="submenuIn">
+													<a href="https://ijomeh.eu/Editorial-Board,123.html" class="menuSubOpt">Editorial Board</a>
+													<a href="https://ijomeh.eu/Editorial-Office,122.html" class="menuSubOpt">Editorial Office</a>
+													<a href="https://ijomeh.eu/Copyright-and-self-archiving-policy,259.html" class="menuSubOpt">Copyright and self-archiving policy</a>
+													<a href="https://ijomeh.eu/Information-clause-on-the-processing-of-personal-data,2098.html" class="menuSubOpt">Information clause on the processing of personal data</a>
+													<a href="https://ijomeh.eu/Conflict-of-interest-and-informed-consent,3550.html" class="menuSubOpt">Conflict of interest and informed consent</a>
+													<a href="https://ijomeh.eu/Declaration-of-accessibility,3690.html" class="menuSubOpt">Declaration of accessibility</a>
+												</div></div>
+								
+				</div>
+													<div class="dirLeft" >
+										<a id="menuPos120" href="https://ijomeh.eu/Instructions-for-Authors,120.html" class="menuOpt ">
+						 Instructions for Authors
+					</a>
+										
+								
+				</div>
+																																	
+						<div class="dirLeft">
+		 		<a href="https://www.facebook.com/oficynawydawniczaimp" target="_blank" class="menuOpt menuOptIcon">
+		 			<div class="menuIcon icon icon-facebook"></div>
+		 		</a>
+		 	</div>
+		 			 	
+		 			 	
+		 			 	 
+					 	
+		 			 	
+		 			 	
+					 	
+		 			 	
+						<div class="dirLeft">
+		 		<a href="#" class="menuOpt" id="desktopFullMenuLinkId" onclick="$('#topMenuId').addClass('topMenuHidden'); $('#topMenuFullId').addClass('topMenuFullVisible'); hideSearchForm(); return false;">
+		 			<div class="menuIcon icon icon-reorder"></div>
+		 		</a>
+		 	</div>
+		 				<div class="clearAll"></div>
+			</div>
+			
+			<div class="topMenuFull" id="topMenuFullId">
+			<div class="topMenuFullIn">
+				<div class="container-fluid stdRow">
+				
+					<div class="row">
+						<div class="col-6 topMenuFullLogo">
+						<div>
+													<img src="https://ijomeh.eu/_static/ijomeh-n.png" alt="Logo of the journal: International Journal of Occupational Medicine and Environmental Health" class="hLogo" style="max-width:190%;" />
+												</div>
+						</div>
+						<div class="col-6 topMenuFullClose">
+							<a href="#" onclick="$('#topMenuFullId').removeClass('topMenuFullVisible'); $('#topMenuId').removeClass('topMenuHidden'); return false;">
+								<div class="icon icon-close-empty"></div>
+							</a>
+						</div>
+					</div>
+				
+					<div class="row">
+
+											<div class="col-md-3">
+														<a href="https://ijomeh.eu/" class="menuOpt">
+								Online first
+							</a>
+														
+													</div>
+																	<div class="col-md-3">
+														<a href="https://ijomeh.eu/Current-issue" class="menuOpt">
+								Current issue
+							</a>
+														
+													</div>
+																	<div class="col-md-3">
+														<a href="https://ijomeh.eu/Archive" class="menuOpt">
+								Archive
+							</a>
+														
+													</div>
+																	<div class="col-md-3">
+														<a href="https://ijomeh.eu/Most-cited-2026,521.html" class="menuOpt">
+								Most cited 2026
+							</a>
+														
+													</div>
+													</div><div class="row topMenuFullLineOut"><div class="col-12 topMenuFullLine"></div></div><div class="row">
+																	<div class="col-md-3">
+														<a href="https://ijomeh.eu/About-the-Journal,119.html" class="menuOpt">
+								About the Journal
+							</a>
+														
+																						<a href="https://ijomeh.eu/Editorial-Board,123.html" class="menuSubOpt">Editorial Board</a>
+															<a href="https://ijomeh.eu/Editorial-Office,122.html" class="menuSubOpt">Editorial Office</a>
+															<a href="https://ijomeh.eu/Copyright-and-self-archiving-policy,259.html" class="menuSubOpt">Copyright and self-archiving policy</a>
+															<a href="https://ijomeh.eu/Information-clause-on-the-processing-of-personal-data,2098.html" class="menuSubOpt">Information clause on the processing of personal data</a>
+															<a href="https://ijomeh.eu/Conflict-of-interest-and-informed-consent,3550.html" class="menuSubOpt">Conflict of interest and informed consent</a>
+															<a href="https://ijomeh.eu/Declaration-of-accessibility,3690.html" class="menuSubOpt">Declaration of accessibility</a>
+																				</div>
+																	<div class="col-md-3">
+														<a href="https://ijomeh.eu/Instructions-for-Authors,120.html" class="menuOpt">
+								Instructions for Authors
+							</a>
+														
+													</div>
+																	<div class="col-md-3">
+														<a href="https://ijomeh.eu/Instructions-for-Reviewers,121.html" class="menuOpt">
+								Instructions for Reviewers
+							</a>
+														
+													</div>
+																	<div class="col-md-3">
+														<a href="https://ijomeh.eu/Contact,124.html" class="menuOpt">
+								Contact
+							</a>
+														
+													</div>
+													</div><div class="row topMenuFullLineOut"><div class="col-12 topMenuFullLine"></div></div><div class="row">
+																	<div class="col-md-3">
+														<a href="https://ijomeh.eu/Reviewers,125.html" class="menuOpt">
+								Reviewers
+							</a>
+														
+																						<a href="https://ijomeh.eu/2024,5204.html" class="menuSubOpt">2024</a>
+															<a href="https://ijomeh.eu/2023,4568.html" class="menuSubOpt">2023</a>
+															<a href="https://ijomeh.eu/2022,3993.html" class="menuSubOpt">2022</a>
+															<a href="https://ijomeh.eu/2021,3213.html" class="menuSubOpt">2021</a>
+															<a href="https://ijomeh.eu/2020,2796.html" class="menuSubOpt">2020</a>
+															<a href="https://ijomeh.eu/2019,2172.html" class="menuSubOpt">2019</a>
+															<a href="https://ijomeh.eu/2018,1630.html" class="menuSubOpt">2018</a>
+															<a href="https://ijomeh.eu/2017,910.html" class="menuSubOpt">2017</a>
+															<a href="https://ijomeh.eu/2015,251.html" class="menuSubOpt">2015</a>
+															<a href="https://ijomeh.eu/2016,471.html" class="menuSubOpt">2016</a>
+															<a href="https://ijomeh.eu/2014,126.html" class="menuSubOpt">2014</a>
+															<a href="https://ijomeh.eu/2013,127.html" class="menuSubOpt">2013</a>
+																				</div>
+																	<div class="col-md-3">
+														<a href="https://ijomeh.eu/Editing-and-translations,3115.html" class="menuOpt">
+								Editing and translations
+							</a>
+														
+													</div>
+															
+				</div>
+				</div>
+			</div>	
+			</div>
+			
+		</div>
+	</div>
+</div>
+
+
+
+<div class="row header">
+<div class="container-fluid stdRow">
+<div class="row" id="jsHeaderId">
+	<div class="col-12">
+					<div class="headLogo">
+				<div class="d-none d-md-block">
+								</div>
+				<a href="https://ijomeh.eu/">
+									<img src="https://ijomeh.eu/_static/ijomeh-n.png" alt="Logo of the journal: International Journal of Occupational Medicine and Environmental Health" class="hLogo" style=""  />
+								</a>
+				<div class="d-none d-md-block">
+								</div>
+			</div>
+			<div id="contentId"></div>
+	</div>
+</div>
+</div>
+</div>
+
+
+
+
+<div class="row mainBG">
+<div class="container-fluid stdRow">
+<div class="row">
+	<div class="col-12 col-md-8 mainDiv">
+		
+		
+			
+		
+		
+	<h1>About the Journal</h1>
+
+	    		
+		<div style="height: 7px;line-height: 7px;font-size: 0;">&nbsp;</div>		
+		
+		
+		
+		
+	<div class="articleContent" >The <b>“International Journal of Occupational Medicine and Environmental Health”</b> has been published since 1988. It was established at the initiative of the <a href="https://www.imp.lodz.pl/">Nofer Institute of Occupational Medicine</a> in Łódź and of the Main Board of the <a href="https://ptmp.org.pl/">Polish Society of Occupational Medicine</a>. <br />
+<br />
+The Journal is dedicated to present the contemporary research in occupational and environmental health from all over the world. It publishes works concerning: occupational and environmental: medicine, epidemiology, hygiene and toxicology; work physiology and ergonomics, musculoskeletal problems; psychosocial factors at work, work-related mental problems, aging, work ability and return to work; working hours, shift work; reproductive factors and endocrine disruptors; radiation, ionizing and non-ionizing health effects; agricultural hazards; work safety and injury and occupational health service; climate change and its effects on health; omics, genetics and epigenetics in occupational and environmental health; health effects of exposure to nanoparticles and nanotechnology products; human biomarkers in occupational and environmental health, intervention studies, clinical sciences’ achievements with potential to improve occupational and environmental health.<br />
+<br />
+<b>The journal is indexed by, among others,</b> <a target="_blank"href=" https://www.cabidigitallibrary.org">CABI</a> (<a target="_blank"href="https://www.cabidigitallibrary.org/product/ca">CAB Abstracts</a>, <a target="_blank"href="https://www.cabidigitallibrary.org/product/he">Global Health</a>), <a target="_blank"href="https://www.gale.com/databases"> Cengage Gale</a>, <a target="_blank"href="https://oversea.cnki.net/index/">CNKI Scholar</a>, <a target="_blank"href="https://doaj.org/toc/1896-494X">DOAJ</a>, <a target="_blank"href="https://www.ebscohost.com/discovery">EBSCO</a> (<a target="_blank"href="https://about.ebsco.com/products/research-databases/academic-search-complete">Academic Search Complete</a>, <a target="_blank"href="https://about.ebsco.com/products/research-databases/central-eastern-european-academic-source-ceeas">Central & Eastern European Academic Source</a>, <a target="_blank"href="https://about.ebsco.com/products/research-databases/environment-complete">Environment Complete</a>, <a target="_blank"href="https://about.ebsco.com/products/research-databases/ergonomics-abstracts">Ergonomics Abstracts</a>), <a target="_blank"href="https://www.elsevier.com">Elsevier</a> (<a target="_blank"href=" https://www.elsevier.com/products/embase">Embase</a>, <a target="_blank"href="https://tools.ovid.com/emcare/index.html">EMCare</a>, <a target="_blank"href="http://www.scimagojr.com/journalsearch.php?q=29230&tip=sid&clean=0">SCImago Journal & Country Rank</a>, <a target="_blank"href="http://www.scopus.com/source/sourceInfo.uri?sourceId=29230&origin=resultslist">SCOPUS</a>), <a target="_blank"href="http://europepmc.org/search?page=1&query=JOURNAL:%22Int+J+Occup+Med+Environ+Health%22&restrict=All+results">Europe PubMed Central</a>, <a target="_blank"href="https://scholar.google.pl/scholar?start=0&hl=pl&scisbd=1&as_publication=International+Journal+of+Occupational+Medicine+and+Environmental+Health&as_sdt=0,5">Google Scholar</a>, <a target="_blank"href="https://openpolicyfinder.jisc.ac.uk/">Jisc</a>, <a target="_blank"href="https://jgatenext.com/login">J-Gate</a>, <a href="https://bibliotekanauki.pl/journals/4444"> Library of Science ICM UW,</a> <a target="_blank"href="https://gbl.home.pl/cgi-bin/gblbase.pl/pbl09login">Polish Medical Bibliography</a>, <a target="_blank"href=" http://search.proquest.com/?_ga=1.240953604.622279050.1436507859"> ProQuest</a> (<a target="_blank"href="https://about.proquest.com/en/products-services/environmental-science-collection/">ProQuest Environmental Science Collection</a>, <a target="_blank"href="http://www.proquest.com/products-services/pq_health_med_comp.html">Health and Medical Collection</a>, <a target="_blank"href="http://www.proquest.com/products-services/pq_psychology_journ.html#overviewlinkSection">Psychology Database</a>, <a target="_blank"href="http://www.proquest.com/products-services/publichealth.html">Public Health Database</a>), <a target="_blank"href="http://www.ncbi.nlm.nih.gov/pubmed?term=%22Int+J+Occup+Med+Environ+Health%22[jour]">PubMed/MEDLINE/PMC</a>, <a target="_blank"href="http://apps.webofknowledge.com/UA_GeneralSearch_input.do?product=UA&search_mode=GeneralSearch&SID=Y2SRTOV6cxUfb9qVNWe&preferencesSaved">Web of Science Clarivate</a>, <a target="_blank"href="https://www.worldcat.org/title/international-journal-of-occupational-medicine-and-environmental-health/oclc/316256456&referer=brief_results">WorldCat</a>.<br />
+<br />
+<b>“International Journal of Occupational Medicine and Environmental Health" is published based on the open access model (OA).</b><br />
+<br />
+The use of the articles is possible under the terms of the <b>license CC BY 4.0</b> (<a target="_blank" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International</a>) beginning with issue 4/2024 and under the terms of the CC BY-NC 3.0 Poland license  (<a target="_blank" href="https://creativecommons.org/licenses/by-nc/3.0/pl/deed.en">Creative Commons Attribution - NonCommercial 3.0 Poland</a>) for articles up to and including issue 3/2024. If an article is made available on another site (such as a medicine-related site), it is obligatory to provide the following information: data about the author/co-authors, title of the article, DOI number in the form of a link, name of the journal, year, volume, issue, range of pages and name of the license together with a link to its description: <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a><br />
+<br />
+The editorial office recommends that the authors depositing their works in domain and institutional repositories should use the official published version of the article posted on the journal website:  <a target="_blank" href="https://ijomeh.eu">https://ijomeh.eu</a>.<br />
+<br />
+Third party advertisements in the journal or on its website are not accepted. Publication of information about conferences, conventions, symposia, and other events related to the subject matter of the journal on the journal website is acceptable.<br />
+<b><br />
+PRINCIPLES OF PUBLICATION ETHICS</b><br />
+<br />
+The journal publisher, Nofer Institute of Occupational Medicine in Łódź, applies principles of publication ethics aimed at preventing unfair publication practices in accordance with the guidelines of the Committee on Publication Ethics (COPE) and the rules of the International Committee of Medical Journals Editors (ICMJE). Materials submitted for publication in the journal are carefully reviewed for compliance with publishing ethics and for scientific integrity and value.<br />
+<br />
+THE EDITOR:<br />
+<ul><li>ensures a professional publishing process;</li><li>adheres to the provisions of copyright law;</li><li>ensures confidentiality and security of personal data processing in accordance with applicable regulations (e.g. RODO);</li><li>conducts evaluation of works solely on the basis of merit. The evaluation of works is not affected by the race, gender, religion, origin and political beliefs of the authors;</li><li>counteracts the ghostwriting and guest authorship, which are manifestations of scientific dishonesty;</li><li>takes due care to prevent plagiarism and self-plagiarism;</li><li>has the right to withdraw a text (even after publication) if there is evidence of unreliability of research results and/or falsification of data and/or the work shows signs of plagiarism or violates the rules of publishing ethics; </li><li>publishes errata, decisions to retract a paper, and expressions of concern. Such materials are given DOI numbers and links to the work to which they relate. Reports of concerns and/or errors in published manuscripts should be sent to the journal office: ijomeh@imp.lodz.pl.</li></ul> <br />
+The publisher makes every effort to ensure that the manuscripts published in the journal not only present an appropriate level of content and high scientific value, but also apply the principles of publication ethics of the COPE guidelines.<br />
+<br />
+Manuscripts are initially evaluated by the Editor-in-Chief, who directs them to the Associate Editor, a specialist in the field to which the paper relates. The editor scans the manuscript in the anti-plagiarism software – if the result of the scan does not raise any doubts, the manuscript is sent to independent reviewers on a double blind basis. Reviewers are external to the Editorial Board. Reviewers’ opinions and corrections are forwarded to authors. After substantive proofreading and re-review, the thematic editor may reject the paper or give a recommendation to accept it for publication. The final decision is made by the Editor-in-Chief.<br />
+<br />
+<b>Artificial Intelligence-assisted technology</b><br />
+<br />
+The journal publisher requires authors to disclose whether they used artificial intelligence-assisted technologies (such as Large Language Models [LLMs], chatbots, or image creators) in the production of submitted work. <br />
+<br />
+Authors who use such technology should describe, in both the cover letter and the submitted work in the appropriate section if applicable, how they used it (for example, if AI was used for writing assistance, author should mark it on the title page; if AI was used for data collection, analysis, or figure generation, authors should describe this use in the methods). <br />
+<br />
+Chatbots (such as ChatGPT) cannot be listed as authors: according to Polish copyright law, the creator of a work is only a human being. Copyright protection cannot be granted to AI as a system, because AI is not a person capable of a conscious creative act. Furthermore, a material created by AI does not meet the legal definition of a work (article). Authors cannot mention AI and AI-assisted technologies as an author or co-author. <br />
+<br />
+All responsibility for the submitted materials, their reliability, responsibility, integrity and originality, which are responsible for the use of AI-assisted technologies, is borne by humans – the authors of the work.<br />
+<br />
+Authors should carefully review and edit the result because AI can generate authoritative-sounding output that can be incorrect, incomplete, or biased.<br />
+<br />
+Authors should not list AI and AI-assisted technologies as an author or co-author, nor cite AI as an author. <br />
+<br />
+Authors should be able to assert that there is no plagiarism in their paper, including in text and images produced by the AI. <br />
+<br />
+Humans must ensure there is appropriate attribution of all quoted material, including full citations.<br />
+<br />
+<br />
+<b>Revision procedure</b><br />
+<br />
+Despite careful evaluation of papers during the review process, the Publisher accepts the risk of errors. In accordance with COPE guidelines, it may take action if a manuscript is published that contains significant inaccuracies and/or erroneous conclusions or questionable information. Doubts about a particular paper must be resolved as soon as possible and the manuscript should be revised immediately. <br />
+<br />
+If the Editor-in-Chief, Associate Editor, reviewer, or production editor detects errors in the manuscript, the author is asked to clarify and correct the paper and indicate the corrections in an errata, which is published in the next issue of the journal. <br />
+<br />
+A problematic paper may be retracted if the concerns are not clarified. <br />
+<br />
+<b>Retraction procedure</b><br />
+<br />
+If any issues that undermine the scientific credibility of the article (e.g., research misconduct, unethical conduct, plagiarism, duplicate publication) are discovered after publication, the paper will be retracted at the request of the authors or by order of the Editor-in-Chief. According to the COPE guidelines, the process is as follows:<br />
+<br />
+1. A corrigendum entitled “Withdrawal: [article title]” signed by the authors of the paper/Editor-in-Chief of the journal justifying the withdrawal is published in the next issue of the journal. <br />
+2. The original article remains in the journal’s archives, but is displayed with a note of withdrawal. Notification of this procedure, combined with a record of the published article, is placed on the journal’s website. In exceptional circumstances, the Publisher reserves the right to remove content from the journal’s website altogether<br />
+<ul><li>as a result of a court or government order; </li><li>when the content poses a risk to the privacy or rights of third parties and this risk cannot be adequately mitigated by an editorial note;</li><li>the study was not lawfully conducted or published and/or its continued availability poses a potential legal or personal risk; </li><li>in the judgment of the Editor-in-Chief, the content – even if marked as withdrawn – may pose a serious risk, such as to public health or a particular community or ecosystem. </li></ul> When the article is removed, its title, author list, and metadata remain available on the journal’s article record page along with an editor’s note.<br />
+3. No changes are made to the original article except the addition of a watermark indicating that the article has been withdrawn.<br />
+<br />
+<b>Publication of reservations (expressions of concern)</b><br />
+<br />
+Doubts expressed by the editors regarding the research or any other issue described in the manuscript submitted for publication in the journal are clarified in direct correspondence with the authors before publication of the manuscript. <br />
+<br />
+After publication of the article, it is possible for the editors to raise an objection – this is published as an editor’s note only after investigation of the concerns raised and no resolution. It is linked to the original article by a link and relevant information provided in the original text.<br />
+<br />
+The publisher welcomes the opportunity for anyone to raise concerns or suspicions of inappropriate or unethical behavior regarding a published manuscript at any time. The submission should provide all necessary information and evidence to initiate an investigation according to appropriate procedures (COPE schemes). The publisher agrees to conduct them with due seriousness and diligence until the editor-in-chief makes a decision and prepares a response to the submission.<br />
+<br />
+The publisher allows all audiences to discuss any additions or doubts about the published article in the form of so-called letters to the editor. Researchers can provide their opinion on the manuscript by addressing questions/opinions to the authors of the article in the journal. The authors are given the opportunity to prepare a response and the correspondence is published with a link to the original paper in question.</div>	<div class="clearAll">&nbsp;</div>
+
+	<div class="pageList">
+<div class="pageListPos">
+	<a href="https://ijomeh.eu/Editorial-Board,123.html" class="pagePosTitle">
+		Editorial Board
+	</a>
+</div>
+<div class="pageListPos">
+	<a href="https://ijomeh.eu/Editorial-Office,122.html" class="pagePosTitle">
+		Editorial Office
+	</a>
+</div>
+<div class="pageListPos">
+	<a href="https://ijomeh.eu/Copyright-and-self-archiving-policy,259.html" class="pagePosTitle">
+		Copyright and self-archiving policy
+	</a>
+</div>
+<div class="pageListPos">
+	<a href="https://ijomeh.eu/Information-clause-on-the-processing-of-personal-data,2098.html" class="pagePosTitle">
+		Information clause on the processing of personal data
+	</a>
+</div>
+<div class="pageListPos">
+	<a href="https://ijomeh.eu/Conflict-of-interest-and-informed-consent,3550.html" class="pagePosTitle">
+		Conflict of interest and informed consent
+	</a>
+</div>
+<div class="pageListPos">
+	<a href="https://ijomeh.eu/Declaration-of-accessibility,3690.html" class="pagePosTitle">
+		Declaration of accessibility
+	</a>
+</div>
+
+
+</div>
+
+		
+		
+		
+	
+	
+			
+		<!--  END MAIN -->
+		</div>
+		
+		<div class="col-12 col-md-4">
+		
+			<div class="rightBoxes fullWidth">
+						
+						
+			<div style="padding-bottom:20px">
+	<a href="https://www.editorialsystem.com/ijomeh" target="_blank" class="rightBoxOpt" title="Submit your paper - Opens in a new window" >
+		<div class="rightBoxOptLine"></div>
+		Submit your paper
+	</a>
+
+			<a href="https://ijomeh.eu/Instructions-for-Authors,120.html" class="rightBoxOpt" >
+			<div class="rightBoxOptLine"></div>
+			Instructions for Authors		</a>
+			<a href="https://ijomeh.eu/Archive" class="rightBoxOpt" >
+			<div class="rightBoxOptLine"></div>
+			Archive		</a>
+			<a href="https://ijomeh.eu/Editing-and-translations,3115.html" class="rightBoxOpt" >
+			<div class="rightBoxOptLine"></div>
+			Editing and translations		</a>
+					
+</div>								
+						
+						
+							
+								
+							
+					
+			
+															<a href="https://medpr.imp.lodz.pl/" class="sidePic"><img src="https://ijomeh.eu/f/a_1579_e0a931a4ac03beb02e4ecd4cee517210.jpg" alt=""/><br/></a>
+						<div style="height: 10px;line-height: 10px;font-size: 0;">&nbsp;</div>													
+								
+				
+				
+								
+								
+				
+					
+				
+									<div class="rightBox1">
+	<div class="rightBoxLabel"><div class="boxIcon icon icon-arrow-graph-up-right dirRight"></div>Most read</div>
+
+		<div id="issueTop" rel="topRel" >
+    	<ul class="tops">
+
+	    	<li class="dirLeft current">
+    		    			Latest issue
+    		    	</li>
+    	<div style="width: 15px; " class="dirLeft">&nbsp;</div>		
+	    	<li class="dirLeft ">
+    		    			<a href="#" onclick="$('[rel=topRel]').hide(); $('#monthlyTop').show(); return false;">Month</a>
+    		    	</li> 
+    	<div style="width: 15px; " class="dirLeft">&nbsp;</div>		
+	    	<li class="dirLeft ">
+    		    		<a href="#" onclick="$('[rel=topRel]').hide(); $('#yearTop').show(); return false;">Year</a>
+    		    	</li>
+    	<div style="width: 15px; " class="dirLeft">&nbsp;</div>    	
+	<div class="clearAll">&nbsp;</div>
+</ul>
+    	<div class="otherArticles">
+			
+	<div class="boxPos topPos">
+		<a  href="https://ijomeh.eu/Factors-associated-with-self-reported-stress-by-informal-caregivers-providing-care,241596,0,2.html">Factors associated with self-reported stress by informal caregivers providing care for older adults</a>
+	</div>
+			
+	<div class="boxPos topPos">
+		<a  href="https://ijomeh.eu/Occupational-exposure-to-engineered-nanomaterials-biomonitoring-evidence-and-challenges,242185,0,2.html">Occupational exposure to engineered nanomaterials: biomonitoring evidence and challenges for risk interpretation</a>
+	</div>
+			
+	<div class="boxPos ">
+		<a  href="https://ijomeh.eu/Azole-susceptibility-and-cytotoxicity-assessment-of-Aspergillus-species-isolates,241981,0,2.html">Azole susceptibility and cytotoxicity assessment of <i>Aspergillus </i>species isolates from intensive care unit air: a multi-center study with national surveillance review</a>
+	</div>
+</div>	</div>
+		
+	 
+	<div id="monthlyTop" rel="topRel" style="display:none;">		
+    	<ul class="tops">
+
+	    	<li class="dirLeft ">
+    		    			<a href="#" onclick="$('[rel=topRel]').hide(); $('#issueTop').show(); return false;">Latest issue</a>
+    		    	</li>
+    	<div style="width: 15px; " class="dirLeft">&nbsp;</div>		
+	    	<li class="dirLeft current">
+    		    			Month
+    		    	</li> 
+    	<div style="width: 15px; " class="dirLeft">&nbsp;</div>		
+	    	<li class="dirLeft ">
+    		    		<a href="#" onclick="$('[rel=topRel]').hide(); $('#yearTop').show(); return false;">Year</a>
+    		    	</li>
+    	<div style="width: 15px; " class="dirLeft">&nbsp;</div>    	
+	<div class="clearAll">&nbsp;</div>
+</ul>
+		<div class="otherArticles">
+			
+	<div class="boxPos topPos">
+		<a  href="https://ijomeh.eu/Formalin-safety-in-anatomic-pathology-workflow-and-integrated-air-monitoring-systems,128133,0,2.html">Formalin safety in anatomic pathology workflow and integrated air monitoring systems for the formaldehyde occupational exposure assessment</a>
+	</div>
+			
+	<div class="boxPos topPos">
+		<a  href="https://ijomeh.eu/Management-of-acute-intoxication-with-carbon-monoxide-Polish-Medical-Society-Section,211618,0,2.html">Management of acute intoxication with carbon monoxide – Polish Medical Society, Section of Clinical Toxicology position statement</a>
+	</div>
+			
+	<div class="boxPos ">
+		<a  href="https://ijomeh.eu/Psychometric-properties-of-the-french-versions-of-the-perceived-stress-scale,2269,0,2.html">Psychometric properties of the French versions of the Perceived Stress Scale</a>
+	</div>
+</div>	</div>
+		
+		<div id="yearTop" rel="topRel" style="display:none;">
+    	<ul class="tops">
+
+	    	<li class="dirLeft ">
+    		    			<a href="#" onclick="$('[rel=topRel]').hide(); $('#issueTop').show(); return false;">Latest issue</a>
+    		    	</li>
+    	<div style="width: 15px; " class="dirLeft">&nbsp;</div>		
+	    	<li class="dirLeft ">
+    		    			<a href="#" onclick="$('[rel=topRel]').hide(); $('#monthlyTop').show(); return false;">Month</a>
+    		    	</li> 
+    	<div style="width: 15px; " class="dirLeft">&nbsp;</div>		
+	    	<li class="dirLeft current">
+    		    			Year
+    		    	</li>
+    	<div style="width: 15px; " class="dirLeft">&nbsp;</div>    	
+	<div class="clearAll">&nbsp;</div>
+</ul>
+    	<div class="otherArticles">
+			
+	<div class="boxPos topPos">
+		<a  href="https://ijomeh.eu/Teens-and-social-media-determinants-of-problematic-social-media-use-among-adolescents,224723,0,2.html">Teens and social media: determinants of problematic social media use among adolescents in Poland – risk and protective factors</a>
+	</div>
+			
+	<div class="boxPos topPos">
+		<a  href="https://ijomeh.eu/Work-related-movement-and-lumbar-spine-direction-a-systematic-review-of-lifting-posture,226804,0,2.html">Work-related movement and lumbar spine direction: a systematic review of lifting, posture, and pain risk</a>
+	</div>
+			
+	<div class="boxPos ">
+		<a  href="https://ijomeh.eu/Aspects-of-young-employees-mental-health-a-narrative-review,220629,0,2.html">Aspects of young employees’ mental health: a narrative review</a>
+	</div>
+</div>	</div>
+		
+</div>					
+
+					
+					
+									
+<div class="rightBox1" >
+	<div class="rightBoxLabel"><div class="boxIcon icon icon-ios-browsers-outline dirRight" aria-hidden="true"></div>Indexes</div>
+	<div style="height: 1px;line-height: 1px;font-size: 0;">&nbsp;</div>	<div class="indexPos boxPos"><a href="https://ijomeh.eu/Keywords">Keywords index</a></div>
+			<div class="indexPos boxPos"><a href="https://ijomeh.eu/Topics">Topics index</a></div>
+		<div class="boxPos"><a href="https://ijomeh.eu/Authors">Authors index</a></div>
+</div>								
+										</div>
+		</div>
+	</div>
+	</div>
+	</div>
+	
+	 
+	<div class="row footer1">
+	<div class="container-fluid stdRow">
+	<div class="row">
+		<div class="col-6">
+												<div class="issn">
+				<div style="display:inline-block;">
+				<table>
+				<tr><td class="issnLabel">eISSN:</td><td class="issnValue">1896-494X</td></tr>				<tr><td class="issnLabel">ISSN:</td><td class="issnValue">1232-1087</td></tr>				</table>
+				</div>
+			</div>	
+					</div>
+		
+		<div class="col-6 text-right">	
+		<img src="https://ijomeh.eu/es-static/g/c/js_logo_small.png" alt="Journals System - logo"/>		
+		</div>
+	</div>
+	</div>
+	</div>
+	
+	<div class="row footer2">
+	<div class="container-fluid stdRow">
+	<div class="row">
+		<div class="col-12">
+			<div class="copyright">			
+				<div style="padding: 10px 0px 30px 0px;">
+<div class="dirRight" style="padding-left:15px; padding-bottom:30px;"><img src="https://medpr.imp.lodz.pl/f/3be0692e9fd76d45e086ef9f4a2540bd.png" alt="" border="0" width="300" /></div>
+<div class="dirRight" style="padding-left:15px; padding-bottom:30px;"><img src="https://medpr.imp.lodz.pl//f/3d0bfe27df57b82fdac640850e7795a4.png"  width="70"  alt="" border="0" /></div>
+<div class="dirRight" style="padding-left:15px; padding-bottom:30px;"><img src="https://medpr.imp.lodz.pl/f/84842d4f99c84c6e0b20f0ca12bb0e99.png" width="110" alt="" border="0" /></div>
+<div style="padding: 15px 0px 0px 0px; font-size:1.25em;">
+ Funded from the state budget under the Ministry of Science and Higher Education program "Development of Scientific Journals – <i>International Journal of Occupational Medicine and Environmental Health</i>”, 2022–2024.<br/>
+Contract No. RCN/SP/0525/2021/1<br/>
+Funding PLN 70,000<br/>
+Total investment amount PLN 561,000<br/><br/>
+Brief description of the task: The program aims to maintain and strengthen the scientific position of the journal and its presence in the international science. It pursues the goals of: digitizing the publication and its open access, safeguarding the originality of scientific publications, high linguistic quality of articles and increasing recognition in the Polish and international scientific environment
+</div>
+</div>
+<script>(function(d){var s = d.createElement("script");s.setAttribute("data-position", 3);s.setAttribute("data-account", "tddUWyxYEN");s.setAttribute("src", "https://cdn.userway.org/widget.js");(d.body || d.head).appendChild(s);})(document)</script><noscript>Please ensure Javascript is enabled for purposes of <a href="https://userway.org">website accessibility</a></noscript>				<div class="text-center">© 2006-2026 Journal hosting platform by <a href="http://www.bentus.com">Bentus</a></div>
+			</div>
+		</div>
+	</div>
+	</div>
+	</div>
+		
+	
+<div class="hidden">
+	<a id="cookieAlertLinkId" href="#" data-fancybox="cookie-alert" data-src="#acceptCookiesId"></a>
+</div>
+
+<script> 
+
+var acceptCookies = getCookie("acceptOwnCookiesCookie");
+var declineCookies = getCookie("declineOwnCookiesCookie");
+
+if (acceptCookies == 1 || declineCookies == 1) {
+}
+else{
+	jQuery(document).ready(function() {	
+		$("[data-fancybox=cookie-alert]").fancybox({
+			'modal'	: true
+		});
+		
+		$('#cookieAlertLinkId').click();
+	});
+}
+
+</script>	
+<div class="hidden">
+<div id="acceptCookiesId" class="box-w-900">
+	<div>
+		<div class="pad-bot-10 font09em lh14em">We process personal data collected when visiting the website. The function of obtaining information about users and their behavior is carried out by voluntarily entered information in forms and saving cookies in end devices. Data, including cookies, are used to provide services, improve the user experience and to analyze the traffic in accordance with the <a href='https://www.editorialsystem.com/Privacy-policy/' target='_blank' title='Privacy policy - Opens in a new window'>Privacy policy</a>. Data are also collected and processed by Google Analytics tool (<a href='https://www.google.com/intl/eng/policies/privacy/partners/' target='_blank' title='Google - Opens in a new window'>more</a>).<br/><br/>You can change cookies settings in your browser. Restricted use of cookies in the browser configuration may affect some functionalities of the website.</div>
+	</div>
+	
+	<div class="text-center">
+	<a href="#" class="cookieAccept" onclick="setCookie('acceptOwnCookiesCookie',1,800); $.fancybox.close(); return false;">
+		I agree
+	</a>
+	<a href="#" class="cookieDecline" onclick="setCookie('declineOwnCookiesCookie',1,3); $.fancybox.close(); return false;">
+		I do not agree
+	</a>
+		</div>
+</div>
+</div>
+
+	
+	<div class="row footer2">
+	<div class="container-fluid stdRow">
+	<div class="row">
+	<div class="col-12 scrollArrow">
+		<script>
+			$(document).ready(function(){
+				// scroll body to 0px on click
+				$('#scrollToTop').click(function () {
+					var body = $("html, body");
+					body.animate({scrollTop:0}, 500, 'swing');
+				});
+			});
+		</script>
+	
+		<a href="#" id="scrollToTop"><img src="https://ijomeh.eu/es-static/v/chevron-up.svg" width="31" alt="Scroll to top"/></a>
+	</div>
+	</div>
+	</div>
+	</div>
+	
+</div>
+</body>
+</html>

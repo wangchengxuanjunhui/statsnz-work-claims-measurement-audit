@@ -1,0 +1,250 @@
+{
+  "task": "B-38",
+  "stage": 3,
+  "n_checks": 37,
+  "n_failed": 0,
+  "word_counts": {
+    "abstract": 246,
+    "main_intro_to_decl": 2765,
+    "total_strict": 4070
+  },
+  "checks": [
+    {
+      "name": "abstract_words_le_250",
+      "pass": true,
+      "detail": 246
+    },
+    {
+      "name": "total_words_le_5000",
+      "pass": true,
+      "detail": 4070
+    },
+    {
+      "name": "main_words_reported",
+      "pass": true,
+      "detail": 2765
+    },
+    {
+      "name": "keywords_3_to_5",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "keywords_alphabetical",
+      "pass": true,
+      "detail": [
+        "data quality",
+        "health statistics",
+        "New Zealand",
+        "occupational injuries",
+        "workers' compensation"
+      ]
+    },
+    {
+      "name": "tables_eq_2",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "figures_eq_3",
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "name": "references_consecutive_1_to_18",
+      "pass": true,
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "no_placeholder",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "sections_present",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "anonymous_no_identifiers",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "strobe_rows_34",
+      "pass": true,
+      "detail": 34
+    },
+    {
+      "name": "strobe_reported_ge_95pct_all",
+      "pass": true,
+      "detail": {
+        "reported": 33,
+        "na": 1,
+        "partial": 0,
+        "pending": 0
+      }
+    },
+    {
+      "name": "strobe_no_partial_pending",
+      "pass": true,
+      "detail": {
+        "partial": 0,
+        "pending": 0
+      }
+    },
+    {
+      "name": "self_citations_ge_3",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "self_citations_5",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "selfcite_json_all_verified",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "all_references_cited",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "references_first_appearance_order",
+      "pass": true,
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "manuscript_numeric_tokens_matched",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "appendix_numeric_tokens_matched",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "key_number_endpoint_claims_201",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_endpoint_claims_258",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_change_2221",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_rate_49_35",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_fte_53_58",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_rev_23_fatal_84",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_rev_23_claims_228_7",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_rev_23_fatal_55_56",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_type_16_54",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_type_excess_84_2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_denom_4_76",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_industry_14_53",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_withdrawn_23_sep",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_cutoff_jun",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_cutoff_jul",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "key_number_cutoff_old",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

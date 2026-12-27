@@ -1,0 +1,78 @@
+{
+ "task": "B-37",
+ "stage": "阶段2-B-工作相关索赔测量审计",
+ "method": "independent OOXML zip/XML parser (zipfile + ElementTree, no openpyxl); recomputation from raw frozen workbooks and comparison against results_stage2.json, panels and build_meta.json",
+ "assertions_total": 3831,
+ "assertions_passed": 3831,
+ "assertions_failed": 0,
+ "groups": {
+  "freeze_manifests": {
+   "total": 37,
+   "passed": 37,
+   "failed": 0
+  },
+  "trends_t1_xml": {
+   "total": 313,
+   "passed": 313,
+   "failed": 0
+  },
+  "trends_ols_xml": {
+   "total": 42,
+   "passed": 42,
+   "failed": 0
+  },
+  "revisions_xml": {
+   "total": 491,
+   "passed": 491,
+   "failed": 0
+  },
+  "types_xml": {
+   "total": 1234,
+   "passed": 1234,
+   "failed": 0
+  },
+  "industry_exp_xml": {
+   "total": 1448,
+   "passed": 1448,
+   "failed": 0
+  },
+  "year_tables_xml": {
+   "total": 15,
+   "passed": 15,
+   "failed": 0
+  },
+  "table2_2025_xml": {
+   "total": 164,
+   "passed": 164,
+   "failed": 0
+  },
+  "table3_2025_xml": {
+   "total": 3,
+   "passed": 3,
+   "failed": 0
+  },
+  "table1_2025_xml": {
+   "total": 10,
+   "passed": 10,
+   "failed": 0
+  },
+  "fatal_table7_xml": {
+   "total": 52,
+   "passed": 52,
+   "failed": 0
+  },
+  "robustness_xml": {
+   "total": 16,
+   "passed": 16,
+   "failed": 0
+  },
+  "structure": {
+   "total": 6,
+   "passed": 6,
+   "failed": 0
+  }
+ },
+ "results_sha256": "b8e91003a2dbc28995d2ed0c19f8f34c44134e03d2fd97a1d36b109049c92414",
+ "build_meta_sha256": "77271490ea6ae56eb0c2d3248dd256d98ed00203edc56cc17e246e3266b063ad",
+ "date": "2026-12-27"
+}

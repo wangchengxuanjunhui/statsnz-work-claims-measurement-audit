@@ -1,0 +1,142 @@
+{
+ "stage": "阶段1-B-工作相关索赔测量审计",
+ "fetched_at": "2026-12-27T20:38:25",
+ "items": [
+  {
+   "file": "page_2025_release.html",
+   "url": "https://www.stats.govt.nz/information-releases/injury-statistics-work-related-claims-2025/",
+   "bytes": 66198,
+   "sha256": "2fa229dd245867e27a152b9c5970ec93a82cd75eda6cd92fc0315be2e3d348ae",
+   "note": "release page"
+  },
+  {
+   "file": "page_2023_release_archive.html",
+   "url": "https://www.stats.govt.nz/information-releases/injury-statistics-work-related-claims-2023/",
+   "bytes": 83973,
+   "sha256": "8c24b5162003af012b4b0ebd6185cc50a2fca5e477143a4448d5e4dda68f2fb4",
+   "note": "release page"
+  },
+  {
+   "file": "page_2024_release_withdrawn.html",
+   "url": "https://www.stats.govt.nz/information-releases/injury-statistics-work-related-claims-2024/",
+   "bytes": 57569,
+   "sha256": "b7f1525394fc49cd6abf3f93deb9ae80c291ed5ce4973869a638f3261f88b7e7",
+   "note": "release page"
+  },
+  {
+   "file": "workbook_2025_final-tables-for-2023.xlsx",
+   "url": "https://www.stats.govt.nz/assets/Uploads/Injury-statistics-work-related-claims/Injury-statistics-work-related-claims-2025/Download-data/injury-statistics-work-related-claims-2025-final-tables-for-2023.xlsx",
+   "bytes": 79620,
+   "sha256": "58e46c595765efd6c6816c23dddf482af0ca6bffda9224d369547f27ca403477",
+   "note": "workbook 2025 final-tables-for-2023 (network)"
+  },
+  {
+   "file": "workbook_2025_final-tables-for-2024.xlsx",
+   "url": "https://www.stats.govt.nz/assets/Uploads/Injury-statistics-work-related-claims/Injury-statistics-work-related-claims-2025/Download-data/injury-statistics-work-related-claims-2025-final-tables-for-2024.xlsx",
+   "bytes": 80634,
+   "sha256": "e5651a9d65a1fd89fb95882f9dac3569aa03a7a8cf09350f711454465f87b484",
+   "note": "workbook 2025 final-tables-for-2024 (network)"
+  },
+  {
+   "file": "workbook_2025_provisional-tables-for-2025.xlsx",
+   "url": "https://www.stats.govt.nz/assets/Uploads/Injury-statistics-work-related-claims/Injury-statistics-work-related-claims-2025/Download-data/injury-statistics-work-related-claims-2025-provisional-tables-for-2025.xlsx",
+   "bytes": 81771,
+   "sha256": "f644be0597050d2cbb48d69aba1bf135a41838ff5fb0ddc9b40d73b4341b838e",
+   "note": "workbook 2025 provisional-tables-for-2025 (network)"
+  },
+  {
+   "file": "workbook_2025_trends-tables-for-2002-2025.xlsx",
+   "url": "https://www.stats.govt.nz/assets/Uploads/Injury-statistics-work-related-claims/Injury-statistics-work-related-claims-2025/Download-data/injury-statistics-work-related-claims-2025-trends-tables-for-2002-2025.xlsx",
+   "bytes": 82953,
+   "sha256": "276ed15a49d1314f2397deeb4913e8cbf09d71e06a7486f4e0e1d9df14a6a809",
+   "note": "workbook 2025 trends-tables-for-2002-2025 (network)"
+  },
+  {
+   "file": "workbook_2023_final-tables-for-2022.xlsx",
+   "url": "https://www.stats.govt.nz/assets/Uploads/Injury-statistics-work-related-claims/Injury-statistics-work-related-claims-2023/Download-data/injury-statistics-work-related-claims-2023-final-tables-for-2022.xlsx",
+   "bytes": 101038,
+   "sha256": "332f41e01a9230b0ee12beb01826df2e0c2eeb3d6e164d012d8ebe855541c20e",
+   "note": "workbook 2023 final-tables-for-2022 (network)"
+  },
+  {
+   "file": "workbook_2023_provisional-tables-for-2023.xlsx",
+   "url": "https://www.stats.govt.nz/assets/Uploads/Injury-statistics-work-related-claims/Injury-statistics-work-related-claims-2023/Download-data/injury-statistics-work-related-claims-2023-provisional-tables-for-2023.xlsx",
+   "bytes": 99909,
+   "sha256": "6d9f141d501c440892edd0efba78cdad11b01948ebbc1678d477d1ec41796e0c",
+   "note": "workbook 2023 provisional-tables-for-2023 (network)"
+  },
+  {
+   "file": "workbook_2023_trends-tables-for-2002-2023.xlsx",
+   "url": "https://www.stats.govt.nz/assets/Uploads/Injury-statistics-work-related-claims/Injury-statistics-work-related-claims-2023/Download-data/injury-statistics-work-related-claims-2023-trends-tables-for-2002-2023.xlsx",
+   "bytes": 89258,
+   "sha256": "a4aa82234cf45a7b989fbc3182986a5f777c8167134422605b37911447a34305",
+   "note": "workbook 2023 trends-tables-for-2002-2023 (network)"
+  }
+ ],
+ "datainfo_links": [],
+ "workbooks": [
+  {
+   "release": "2025",
+   "name": "final-tables-for-2023",
+   "file": "workbook_2025_final-tables-for-2023.xlsx",
+   "bytes": 79620,
+   "sha256": "58e46c595765efd6c6816c23dddf482af0ca6bffda9224d369547f27ca403477",
+   "source": "network",
+   "matches_radar_cache": true
+  },
+  {
+   "release": "2025",
+   "name": "final-tables-for-2024",
+   "file": "workbook_2025_final-tables-for-2024.xlsx",
+   "bytes": 80634,
+   "sha256": "e5651a9d65a1fd89fb95882f9dac3569aa03a7a8cf09350f711454465f87b484",
+   "source": "network",
+   "matches_radar_cache": true
+  },
+  {
+   "release": "2025",
+   "name": "provisional-tables-for-2025",
+   "file": "workbook_2025_provisional-tables-for-2025.xlsx",
+   "bytes": 81771,
+   "sha256": "f644be0597050d2cbb48d69aba1bf135a41838ff5fb0ddc9b40d73b4341b838e",
+   "source": "network",
+   "matches_radar_cache": true
+  },
+  {
+   "release": "2025",
+   "name": "trends-tables-for-2002-2025",
+   "file": "workbook_2025_trends-tables-for-2002-2025.xlsx",
+   "bytes": 82953,
+   "sha256": "276ed15a49d1314f2397deeb4913e8cbf09d71e06a7486f4e0e1d9df14a6a809",
+   "source": "network",
+   "matches_radar_cache": true
+  },
+  {
+   "release": "2023",
+   "name": "final-tables-for-2022",
+   "file": "workbook_2023_final-tables-for-2022.xlsx",
+   "bytes": 101038,
+   "sha256": "332f41e01a9230b0ee12beb01826df2e0c2eeb3d6e164d012d8ebe855541c20e",
+   "source": "network",
+   "matches_radar_cache": true
+  },
+  {
+   "release": "2023",
+   "name": "provisional-tables-for-2023",
+   "file": "workbook_2023_provisional-tables-for-2023.xlsx",
+   "bytes": 99909,
+   "sha256": "6d9f141d501c440892edd0efba78cdad11b01948ebbc1678d477d1ec41796e0c",
+   "source": "network",
+   "matches_radar_cache": true
+  },
+  {
+   "release": "2023",
+   "name": "trends-tables-for-2002-2023",
+   "file": "workbook_2023_trends-tables-for-2002-2023.xlsx",
+   "bytes": 89258,
+   "sha256": "a4aa82234cf45a7b989fbc3182986a5f777c8167134422605b37911447a34305",
+   "source": "network",
+   "matches_radar_cache": true
+  }
+ ]
+}

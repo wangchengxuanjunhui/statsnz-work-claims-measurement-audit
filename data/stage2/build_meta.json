@@ -1,0 +1,163 @@
+{
+ "task": "B-37",
+ "stage": "阶段2-B-工作相关索赔测量审计",
+ "date": "2026-12-27",
+ "frozen_at": "2026-12-27T21:25:12",
+ "primary_sources": {
+  "datainfo_data_quality_general.md": {
+   "bytes": 10409,
+   "sha256": "0a300fd1e4b2410b49f44f6133d4278d990a7bf64df597ae926f90ba088c2ca7",
+   "kind": "datainfo"
+  },
+  "datainfo_wri_2025_datacollection.md": {
+   "bytes": 1617,
+   "sha256": "0b33349781960cb80abd33291749f630f98dd323af923608bc98754a591f5a34",
+   "kind": "datainfo"
+  },
+  "datainfo_wri_2025_dataset.md": {
+   "bytes": 749,
+   "sha256": "1fdd876eb17d6c61182980c17645747d2a5abb481a5da2f735b2793b1dbd99e6",
+   "kind": "datainfo"
+  },
+  "datainfo_wri_concept.md": {
+   "bytes": 2589,
+   "sha256": "4213c6cd7093ba4a559ab3abdab6ea728e423394dd22b9703e11b8c51582128c",
+   "kind": "datainfo"
+  },
+  "page_2023_release_archive.html": {
+   "bytes": 83973,
+   "sha256": "8c24b5162003af012b4b0ebd6185cc50a2fca5e477143a4448d5e4dda68f2fb4",
+   "kind": "page"
+  },
+  "page_2024_release_withdrawn.html": {
+   "bytes": 57569,
+   "sha256": "b7f1525394fc49cd6abf3f93deb9ae80c291ed5ce4973869a638f3261f88b7e7",
+   "kind": "page"
+  },
+  "page_2025_release.html": {
+   "bytes": 66198,
+   "sha256": "2fa229dd245867e27a152b9c5970ec93a82cd75eda6cd92fc0315be2e3d348ae",
+   "kind": "page"
+  },
+  "page_sioi_2025_release.html": {
+   "bytes": 63439,
+   "sha256": "17c4aab536c66d2ed6e90f50901bb8386ee25a5d4ad6d76e2e7e4a444259f580",
+   "kind": "sioi"
+  },
+  "scoop_sioi_2025_correction.md": {
+   "bytes": 1615,
+   "sha256": "61ca8055e69b0af1967ea540e20f37534f09039b1b12ab943b888ce79ee799ed",
+   "kind": "sioi"
+  },
+  "workbook_2023_final-tables-for-2022.xlsx": {
+   "bytes": 101038,
+   "sha256": "332f41e01a9230b0ee12beb01826df2e0c2eeb3d6e164d012d8ebe855541c20e",
+   "kind": "workbook"
+  },
+  "workbook_2023_provisional-tables-for-2023.xlsx": {
+   "bytes": 99909,
+   "sha256": "6d9f141d501c440892edd0efba78cdad11b01948ebbc1678d477d1ec41796e0c",
+   "kind": "workbook"
+  },
+  "workbook_2023_trends-tables-for-2002-2023.xlsx": {
+   "bytes": 89258,
+   "sha256": "a4aa82234cf45a7b989fbc3182986a5f777c8167134422605b37911447a34305",
+   "kind": "workbook"
+  },
+  "workbook_2025_final-tables-for-2023.xlsx": {
+   "bytes": 79620,
+   "sha256": "58e46c595765efd6c6816c23dddf482af0ca6bffda9224d369547f27ca403477",
+   "kind": "workbook"
+  },
+  "workbook_2025_final-tables-for-2024.xlsx": {
+   "bytes": 80634,
+   "sha256": "e5651a9d65a1fd89fb95882f9dac3569aa03a7a8cf09350f711454465f87b484",
+   "kind": "workbook"
+  },
+  "workbook_2025_provisional-tables-for-2025.xlsx": {
+   "bytes": 81771,
+   "sha256": "f644be0597050d2cbb48d69aba1bf135a41838ff5fb0ddc9b40d73b4341b838e",
+   "kind": "workbook"
+  },
+  "workbook_2025_trends-tables-for-2002-2025.xlsx": {
+   "bytes": 82953,
+   "sha256": "276ed15a49d1314f2397deeb4913e8cbf09d71e06a7486f4e0e1d9df14a6a809",
+   "kind": "workbook"
+  }
+ },
+ "n_primary_sources": 16,
+ "aggregate_manifest_sha256": "c2b2392520f0065af3d0fffece57b459bb32553480e76d946eb9898090b9bc39",
+ "stage1_cache_manifest_sha256": "3472a1dc859339154b3b5325694b75985bbc068c1f0e344cbf7ec9a640e46405",
+ "datainfo_manifest_sha256": "dd1d19d12b89d819e7259b342033c538eaa1b1cd13fa4f15c2155558ba45a856",
+ "sioi_manifest_sha256": "b6770ecab8822663839b8b81ebd537012146918eb6ae3b67708d32ea26ce1d2c",
+ "panels": {
+  "annual_panel": {
+   "file": "annual_panel.csv",
+   "rows": 24,
+   "cols": 18,
+   "bytes": 2687,
+   "sha256": "873af482fb7694beb0350ed92cb42f841bc890eb584dbe2aee71a44afc71b52e"
+  },
+  "revisions_panel": {
+   "file": "revisions_panel.csv",
+   "rows": 22,
+   "cols": 29,
+   "bytes": 3549,
+   "sha256": "aff9c1fee54dc9ce309ab9ab3c9bd07d7abc67418d53c45e7b0da984025f470f"
+  },
+  "type_panel": {
+   "file": "type_panel.csv",
+   "rows": 408,
+   "cols": 6,
+   "bytes": 20555,
+   "sha256": "a69d7f1e874a747d45cad51f1a8aa0f86ed1bb6e62ee0ac3c3cb4e717fe39073"
+  },
+  "industry_experimental_panel": {
+   "file": "industry_experimental_panel.csv",
+   "rows": 480,
+   "cols": 8,
+   "bytes": 29983,
+   "sha256": "73fae8c361f3aae6c7dd1c88eba82c64a1a52b2bed63718cfb65bf17fbc76498"
+  },
+  "industry_2025_panel": {
+   "file": "industry_2025_panel.csv",
+   "rows": 20,
+   "cols": 9,
+   "bytes": 1342,
+   "sha256": "417dc4e55837f07e35d73c02d49e9ed349569828b4fed1ebb922b54fd8ad80ee"
+  },
+  "breakdowns_2025_panel": {
+   "file": "breakdowns_2025_panel.csv",
+   "rows": 63,
+   "cols": 11,
+   "bytes": 4517,
+   "sha256": "ecb87938555e8c5f6fb499b25fc029dbb6964aade0f5315774e441f8404998a6"
+  },
+  "fatal_table7_panel": {
+   "file": "fatal_table7_panel.csv",
+   "rows": 290,
+   "cols": 14,
+   "bytes": 33630,
+   "sha256": "b3ff779bbbab6f9da4b5277be3a8afaa99067efd5d73e77757b4300f9ea420a1"
+  },
+  "reconciliation_panel": {
+   "file": "reconciliation_panel.csv",
+   "rows": 35,
+   "cols": 7,
+   "bytes": 8889,
+   "sha256": "56b7da622e5f3e8eeb06ba018eebe8af47c5eb24a7d41d98f711cc12817d69d2"
+  }
+ },
+ "n_panels": 8,
+ "panel_rows": {
+  "annual_panel": 24,
+  "revisions_panel": 22,
+  "type_panel": 408,
+  "industry_experimental_panel": 480,
+  "industry_2025_panel": 20,
+  "breakdowns_2025_panel": 63,
+  "fatal_table7_panel": 290,
+  "reconciliation_panel": 35
+ },
+ "results_sha256": "b8e91003a2dbc28995d2ed0c19f8f34c44134e03d2fd97a1d36b109049c92414"
+}

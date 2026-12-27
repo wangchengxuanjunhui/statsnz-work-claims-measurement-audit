@@ -1,0 +1,127 @@
+{
+  "task": "B-38",
+  "stage": 3,
+  "files": 15,
+  "results": [
+    {
+      "file": "Manuscript_en_v2_SHAW.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\Manuscript_en_v2_SHAW.md（28918 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "Appendix_en_v2_SHAW.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\Appendix_en_v2_SHAW.md（18568 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "STROBE_checklist_en_v2.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\STROBE_checklist_en_v2.md（13083 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "Title_Page_SHAW.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\Title_Page_SHAW.md（2798 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "Cover_Letter_SHAW.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\Cover_Letter_SHAW.md（3495 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "目标刊推荐.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\目标刊推荐.md（7432 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "本刊自引检索与核验_SHAW.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\本刊自引检索与核验_SHAW.md（3017 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "Numbers_traceability.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\Numbers_traceability.md（7494 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "创新性评估.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\创新性评估.md（10252 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "门A_逐页目检记录_en_v2.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\门A_逐页目检记录_en_v2.md（3668 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "对抗自审_en_v1_SHAW.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\对抗自审_en_v1_SHAW.md（4850 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "对抗自审_en_v2_SHAW.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\对抗自审_en_v2_SHAW.md（4084 字）==\n\n== 需要人眼核对的口径清单（种子/重复/样本量）==\n  - > 日期：2026-12-27 ｜ 任务：B-38 ｜ 稿件：`Manuscript_en_v2_SHAW.md` ＋ `Appendix_en_v2_SHAW.md` ｜ 三家不同厂商独立复评，含一家新厂商 ByteDance Seed，三家均确认 P0 清零。\n  - | 独立新厂商 | ByteDance Seed | Seed-OSS-36B-Instruct | siliconflow | 60.9 s | 53,900 / `32d0d01b0612512e` | `gateB_en_v2_seed_raw.json` | P0 none，P1 none，P2 2 条，Accept，P0_REMAINS no |\n  - | P0 清零 | DeepSeek、智谱、Seed | 三家均无 P0 | **三家均 P0_REMAINS: no**。智谱 v1 的截止日 P0 在 v2 通过“计算用工作簿 20 June 2026 表头口径，另两处保留为文档冲突”的句子关闭。 |\n  - | P2 摘要 implied FTE 推导 | Seed | 摘要可说明为算术推导 | **已满足**。Abstract 写 implied full-time equivalents，Methods 明确定义 implied FTE = claims / incidence rate times 1,000，Results 再次说明，保留摘要 246 词不超限。 |\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "投稿前检查记录_SHAW.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\投稿前检查记录_SHAW.md（8330 字）==\n\n== 需要人眼核对的口径清单（种子/重复/样本量）==\n  - - **门 B 多厂商对抗审稿**：`对抗自审_en_v1_SHAW.md` 与 `对抗自审_en_v2_SHAW.md`。v1 三家（DeepSeek deepseek-v4-pro 对抗、智谱 glm-4-flash 复核、Kimi K2.6 第三厂商）：DeepSeek 与 Kimi P0 none，智谱 1 条 P0（要求选定唯一截止日）经裁决为按计算口径澄清而非替官方选唯一日期，P1 估算 2024 撤下错误幅度裁决不成立（无\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "移交A车道投稿清单.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\移交A车道投稿清单.md（3599 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "writing_gate_记录_en_v2.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作相关索赔测量审计\\writing_gate_记录_en_v2.md（1230 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    }
+  ]
+}

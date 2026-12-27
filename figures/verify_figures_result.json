@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-27",
+  "checks_total": 9,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "figure": "Figure1",
+      "file": "Figure1.png",
+      "pass": true,
+      "size_px": [
+        4004,
+        1453
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "bytes": 299539,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure1",
+      "file": "Figure1.tif",
+      "pass": true,
+      "size_px": [
+        4004,
+        1453
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "bytes": 566820,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure1",
+      "file": "Figure1_source.csv",
+      "pass": true,
+      "sha_match": true,
+      "n_rows": 24,
+      "expected_n_rows": 24
+    },
+    {
+      "figure": "Figure2",
+      "file": "Figure2.png",
+      "pass": true,
+      "size_px": [
+        3998,
+        1481
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "bytes": 305269,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure2",
+      "file": "Figure2.tif",
+      "pass": true,
+      "size_px": [
+        3998,
+        1481
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "bytes": 643734,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure2",
+      "file": "Figure2_source.csv",
+      "pass": true,
+      "sha_match": true,
+      "n_rows": 24,
+      "expected_n_rows": 24
+    },
+    {
+      "figure": "Figure3",
+      "file": "Figure3.png",
+      "pass": true,
+      "size_px": [
+        4003,
+        1453
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "bytes": 248382,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure3",
+      "file": "Figure3.tif",
+      "pass": true,
+      "size_px": [
+        4003,
+        1453
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "bytes": 738950,
+      "sha_match": true
+    },
+    {
+      "figure": "Figure3",
+      "file": "Figure3_source.csv",
+      "pass": true,
+      "sha_match": true,
+      "n_rows": 30,
+      "expected_n_rows": 30
+    }
+  ]
+}

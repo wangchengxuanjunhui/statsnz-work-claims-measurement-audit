@@ -1,0 +1,811 @@
+{
+ "fetched_at": "2026-12-27T21:30:29",
+ "crossref": {
+  "10.1016/j.shaw.2026.07.005": {
+   "doi": "10.1016/j.shaw.2026.07.005",
+   "title": "Occupational Morbidity and Fatal Injuries in Thailand, 2007–2024: A Nationwide Time-trend Study Using Workers’ Compensation Records",
+   "container": "Safety and Health at Work",
+   "short_container": "Safety and Health at Work",
+   "volume": "17",
+   "issue": "3",
+   "page": "348-356",
+   "article_number": null,
+   "published": [
+    [
+     2026,
+     9
+    ]
+   ],
+   "published_print": [
+    [
+     2026,
+     9
+    ]
+   ],
+   "published_online": null,
+   "authors": [
+    {
+     "family": "Wangupadcha",
+     "given": "Pirawan"
+    },
+    {
+     "family": "Thi",
+     "given": "Wor Mi"
+    },
+    {
+     "family": "Lunnoo",
+     "given": "Thodsaphon"
+    },
+    {
+     "family": "Kammoolkon",
+     "given": "Ratanee"
+    },
+    {
+     "family": "Hardthakwong",
+     "given": "Birabongse"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1016/j.shaw.2026.07.005"
+  },
+  "10.1016/j.shaw.2023.10.003": {
+   "doi": "10.1016/j.shaw.2023.10.003",
+   "title": "Occupational Injuries Among Construction Workers by Age and Related Economic Loss: Findings From Ohio Workers' Compensation, USA: 2007–2017",
+   "container": "Safety and Health at Work",
+   "short_container": "Safety and Health at Work",
+   "volume": "14",
+   "issue": "4",
+   "page": "406-414",
+   "article_number": null,
+   "published": [
+    [
+     2023,
+     12
+    ]
+   ],
+   "published_print": [
+    [
+     2023,
+     12
+    ]
+   ],
+   "published_online": null,
+   "authors": [
+    {
+     "family": "Kaur",
+     "given": "Harpriya"
+    },
+    {
+     "family": "Wurzelbacher",
+     "given": "Steven J."
+    },
+    {
+     "family": "Bushnell",
+     "given": "P. Tim"
+    },
+    {
+     "family": "Bertke",
+     "given": "Stephen"
+    },
+    {
+     "family": "Meyers",
+     "given": "Alysha R."
+    },
+    {
+     "family": "Grosch",
+     "given": "James W."
+    },
+    {
+     "family": "Naber",
+     "given": "Steven J."
+    },
+    {
+     "family": "Lampl",
+     "given": "Michael"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1016/j.shaw.2023.10.003"
+  },
+  "10.1016/j.shaw.2020.01.004": {
+   "doi": "10.1016/j.shaw.2020.01.004",
+   "title": "Using Workers' Compensation Claims Data to Describe Nonfatal Injuries among Workers in Alaska",
+   "container": "Safety and Health at Work",
+   "short_container": "Safety and Health at Work",
+   "volume": "11",
+   "issue": "2",
+   "page": "165-172",
+   "article_number": null,
+   "published": [
+    [
+     2020,
+     6
+    ]
+   ],
+   "published_print": [
+    [
+     2020,
+     6
+    ]
+   ],
+   "published_online": null,
+   "authors": [
+    {
+     "family": "Lucas",
+     "given": "Devin L."
+    },
+    {
+     "family": "Lee",
+     "given": "Jennifer R."
+    },
+    {
+     "family": "Moller",
+     "given": "Kyle M."
+    },
+    {
+     "family": "O'Connor",
+     "given": "Mary B."
+    },
+    {
+     "family": "Syron",
+     "given": "Laura N."
+    },
+    {
+     "family": "Watson",
+     "given": "Joanna R."
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1016/j.shaw.2020.01.004"
+  },
+  "10.1016/j.shaw.2026.05.002": {
+   "doi": "10.1016/j.shaw.2026.05.002",
+   "title": "Impact of the Serious Accidents Punishment Act on Occupational Injury Rates in Korea’s Manufacturing Sector: An Interrupted Time-Series Analysis",
+   "container": "Safety and Health at Work",
+   "short_container": "Safety and Health at Work",
+   "volume": "17",
+   "issue": "3",
+   "page": "375-382",
+   "article_number": null,
+   "published": [
+    [
+     2026,
+     9
+    ]
+   ],
+   "published_print": [
+    [
+     2026,
+     9
+    ]
+   ],
+   "published_online": null,
+   "authors": [
+    {
+     "family": "Lee",
+     "given": "Jian"
+    },
+    {
+     "family": "Oh",
+     "given": "Juyeon"
+    },
+    {
+     "family": "Park",
+     "given": "Heejoo"
+    },
+    {
+     "family": "Lee",
+     "given": "Jongmin"
+    },
+    {
+     "family": "Yun",
+     "given": "Byungyoon"
+    },
+    {
+     "family": "Yoon",
+     "given": "Jin-Ha"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1016/j.shaw.2026.05.002"
+  },
+  "10.1016/j.shaw.2022.09.003": {
+   "doi": "10.1016/j.shaw.2022.09.003",
+   "title": "Trend Analysis by Risk Observation: How the German Statutory Accident Insurance Prepares for the Future in Occupational Safety and Health",
+   "container": "Safety and Health at Work",
+   "short_container": "Safety and Health at Work",
+   "volume": "13",
+   "issue": "4",
+   "page": "429-439",
+   "article_number": null,
+   "published": [
+    [
+     2022,
+     12
+    ]
+   ],
+   "published_print": [
+    [
+     2022,
+     12
+    ]
+   ],
+   "published_online": null,
+   "authors": [
+    {
+     "family": "Hauke",
+     "given": "Angelika"
+    },
+    {
+     "family": "Flaspöler",
+     "given": "Eva"
+    },
+    {
+     "family": "Klüser",
+     "given": "Ruth"
+    },
+    {
+     "family": "Neitzner",
+     "given": "Ina"
+    },
+    {
+     "family": "Reinert",
+     "given": "Dietmar"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1016/j.shaw.2022.09.003"
+  },
+  "10.5491/shaw.2011.2.1.52": {
+   "doi": "10.5491/shaw.2011.2.1.52",
+   "title": "Occupational Injury Statistics in Korea",
+   "container": "Safety and Health at Work",
+   "short_container": "Safety and Health at Work",
+   "volume": "2",
+   "issue": "1",
+   "page": "52-56",
+   "article_number": null,
+   "published": [
+    [
+     2011,
+     3
+    ]
+   ],
+   "published_print": [
+    [
+     2011,
+     3
+    ]
+   ],
+   "published_online": null,
+   "authors": [
+    {
+     "family": "Kang",
+     "given": "Seong-Kyu"
+    },
+    {
+     "family": "Kwon",
+     "given": "Oh-Jun"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.5491/shaw.2011.2.1.52"
+  },
+  "10.5491/shaw.2011.2.2.148": {
+   "doi": "10.5491/shaw.2011.2.2.148",
+   "title": "Workers’ Compensation Insurance and Occupational Injuries",
+   "container": "Safety and Health at Work",
+   "short_container": "Safety and Health at Work",
+   "volume": "2",
+   "issue": "2",
+   "page": "148-157",
+   "article_number": null,
+   "published": [
+    [
+     2011,
+     6
+    ]
+   ],
+   "published_print": [
+    [
+     2011,
+     6
+    ]
+   ],
+   "published_online": null,
+   "authors": [
+    {
+     "family": "Shin",
+     "given": "Ilsoon"
+    },
+    {
+     "family": "Oh",
+     "given": "Jun-Byoung"
+    },
+    {
+     "family": "Yi",
+     "given": "Kwan Hyung"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.5491/shaw.2011.2.2.148"
+  },
+  "10.1016/j.shaw.2020.05.003": {
+   "doi": "10.1016/j.shaw.2020.05.003",
+   "title": "Developing Concentration Index of Industrial and Occupational Accidents: The Case of European Countries",
+   "container": "Safety and Health at Work",
+   "short_container": "Safety and Health at Work",
+   "volume": "11",
+   "issue": "3",
+   "page": "266-274",
+   "article_number": null,
+   "published": [
+    [
+     2020,
+     9
+    ]
+   ],
+   "published_print": [
+    [
+     2020,
+     9
+    ]
+   ],
+   "published_online": null,
+   "authors": [
+    {
+     "family": "Lee",
+     "given": "Sanghoon"
+    },
+    {
+     "family": "Chang",
+     "given": "Seong Rok"
+    },
+    {
+     "family": "Suh",
+     "given": "Yongyoon"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1016/j.shaw.2020.05.003"
+  },
+  "10.5271/sjweh.882": {
+   "doi": "10.5271/sjweh.882",
+   "title": "Quantitative estimates of work-related death, disease and injury in New Zealand",
+   "container": "Scandinavian Journal of Work, Environment &amp; Health",
+   "short_container": "Scand J Work Environ Health",
+   "volume": "31",
+   "issue": "4",
+   "page": "266-276",
+   "article_number": null,
+   "published": [
+    [
+     2005,
+     8
+    ]
+   ],
+   "published_print": [
+    [
+     2005,
+     8
+    ]
+   ],
+   "published_online": null,
+   "authors": [
+    {
+     "family": "’t Mannetje",
+     "given": "Andrea"
+    },
+    {
+     "family": "Pearce",
+     "given": "Neil"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.5271/sjweh.882"
+  },
+  "10.26635/6965.6878": {
+   "doi": "10.26635/6965.6878",
+   "title": "Trends in thoracic spine injury rates in New Zealand: an eleven-year (2013– 2023) analysis of ACC claims",
+   "container": "New Zealand Medical Journal",
+   "short_container": "NZMJ",
+   "volume": "138",
+   "issue": "1624",
+   "page": "48-64",
+   "article_number": null,
+   "published": [
+    [
+     2025,
+     10,
+     24
+    ]
+   ],
+   "published_print": null,
+   "published_online": [
+    [
+     2025,
+     10,
+     24
+    ]
+   ],
+   "authors": [
+    {
+     "family": "Sampath",
+     "given": "Kesava"
+    },
+    {
+     "family": "Nitschke",
+     "given": "Tyler"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.26635/6965.6878"
+  },
+  "10.1177/20552076231176695": {
+   "doi": "10.1177/20552076231176695",
+   "title": "Development and initial application of a harmonised multi-jurisdiction work injury compensation database",
+   "container": "DIGITAL HEALTH",
+   "short_container": "DIGITAL HEALTH",
+   "volume": "9",
+   "issue": null,
+   "page": null,
+   "article_number": "20552076231176695",
+   "published": [
+    [
+     2023,
+     1
+    ]
+   ],
+   "published_print": [
+    [
+     2023,
+     1
+    ]
+   ],
+   "published_online": [
+    [
+     2023,
+     6,
+     4
+    ]
+   ],
+   "authors": [
+    {
+     "family": "Di Donato",
+     "given": "Michael"
+    },
+    {
+     "family": "Sheehan",
+     "given": "Luke R."
+    },
+    {
+     "family": "Gray",
+     "given": "Shannon"
+    },
+    {
+     "family": "Iles",
+     "given": "Ross"
+    },
+    {
+     "family": "van Vreden",
+     "given": "Caryn"
+    },
+    {
+     "family": "Collie",
+     "given": "Alex"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1177/20552076231176695"
+  },
+  "10.1186/s12889-023-15487-0": {
+   "doi": "10.1186/s12889-023-15487-0",
+   "title": "Underreporting of workers’ injuries or illnesses and contributing factors: a systematic review",
+   "container": "BMC Public Health",
+   "short_container": "BMC Public Health",
+   "volume": "23",
+   "issue": "1",
+   "page": null,
+   "article_number": "558",
+   "published": [
+    [
+     2023,
+     3,
+     24
+    ]
+   ],
+   "published_print": null,
+   "published_online": [
+    [
+     2023,
+     3,
+     24
+    ]
+   ],
+   "authors": [
+    {
+     "family": "Kyung",
+     "given": "MinJung"
+    },
+    {
+     "family": "Lee",
+     "given": "Soo-Jeong"
+    },
+    {
+     "family": "Dancu",
+     "given": "Caroline"
+    },
+    {
+     "family": "Hong",
+     "given": "OiSaeng"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1186/s12889-023-15487-0"
+  },
+  "10.1186/s40621-019-0193-z": {
+   "doi": "10.1186/s40621-019-0193-z",
+   "title": "Identifying opportunities to prevent work-related fatal injury in New Zealand using 40 years of coronial records: protocol for a retrospective case review study",
+   "container": "Injury Epidemiology",
+   "short_container": "Inj. Epidemiol.",
+   "volume": "6",
+   "issue": "1",
+   "page": null,
+   "article_number": "16",
+   "published": [
+    [
+     2019,
+     5,
+     6
+    ]
+   ],
+   "published_print": [
+    [
+     2019,
+     12
+    ]
+   ],
+   "published_online": [
+    [
+     2019,
+     5,
+     6
+    ]
+   ],
+   "authors": [
+    {
+     "family": "Lilley",
+     "given": "Rebbecca"
+    },
+    {
+     "family": "McNoe",
+     "given": "Bronwen"
+    },
+    {
+     "family": "Davie",
+     "given": "Gabrielle"
+    },
+    {
+     "family": "Horsburgh",
+     "given": "Simon"
+    },
+    {
+     "family": "Maclennan",
+     "given": "Brett"
+    },
+    {
+     "family": "Driscoll",
+     "given": "Tim"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1186/s40621-019-0193-z"
+  },
+  "10.1186/1471-2458-9-260": {
+   "doi": "10.1186/1471-2458-9-260",
+   "title": "The development of an evaluation framework for injury surveillance systems",
+   "container": "BMC Public Health",
+   "short_container": "BMC Public Health",
+   "volume": "9",
+   "issue": "1",
+   "page": null,
+   "article_number": "260",
+   "published": [
+    [
+     2009,
+     7,
+     23
+    ]
+   ],
+   "published_print": [
+    [
+     2009,
+     12
+    ]
+   ],
+   "published_online": [
+    [
+     2009,
+     7,
+     23
+    ]
+   ],
+   "authors": [
+    {
+     "family": "Mitchell",
+     "given": "Rebecca J"
+    },
+    {
+     "family": "Williamson",
+     "given": "Ann M"
+    },
+    {
+     "family": "O'Connor",
+     "given": "Rod"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1186/1471-2458-9-260"
+  },
+  "10.1371/journal.pmed.0040296": {
+   "doi": "10.1371/journal.pmed.0040296",
+   "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies",
+   "container": "PLoS Medicine",
+   "short_container": "PLoS Med",
+   "volume": "4",
+   "issue": "10",
+   "page": "e296",
+   "article_number": null,
+   "published": [
+    [
+     2007,
+     10,
+     16
+    ]
+   ],
+   "published_print": null,
+   "published_online": [
+    [
+     2007,
+     10,
+     16
+    ]
+   ],
+   "authors": [
+    {
+     "family": "von Elm",
+     "given": "Erik"
+    },
+    {
+     "family": "Altman",
+     "given": "Douglas G"
+    },
+    {
+     "family": "Egger",
+     "given": "Matthias"
+    },
+    {
+     "family": "Pocock",
+     "given": "Stuart J"
+    },
+    {
+     "family": "Gøtzsche",
+     "given": "Peter C"
+    },
+    {
+     "family": "Vandenbroucke",
+     "given": "Jan P"
+    },
+    {
+     "family": null,
+     "given": null
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1371/journal.pmed.0040296"
+  },
+  "10.1136/jech-2024-222808": {
+   "doi": "10.1136/jech-2024-222808",
+   "title": "Māori work-related fatal injury in Aotearoa-New Zealand, 2005–2014: a decade of continued inequities for Indigenous Māori",
+   "container": "Journal of Epidemiology and Community Health",
+   "short_container": "J Epidemiol Community Health",
+   "volume": "79",
+   "issue": "8",
+   "page": "594-599",
+   "article_number": null,
+   "published": [
+    [
+     2025,
+     3,
+     26
+    ]
+   ],
+   "published_print": [
+    [
+     2025,
+     8
+    ]
+   ],
+   "published_online": [
+    [
+     2025,
+     3,
+     26
+    ]
+   ],
+   "authors": [
+    {
+     "family": "Akuhata",
+     "given": "Taitimuroa"
+    },
+    {
+     "family": "Davie",
+     "given": "Gabrielle"
+    },
+    {
+     "family": "Lilley",
+     "given": "Rebbecca"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1136/jech-2024-222808"
+  },
+  "10.26635/6965.5821": {
+   "doi": "10.26635/6965.5821",
+   "title": "Healthcare pathways for mild traumatic brain injury patients in New Zealand, determined from Accident Compensation Corporation data",
+   "container": "New Zealand Medical Journal",
+   "short_container": "NZMJ",
+   "volume": "135",
+   "issue": "1563",
+   "page": "36-51",
+   "article_number": null,
+   "published": [
+    [
+     2022,
+     10,
+     7
+    ]
+   ],
+   "published_print": null,
+   "published_online": [
+    [
+     2022,
+     10,
+     7
+    ]
+   ],
+   "authors": [
+    {
+     "family": "Theadom",
+     "given": "Alice"
+    },
+    {
+     "family": "Gottgtroy",
+     "given": "Renata"
+    },
+    {
+     "family": "Hume",
+     "given": "Patria"
+    }
+   ],
+   "type": "journal-article",
+   "URL": "https://doi.org/10.26635/6965.5821"
+  }
+ },
+ "europepmc": {
+  "18157189": {
+   "id": "18157189",
+   "pmid": "18157189",
+   "doi": null,
+   "title": "Non-fatal work-related motor vehicle traffic crash injuries in New Zealand: analysis of a national claims database.",
+   "journal": "The New Zealand medical journal",
+   "journal_abbr": "N Z Med J",
+   "year": 2007,
+   "volume": "120",
+   "issue": "1267",
+   "pageInfo": "U2863",
+   "authorString": "Sultana S, Robb G, Ameratunga S, Jackson RT."
+  }
+ },
+ "errors": {}
+}

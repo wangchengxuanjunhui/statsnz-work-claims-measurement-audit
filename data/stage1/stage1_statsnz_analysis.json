@@ -1,0 +1,8911 @@
+{
+ "stage": "阶段1-B-工作相关索赔测量审计",
+ "date": "2026-12-27",
+ "source": "Stats NZ Injury statistics - work-related claims: 2025 release (published 2026-09-23) and 2023 release archived workbooks",
+ "years_main": "2002-2025",
+ "summary": {
+  "claims_2002_2025": {
+   "2002": 258.4,
+   "2025": 201.0,
+   "pct": -22.21
+  },
+  "rate_2002_2025": {
+   "2002": 154.0,
+   "2025": 78.0,
+   "pct": -49.35
+  },
+  "claims_2015_2016": {
+   "2015": 226.5,
+   "2016": 230.7,
+   "pct": 1.85
+  },
+  "rate_2015_2016": {
+   "2015": 108.0,
+   "2016": 105.0,
+   "pct": -2.78
+  },
+  "fatal_revisions": {
+   "n_years_changed": 5,
+   "changed_years": [
+    2018,
+    2019,
+    2021,
+    2022,
+    2023
+   ],
+   "max_abs_diff": 30.0,
+   "details": [
+    [
+     2018,
+     3.0
+    ],
+    [
+     2019,
+     3.0
+    ],
+    [
+     2021,
+     -3.0
+    ],
+    [
+     2022,
+     3.0
+    ],
+    [
+     2023,
+     30.0
+    ]
+   ]
+  },
+  "claims_revisions": {
+   "n_years_changed": 6,
+   "changed_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "max_abs_diff": 2.1,
+   "details": [
+    [
+     2018,
+     0.3
+    ],
+    [
+     2019,
+     0.2
+    ],
+    [
+     2020,
+     0.2
+    ],
+    [
+     2021,
+     0.2
+    ],
+    [
+     2022,
+     -1.1
+    ],
+    [
+     2023,
+     2.1
+    ]
+   ]
+  },
+  "fatal_rounding": {
+   "2025_provisional_2025": {
+    "Sex": {
+     "sum": 57.0,
+     "total": 57.0,
+     "diff": 0.0
+    },
+    "Age group (years) at date of injury": {
+     "sum": 57.0,
+     "total": 57.0,
+     "diff": 0.0
+    },
+    "Ethnic group(5)": {
+     "sum": 57.0,
+     "total": 57.0,
+     "diff": 0.0
+    },
+    "Geographic region(8) where injury occurred": {
+     "sum": 57.0,
+     "total": 57.0,
+     "diff": 0.0
+    },
+    "Industry(10)": {
+     "sum": 54.0,
+     "total": 57.0,
+     "diff": -3.0
+    },
+    "Occupation(11)": {
+     "sum": 63.0,
+     "total": 57.0,
+     "diff": 6.0
+    }
+   },
+   "2025_final_2024": {
+    "Sex": {
+     "sum": 72.0,
+     "total": 69.0,
+     "diff": 3.0
+    },
+    "Age group (years) at date of injury": {
+     "sum": 69.0,
+     "total": 69.0,
+     "diff": 0.0
+    },
+    "Ethnic group(5)": {
+     "sum": 75.0,
+     "total": 69.0,
+     "diff": 6.0
+    },
+    "Geographic region(8) where injury occurred": {
+     "sum": 72.0,
+     "total": 69.0,
+     "diff": 3.0
+    },
+    "Industry(10)": {
+     "sum": 63.0,
+     "total": 69.0,
+     "diff": -6.0
+    },
+    "Occupation(11)": {
+     "sum": 69.0,
+     "total": 69.0,
+     "diff": 0.0
+    }
+   },
+   "2025_final_2023": {
+    "Sex": {
+     "sum": 87.0,
+     "total": 84.0,
+     "diff": 3.0
+    },
+    "Age group (years) at date of injury": {
+     "sum": 78.0,
+     "total": 84.0,
+     "diff": -6.0
+    },
+    "Ethnic group(5)": {
+     "sum": 81.0,
+     "total": 84.0,
+     "diff": -3.0
+    },
+    "Geographic region(8) where injury occurred": {
+     "sum": 84.0,
+     "total": 84.0,
+     "diff": 0.0
+    },
+    "Industry(10)": {
+     "sum": 78.0,
+     "total": 84.0,
+     "diff": -6.0
+    },
+    "Occupation(11)": {
+     "sum": 87.0,
+     "total": 84.0,
+     "diff": 3.0
+    }
+   },
+   "2023_provisional_2023": {
+    "Sex": {
+     "sum": 54.0,
+     "total": 54.0,
+     "diff": 0.0
+    },
+    "Age group (years) at date of injury": {
+     "sum": 57.0,
+     "total": 54.0,
+     "diff": 3.0
+    },
+    "Ethnic group(5)": {
+     "sum": 54.0,
+     "total": 54.0,
+     "diff": 0.0
+    },
+    "Geographic region(8) where injury occurred": {
+     "sum": 54.0,
+     "total": 54.0,
+     "diff": 0.0
+    },
+    "Industry(10)": {
+     "sum": 57.0,
+     "total": 54.0,
+     "diff": 3.0
+    },
+    "Occupation(11)": {
+     "sum": 54.0,
+     "total": 54.0,
+     "diff": 0.0
+    }
+   }
+  },
+  "t5_duplicate_2002_2006": {
+   "2002": [
+    7.3,
+    7.3,
+    7.3
+   ],
+   "2003": [
+    6.2,
+    6.2,
+    6.2
+   ],
+   "2004": [
+    5.9,
+    5.9,
+    5.9
+   ],
+   "2005": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "2006": [
+    6.0,
+    6.0,
+    6.0
+   ]
+  },
+  "t5_excess": {
+   "2002": 14.6,
+   "2003": 12.2,
+   "2004": 11.7,
+   "2005": 12.0,
+   "2006": 12.0,
+   "2007": 0.1,
+   "2008": 0.1,
+   "2009": -0.1,
+   "2010": 0.0,
+   "2011": -0.1,
+   "2012": 0.0,
+   "2013": 0.0,
+   "2014": -0.3,
+   "2015": 0.1,
+   "2016": -0.1,
+   "2017": 0.1,
+   "2018": -0.2,
+   "2019": 0.1,
+   "2020": -0.2,
+   "2021": 0.1,
+   "2022": 0.1,
+   "2023": -0.1,
+   "2024": 0.0,
+   "2025": 0.1
+  },
+  "fatal_totals": {
+   "2023_release_provisional_2023": {
+    "count": 54.0,
+    "pct": 100.0,
+    "rate": 2.0
+   },
+   "2023_release_final_2022": {
+    "count": 81.0,
+    "pct": 100.0,
+    "rate": 3.0
+   },
+   "2025_release_final_2023": {
+    "count": 84.0,
+    "pct": 100.0,
+    "rate": 3.0
+   },
+   "2025_release_final_2024": {
+    "count": 69.0,
+    "pct": 100.0,
+    "rate": 3.0
+   },
+   "2025_release_provisional_2025": {
+    "count": 57.0,
+    "pct": 100.0,
+    "rate": 2.0
+   }
+  },
+  "reported_by": {
+   "2025_tables": "Reported by 20 June 2026",
+   "2025_trends_note": "as reported by 20 June 2026",
+   "2023_tables": "Reported by 20 June 2024",
+   "2023_trends_note": "as reported by 20 June 2024"
+  },
+  "fatal_not_specified": {
+   "2025_industry": {
+    "count": 27,
+    "pct": 47.4
+   },
+   "2025_occupation": {
+    "count": 36,
+    "pct": 63.2
+   },
+   "2024_industry": {
+    "count": 33,
+    "pct": 47.8
+   },
+   "2024_occupation": {
+    "count": 48,
+    "pct": 69.6
+   }
+  },
+  "change_2024_2025": {
+   "claims_pct": -5.41,
+   "rate_pct": -4.88,
+   "fte_pct": -0.93
+  },
+  "change_2023_prov_final": {
+   "claims_pct": 0.93,
+   "rate_pct": 2.33,
+   "fte_pct": -1.03,
+   "fatal_pct": 55.56,
+   "entitlement_pct": 9.03
+  }
+ },
+ "annual_series": [
+  {
+   "year": 2002,
+   "claims_k": 258.4,
+   "rate_per_1000_fte": 154.0,
+   "people_k": 221.6,
+   "entitlement_k": 33.4,
+   "entitlement_rate": 20.0,
+   "entitlement_share_published_pct": 13.0,
+   "entitlement_share_calc_pct": 12.93,
+   "fatal_claims": 123.0,
+   "implied_fte_k": 1677.9,
+   "implied_rate_calc": 154.0,
+   "claims_yoy_pct": null,
+   "rate_yoy_pct": null,
+   "entitlement_yoy_pct": null,
+   "fatal_change": null
+  },
+  {
+   "year": 2003,
+   "claims_k": 258.1,
+   "rate_per_1000_fte": 150.0,
+   "people_k": 222.1,
+   "entitlement_k": 35.2,
+   "entitlement_rate": 20.0,
+   "entitlement_share_published_pct": 14.0,
+   "entitlement_share_calc_pct": 13.64,
+   "fatal_claims": 126.0,
+   "implied_fte_k": 1720.7,
+   "implied_rate_calc": 150.0,
+   "claims_yoy_pct": -0.12,
+   "rate_yoy_pct": -2.6,
+   "entitlement_yoy_pct": 5.39,
+   "fatal_change": 3.0
+  },
+  {
+   "year": 2004,
+   "claims_k": 261.1,
+   "rate_per_1000_fte": 146.0,
+   "people_k": 224.6,
+   "entitlement_k": 36.2,
+   "entitlement_rate": 20.0,
+   "entitlement_share_published_pct": 14.0,
+   "entitlement_share_calc_pct": 13.86,
+   "fatal_claims": 132.0,
+   "implied_fte_k": 1788.4,
+   "implied_rate_calc": 146.0,
+   "claims_yoy_pct": 1.16,
+   "rate_yoy_pct": -2.67,
+   "entitlement_yoy_pct": 2.84,
+   "fatal_change": 6.0
+  },
+  {
+   "year": 2005,
+   "claims_k": 262.0,
+   "rate_per_1000_fte": 142.0,
+   "people_k": 226.0,
+   "entitlement_k": 36.5,
+   "entitlement_rate": 20.0,
+   "entitlement_share_published_pct": 14.0,
+   "entitlement_share_calc_pct": 13.93,
+   "fatal_claims": 159.0,
+   "implied_fte_k": 1845.1,
+   "implied_rate_calc": 142.0,
+   "claims_yoy_pct": 0.34,
+   "rate_yoy_pct": -2.74,
+   "entitlement_yoy_pct": 0.83,
+   "fatal_change": 27.0
+  },
+  {
+   "year": 2006,
+   "claims_k": 253.6,
+   "rate_per_1000_fte": 134.0,
+   "people_k": 220.6,
+   "entitlement_k": 36.9,
+   "entitlement_rate": 20.0,
+   "entitlement_share_published_pct": 15.0,
+   "entitlement_share_calc_pct": 14.55,
+   "fatal_claims": 156.0,
+   "implied_fte_k": 1892.5,
+   "implied_rate_calc": 134.0,
+   "claims_yoy_pct": -3.21,
+   "rate_yoy_pct": -5.63,
+   "entitlement_yoy_pct": 1.1,
+   "fatal_change": -3.0
+  },
+  {
+   "year": 2007,
+   "claims_k": 252.6,
+   "rate_per_1000_fte": 132.0,
+   "people_k": 220.5,
+   "entitlement_k": 36.9,
+   "entitlement_rate": 19.0,
+   "entitlement_share_published_pct": 15.0,
+   "entitlement_share_calc_pct": 14.61,
+   "fatal_claims": 123.0,
+   "implied_fte_k": 1913.6,
+   "implied_rate_calc": 132.0,
+   "claims_yoy_pct": -0.39,
+   "rate_yoy_pct": -1.49,
+   "entitlement_yoy_pct": 0.0,
+   "fatal_change": -33.0
+  },
+  {
+   "year": 2008,
+   "claims_k": 243.5,
+   "rate_per_1000_fte": 127.0,
+   "people_k": 213.5,
+   "entitlement_k": 36.0,
+   "entitlement_rate": 19.0,
+   "entitlement_share_published_pct": 15.0,
+   "entitlement_share_calc_pct": 14.78,
+   "fatal_claims": 120.0,
+   "implied_fte_k": 1917.3,
+   "implied_rate_calc": 127.0,
+   "claims_yoy_pct": -3.6,
+   "rate_yoy_pct": -3.79,
+   "entitlement_yoy_pct": -2.44,
+   "fatal_change": -3.0
+  },
+  {
+   "year": 2009,
+   "claims_k": 226.8,
+   "rate_per_1000_fte": 120.0,
+   "people_k": 200.5,
+   "entitlement_k": 31.2,
+   "entitlement_rate": 17.0,
+   "entitlement_share_published_pct": 14.0,
+   "entitlement_share_calc_pct": 13.76,
+   "fatal_claims": 138.0,
+   "implied_fte_k": 1890.0,
+   "implied_rate_calc": 120.0,
+   "claims_yoy_pct": -6.86,
+   "rate_yoy_pct": -5.51,
+   "entitlement_yoy_pct": -13.33,
+   "fatal_change": 18.0
+  },
+  {
+   "year": 2010,
+   "claims_k": 222.1,
+   "rate_per_1000_fte": 117.0,
+   "people_k": 195.9,
+   "entitlement_k": 27.7,
+   "entitlement_rate": 15.0,
+   "entitlement_share_published_pct": 12.0,
+   "entitlement_share_calc_pct": 12.47,
+   "fatal_claims": 135.0,
+   "implied_fte_k": 1898.3,
+   "implied_rate_calc": 117.0,
+   "claims_yoy_pct": -2.07,
+   "rate_yoy_pct": -2.5,
+   "entitlement_yoy_pct": -11.22,
+   "fatal_change": -3.0
+  },
+  {
+   "year": 2011,
+   "claims_k": 214.2,
+   "rate_per_1000_fte": 111.0,
+   "people_k": 189.4,
+   "entitlement_k": 25.2,
+   "entitlement_rate": 13.0,
+   "entitlement_share_published_pct": 12.0,
+   "entitlement_share_calc_pct": 11.76,
+   "fatal_claims": 171.0,
+   "implied_fte_k": 1929.7,
+   "implied_rate_calc": 111.0,
+   "claims_yoy_pct": -3.56,
+   "rate_yoy_pct": -5.13,
+   "entitlement_yoy_pct": -9.03,
+   "fatal_change": 36.0
+  },
+  {
+   "year": 2012,
+   "claims_k": 209.6,
+   "rate_per_1000_fte": 110.0,
+   "people_k": 185.4,
+   "entitlement_k": 25.4,
+   "entitlement_rate": 13.0,
+   "entitlement_share_published_pct": 12.0,
+   "entitlement_share_calc_pct": 12.12,
+   "fatal_claims": 102.0,
+   "implied_fte_k": 1905.5,
+   "implied_rate_calc": 110.0,
+   "claims_yoy_pct": -2.15,
+   "rate_yoy_pct": -0.9,
+   "entitlement_yoy_pct": 0.79,
+   "fatal_change": -69.0
+  },
+  {
+   "year": 2013,
+   "claims_k": 214.2,
+   "rate_per_1000_fte": 109.0,
+   "people_k": 189.2,
+   "entitlement_k": 26.8,
+   "entitlement_rate": 14.0,
+   "entitlement_share_published_pct": 13.0,
+   "entitlement_share_calc_pct": 12.51,
+   "fatal_claims": 84.0,
+   "implied_fte_k": 1965.1,
+   "implied_rate_calc": 109.0,
+   "claims_yoy_pct": 2.19,
+   "rate_yoy_pct": -0.91,
+   "entitlement_yoy_pct": 5.51,
+   "fatal_change": -18.0
+  },
+  {
+   "year": 2014,
+   "claims_k": 223.1,
+   "rate_per_1000_fte": 109.0,
+   "people_k": 197.2,
+   "entitlement_k": 30.0,
+   "entitlement_rate": 15.0,
+   "entitlement_share_published_pct": 13.0,
+   "entitlement_share_calc_pct": 13.45,
+   "fatal_claims": 108.0,
+   "implied_fte_k": 2046.8,
+   "implied_rate_calc": 109.0,
+   "claims_yoy_pct": 4.15,
+   "rate_yoy_pct": 0.0,
+   "entitlement_yoy_pct": 11.94,
+   "fatal_change": 24.0
+  },
+  {
+   "year": 2015,
+   "claims_k": 226.5,
+   "rate_per_1000_fte": 108.0,
+   "people_k": 200.4,
+   "entitlement_k": 32.2,
+   "entitlement_rate": 15.0,
+   "entitlement_share_published_pct": 14.0,
+   "entitlement_share_calc_pct": 14.22,
+   "fatal_claims": 93.0,
+   "implied_fte_k": 2097.2,
+   "implied_rate_calc": 108.0,
+   "claims_yoy_pct": 1.52,
+   "rate_yoy_pct": -0.92,
+   "entitlement_yoy_pct": 7.33,
+   "fatal_change": -15.0
+  },
+  {
+   "year": 2016,
+   "claims_k": 230.7,
+   "rate_per_1000_fte": 105.0,
+   "people_k": 204.5,
+   "entitlement_k": 34.1,
+   "entitlement_rate": 15.0,
+   "entitlement_share_published_pct": 15.0,
+   "entitlement_share_calc_pct": 14.78,
+   "fatal_claims": 105.0,
+   "implied_fte_k": 2197.1,
+   "implied_rate_calc": 105.0,
+   "claims_yoy_pct": 1.85,
+   "rate_yoy_pct": -2.78,
+   "entitlement_yoy_pct": 5.9,
+   "fatal_change": 12.0
+  },
+  {
+   "year": 2017,
+   "claims_k": 235.5,
+   "rate_per_1000_fte": 103.0,
+   "people_k": 209.2,
+   "entitlement_k": 36.5,
+   "entitlement_rate": 16.0,
+   "entitlement_share_published_pct": 15.0,
+   "entitlement_share_calc_pct": 15.5,
+   "fatal_claims": 105.0,
+   "implied_fte_k": 2286.4,
+   "implied_rate_calc": 103.0,
+   "claims_yoy_pct": 2.08,
+   "rate_yoy_pct": -1.9,
+   "entitlement_yoy_pct": 7.04,
+   "fatal_change": 0.0
+  },
+  {
+   "year": 2018,
+   "claims_k": 242.6,
+   "rate_per_1000_fte": 103.0,
+   "people_k": 215.5,
+   "entitlement_k": 38.2,
+   "entitlement_rate": 16.0,
+   "entitlement_share_published_pct": 16.0,
+   "entitlement_share_calc_pct": 15.75,
+   "fatal_claims": 96.0,
+   "implied_fte_k": 2355.3,
+   "implied_rate_calc": 103.0,
+   "claims_yoy_pct": 3.01,
+   "rate_yoy_pct": 0.0,
+   "entitlement_yoy_pct": 4.66,
+   "fatal_change": -9.0
+  },
+  {
+   "year": 2019,
+   "claims_k": 242.4,
+   "rate_per_1000_fte": 101.0,
+   "people_k": 216.3,
+   "entitlement_k": 40.2,
+   "entitlement_rate": 17.0,
+   "entitlement_share_published_pct": 17.0,
+   "entitlement_share_calc_pct": 16.58,
+   "fatal_claims": 108.0,
+   "implied_fte_k": 2400.0,
+   "implied_rate_calc": 101.0,
+   "claims_yoy_pct": -0.08,
+   "rate_yoy_pct": -1.94,
+   "entitlement_yoy_pct": 5.24,
+   "fatal_change": 12.0
+  },
+  {
+   "year": 2020,
+   "claims_k": 221.5,
+   "rate_per_1000_fte": 91.0,
+   "people_k": 199.3,
+   "entitlement_k": 38.6,
+   "entitlement_rate": 16.0,
+   "entitlement_share_published_pct": 17.0,
+   "entitlement_share_calc_pct": 17.43,
+   "fatal_claims": 81.0,
+   "implied_fte_k": 2434.1,
+   "implied_rate_calc": 91.0,
+   "claims_yoy_pct": -8.62,
+   "rate_yoy_pct": -9.9,
+   "entitlement_yoy_pct": -3.98,
+   "fatal_change": -27.0
+  },
+  {
+   "year": 2021,
+   "claims_k": 227.9,
+   "rate_per_1000_fte": 92.0,
+   "people_k": 204.4,
+   "entitlement_k": 41.7,
+   "entitlement_rate": 17.0,
+   "entitlement_share_published_pct": 18.0,
+   "entitlement_share_calc_pct": 18.3,
+   "fatal_claims": 69.0,
+   "implied_fte_k": 2477.2,
+   "implied_rate_calc": 92.0,
+   "claims_yoy_pct": 2.89,
+   "rate_yoy_pct": 1.1,
+   "entitlement_yoy_pct": 8.03,
+   "fatal_change": -12.0
+  },
+  {
+   "year": 2022,
+   "claims_k": 224.3,
+   "rate_per_1000_fte": 89.0,
+   "people_k": 202.0,
+   "entitlement_k": 43.5,
+   "entitlement_rate": 17.0,
+   "entitlement_share_published_pct": 19.0,
+   "entitlement_share_calc_pct": 19.39,
+   "fatal_claims": 84.0,
+   "implied_fte_k": 2520.2,
+   "implied_rate_calc": 89.0,
+   "claims_yoy_pct": -1.58,
+   "rate_yoy_pct": -3.26,
+   "entitlement_yoy_pct": 4.32,
+   "fatal_change": 15.0
+  },
+  {
+   "year": 2023,
+   "claims_k": 228.7,
+   "rate_per_1000_fte": 88.0,
+   "people_k": 205.9,
+   "entitlement_k": 47.1,
+   "entitlement_rate": 18.0,
+   "entitlement_share_published_pct": 21.0,
+   "entitlement_share_calc_pct": 20.59,
+   "fatal_claims": 84.0,
+   "implied_fte_k": 2598.9,
+   "implied_rate_calc": 88.0,
+   "claims_yoy_pct": 1.96,
+   "rate_yoy_pct": -1.12,
+   "entitlement_yoy_pct": 8.28,
+   "fatal_change": 0.0
+  },
+  {
+   "year": 2024,
+   "claims_k": 212.5,
+   "rate_per_1000_fte": 82.0,
+   "people_k": 192.0,
+   "entitlement_k": 46.5,
+   "entitlement_rate": 18.0,
+   "entitlement_share_published_pct": 22.0,
+   "entitlement_share_calc_pct": 21.88,
+   "fatal_claims": 69.0,
+   "implied_fte_k": 2591.5,
+   "implied_rate_calc": 82.0,
+   "claims_yoy_pct": -7.08,
+   "rate_yoy_pct": -6.82,
+   "entitlement_yoy_pct": -1.27,
+   "fatal_change": -15.0
+  },
+  {
+   "year": 2025,
+   "claims_k": 201.0,
+   "rate_per_1000_fte": 78.0,
+   "people_k": 182.0,
+   "entitlement_k": 44.6,
+   "entitlement_rate": 17.0,
+   "entitlement_share_published_pct": 22.0,
+   "entitlement_share_calc_pct": 22.19,
+   "fatal_claims": 57.0,
+   "implied_fte_k": 2576.9,
+   "implied_rate_calc": 78.0,
+   "claims_yoy_pct": -5.41,
+   "rate_yoy_pct": -4.88,
+   "entitlement_yoy_pct": -4.09,
+   "fatal_change": -12.0
+  }
+ ],
+ "trends": {
+  "claims_2002_2025": {
+   "beta_log": -0.007269,
+   "se_hc1": 0.001339,
+   "annual_pct_change": -0.724,
+   "ci95_low": -0.985,
+   "ci95_high": -0.463,
+   "p_value": 5.721e-08,
+   "r2": 0.4569,
+   "n": 24
+  },
+  "rate_2002_2025": {
+   "beta_log": -0.026733,
+   "se_hc1": 0.000829,
+   "annual_pct_change": -2.638,
+   "ci95_low": -2.796,
+   "ci95_high": -2.48,
+   "p_value": 0.0,
+   "r2": 0.9737,
+   "n": 24
+  },
+  "rate_2002_2015_pre_redevelopment": {
+   "beta_log": -0.030555,
+   "se_hc1": 0.001925,
+   "annual_pct_change": -3.009,
+   "ci95_low": -3.375,
+   "ci95_high": -2.643,
+   "p_value": 0.0,
+   "r2": 0.9634,
+   "n": 14
+  },
+  "rate_2016_2025_post_redevelopment": {
+   "beta_log": -0.03289,
+   "se_hc1": 0.002672,
+   "annual_pct_change": -3.235,
+   "ci95_low": -3.741,
+   "ci95_high": -2.727,
+   "p_value": 0.0,
+   "r2": 0.9424,
+   "n": 10
+  },
+  "claims_2002_2023": {
+   "beta_log": -0.00623,
+   "se_hc1": 0.001421,
+   "annual_pct_change": -0.621,
+   "ci95_low": -0.897,
+   "ci95_high": -0.344,
+   "p_value": 1.163e-05,
+   "r2": 0.3388,
+   "n": 22
+  },
+  "claims_2015_2025": {
+   "beta_log": -0.011203,
+   "se_hc1": 0.004744,
+   "annual_pct_change": -1.114,
+   "ci95_low": -2.029,
+   "ci95_high": -0.19,
+   "p_value": 0.01819,
+   "r2": 0.4567,
+   "n": 11
+  },
+  "entitlement_2002_2025": {
+   "beta_log": 0.013132,
+   "se_hc1": 0.003703,
+   "annual_pct_change": 1.322,
+   "ci95_low": 0.589,
+   "ci95_high": 2.06,
+   "p_value": 0.0003906,
+   "r2": 0.27,
+   "n": 24
+  }
+ },
+ "revisions_trends_2023_vs_2025": {
+  "note": "2023 release trends table 1 (final 2022, provisional 2023) vs 2025 release trends table 1 (final through 2024, provisional 2025), years 2002-2023",
+  "rows": [
+   {
+    "year": 2002,
+    "claims_2023release": 258.4,
+    "claims_2025release": 258.4,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 154.0,
+    "rate_2025release": 154.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 221.6,
+    "people_2025release": 221.6,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 33.4,
+    "entitlement_2025release": 33.4,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 20.0,
+    "ent_rate_2025release": 20.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 13.0,
+    "ent_share_2025release": 13.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 123.0,
+    "fatal_2025release": 123.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2003,
+    "claims_2023release": 258.1,
+    "claims_2025release": 258.1,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 150.0,
+    "rate_2025release": 150.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 222.1,
+    "people_2025release": 222.1,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 35.2,
+    "entitlement_2025release": 35.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 20.0,
+    "ent_rate_2025release": 20.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 14.0,
+    "ent_share_2025release": 14.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 126.0,
+    "fatal_2025release": 126.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2004,
+    "claims_2023release": 261.1,
+    "claims_2025release": 261.1,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 146.0,
+    "rate_2025release": 146.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 224.6,
+    "people_2025release": 224.6,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.2,
+    "entitlement_2025release": 36.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 20.0,
+    "ent_rate_2025release": 20.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 14.0,
+    "ent_share_2025release": 14.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 132.0,
+    "fatal_2025release": 132.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2005,
+    "claims_2023release": 262.0,
+    "claims_2025release": 262.0,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 142.0,
+    "rate_2025release": 142.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 226.0,
+    "people_2025release": 226.0,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.5,
+    "entitlement_2025release": 36.5,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 20.0,
+    "ent_rate_2025release": 20.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 14.0,
+    "ent_share_2025release": 14.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 159.0,
+    "fatal_2025release": 159.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2006,
+    "claims_2023release": 253.6,
+    "claims_2025release": 253.6,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 134.0,
+    "rate_2025release": 134.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 220.6,
+    "people_2025release": 220.6,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.9,
+    "entitlement_2025release": 36.9,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 20.0,
+    "ent_rate_2025release": 20.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 15.0,
+    "ent_share_2025release": 15.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 156.0,
+    "fatal_2025release": 156.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2007,
+    "claims_2023release": 252.6,
+    "claims_2025release": 252.6,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 132.0,
+    "rate_2025release": 132.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 220.5,
+    "people_2025release": 220.5,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.9,
+    "entitlement_2025release": 36.9,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 19.0,
+    "ent_rate_2025release": 19.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 15.0,
+    "ent_share_2025release": 15.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 123.0,
+    "fatal_2025release": 123.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2008,
+    "claims_2023release": 243.5,
+    "claims_2025release": 243.5,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 127.0,
+    "rate_2025release": 127.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 213.5,
+    "people_2025release": 213.5,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.0,
+    "entitlement_2025release": 36.0,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 19.0,
+    "ent_rate_2025release": 19.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 15.0,
+    "ent_share_2025release": 15.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 120.0,
+    "fatal_2025release": 120.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2009,
+    "claims_2023release": 226.8,
+    "claims_2025release": 226.8,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 120.0,
+    "rate_2025release": 120.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 200.5,
+    "people_2025release": 200.5,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 31.2,
+    "entitlement_2025release": 31.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 17.0,
+    "ent_rate_2025release": 17.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 14.0,
+    "ent_share_2025release": 14.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 138.0,
+    "fatal_2025release": 138.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2010,
+    "claims_2023release": 222.1,
+    "claims_2025release": 222.1,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 117.0,
+    "rate_2025release": 117.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 195.9,
+    "people_2025release": 195.9,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 27.7,
+    "entitlement_2025release": 27.7,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 15.0,
+    "ent_rate_2025release": 15.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 12.0,
+    "ent_share_2025release": 12.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 135.0,
+    "fatal_2025release": 135.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2011,
+    "claims_2023release": 214.2,
+    "claims_2025release": 214.2,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 111.0,
+    "rate_2025release": 111.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 189.4,
+    "people_2025release": 189.4,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 25.2,
+    "entitlement_2025release": 25.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 13.0,
+    "ent_rate_2025release": 13.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 12.0,
+    "ent_share_2025release": 12.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 171.0,
+    "fatal_2025release": 171.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2012,
+    "claims_2023release": 209.6,
+    "claims_2025release": 209.6,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 110.0,
+    "rate_2025release": 110.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 185.4,
+    "people_2025release": 185.4,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 25.4,
+    "entitlement_2025release": 25.4,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 13.0,
+    "ent_rate_2025release": 13.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 12.0,
+    "ent_share_2025release": 12.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 102.0,
+    "fatal_2025release": 102.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2013,
+    "claims_2023release": 214.2,
+    "claims_2025release": 214.2,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 109.0,
+    "rate_2025release": 109.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 189.2,
+    "people_2025release": 189.2,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 26.8,
+    "entitlement_2025release": 26.8,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 14.0,
+    "ent_rate_2025release": 14.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 13.0,
+    "ent_share_2025release": 13.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 84.0,
+    "fatal_2025release": 84.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2014,
+    "claims_2023release": 223.1,
+    "claims_2025release": 223.1,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 109.0,
+    "rate_2025release": 109.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 197.2,
+    "people_2025release": 197.2,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 30.0,
+    "entitlement_2025release": 30.0,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 15.0,
+    "ent_rate_2025release": 15.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 13.0,
+    "ent_share_2025release": 13.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 108.0,
+    "fatal_2025release": 108.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2015,
+    "claims_2023release": 226.5,
+    "claims_2025release": 226.5,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 108.0,
+    "rate_2025release": 108.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 200.4,
+    "people_2025release": 200.4,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 32.2,
+    "entitlement_2025release": 32.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 15.0,
+    "ent_rate_2025release": 15.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 14.0,
+    "ent_share_2025release": 14.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 93.0,
+    "fatal_2025release": 93.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2016,
+    "claims_2023release": 230.7,
+    "claims_2025release": 230.7,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 105.0,
+    "rate_2025release": 105.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 204.5,
+    "people_2025release": 204.5,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 34.1,
+    "entitlement_2025release": 34.1,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 15.0,
+    "ent_rate_2025release": 15.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 15.0,
+    "ent_share_2025release": 15.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 105.0,
+    "fatal_2025release": 105.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2017,
+    "claims_2023release": 235.5,
+    "claims_2025release": 235.5,
+    "claims_diff": 0.0,
+    "claims_pct": 0.0,
+    "rate_2023release": 103.0,
+    "rate_2025release": 103.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 209.2,
+    "people_2025release": 209.2,
+    "people_diff": 0.0,
+    "people_pct": 0.0,
+    "entitlement_2023release": 36.5,
+    "entitlement_2025release": 36.5,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 16.0,
+    "ent_rate_2025release": 16.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 15.0,
+    "ent_share_2025release": 15.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 105.0,
+    "fatal_2025release": 105.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2018,
+    "claims_2023release": 242.3,
+    "claims_2025release": 242.6,
+    "claims_diff": 0.3,
+    "claims_pct": 0.12,
+    "rate_2023release": 103.0,
+    "rate_2025release": 103.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 215.4,
+    "people_2025release": 215.5,
+    "people_diff": 0.1,
+    "people_pct": 0.05,
+    "entitlement_2023release": 38.2,
+    "entitlement_2025release": 38.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 16.0,
+    "ent_rate_2025release": 16.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 16.0,
+    "ent_share_2025release": 16.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 93.0,
+    "fatal_2025release": 96.0,
+    "fatal_diff": 3.0,
+    "fatal_pct": 3.23
+   },
+   {
+    "year": 2019,
+    "claims_2023release": 242.2,
+    "claims_2025release": 242.4,
+    "claims_diff": 0.2,
+    "claims_pct": 0.08,
+    "rate_2023release": 100.0,
+    "rate_2025release": 101.0,
+    "rate_diff": 1.0,
+    "rate_pct": 1.0,
+    "people_2023release": 216.1,
+    "people_2025release": 216.3,
+    "people_diff": 0.2,
+    "people_pct": 0.09,
+    "entitlement_2023release": 40.2,
+    "entitlement_2025release": 40.2,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 17.0,
+    "ent_rate_2025release": 17.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 17.0,
+    "ent_share_2025release": 17.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 105.0,
+    "fatal_2025release": 108.0,
+    "fatal_diff": 3.0,
+    "fatal_pct": 2.86
+   },
+   {
+    "year": 2020,
+    "claims_2023release": 221.3,
+    "claims_2025release": 221.5,
+    "claims_diff": 0.2,
+    "claims_pct": 0.09,
+    "rate_2023release": 91.0,
+    "rate_2025release": 91.0,
+    "rate_diff": 0.0,
+    "rate_pct": 0.0,
+    "people_2023release": 199.1,
+    "people_2025release": 199.3,
+    "people_diff": 0.2,
+    "people_pct": 0.1,
+    "entitlement_2023release": 38.5,
+    "entitlement_2025release": 38.6,
+    "entitlement_diff": 0.1,
+    "entitlement_pct": 0.26,
+    "ent_rate_2023release": 16.0,
+    "ent_rate_2025release": 16.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 17.0,
+    "ent_share_2025release": 17.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 81.0,
+    "fatal_2025release": 81.0,
+    "fatal_diff": 0.0,
+    "fatal_pct": 0.0
+   },
+   {
+    "year": 2021,
+    "claims_2023release": 227.7,
+    "claims_2025release": 227.9,
+    "claims_diff": 0.2,
+    "claims_pct": 0.09,
+    "rate_2023release": 91.0,
+    "rate_2025release": 92.0,
+    "rate_diff": 1.0,
+    "rate_pct": 1.1,
+    "people_2023release": 204.2,
+    "people_2025release": 204.4,
+    "people_diff": 0.2,
+    "people_pct": 0.1,
+    "entitlement_2023release": 41.7,
+    "entitlement_2025release": 41.7,
+    "entitlement_diff": 0.0,
+    "entitlement_pct": 0.0,
+    "ent_rate_2023release": 17.0,
+    "ent_rate_2025release": 17.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 18.0,
+    "ent_share_2025release": 18.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 72.0,
+    "fatal_2025release": 69.0,
+    "fatal_diff": -3.0,
+    "fatal_pct": -4.17
+   },
+   {
+    "year": 2022,
+    "claims_2023release": 225.4,
+    "claims_2025release": 224.3,
+    "claims_diff": -1.1,
+    "claims_pct": -0.49,
+    "rate_2023release": 88.0,
+    "rate_2025release": 89.0,
+    "rate_diff": 1.0,
+    "rate_pct": 1.14,
+    "people_2023release": 202.7,
+    "people_2025release": 202.0,
+    "people_diff": -0.7,
+    "people_pct": -0.35,
+    "entitlement_2023release": 43.2,
+    "entitlement_2025release": 43.5,
+    "entitlement_diff": 0.3,
+    "entitlement_pct": 0.69,
+    "ent_rate_2023release": 17.0,
+    "ent_rate_2025release": 17.0,
+    "ent_rate_diff": 0.0,
+    "ent_rate_pct": 0.0,
+    "ent_share_2023release": 19.0,
+    "ent_share_2025release": 19.0,
+    "ent_share_diff": 0.0,
+    "ent_share_pct": 0.0,
+    "fatal_2023release": 81.0,
+    "fatal_2025release": 84.0,
+    "fatal_diff": 3.0,
+    "fatal_pct": 3.7
+   },
+   {
+    "year": 2023,
+    "claims_2023release": 226.6,
+    "claims_2025release": 228.7,
+    "claims_diff": 2.1,
+    "claims_pct": 0.93,
+    "rate_2023release": 86.0,
+    "rate_2025release": 88.0,
+    "rate_diff": 2.0,
+    "rate_pct": 2.33,
+    "people_2023release": 203.9,
+    "people_2025release": 205.9,
+    "people_diff": 2.0,
+    "people_pct": 0.98,
+    "entitlement_2023release": 43.2,
+    "entitlement_2025release": 47.1,
+    "entitlement_diff": 3.9,
+    "entitlement_pct": 9.03,
+    "ent_rate_2023release": 16.0,
+    "ent_rate_2025release": 18.0,
+    "ent_rate_diff": 2.0,
+    "ent_rate_pct": 12.5,
+    "ent_share_2023release": 19.0,
+    "ent_share_2025release": 21.0,
+    "ent_share_diff": 2.0,
+    "ent_share_pct": 10.53,
+    "fatal_2023release": 54.0,
+    "fatal_2025release": 84.0,
+    "fatal_diff": 30.0,
+    "fatal_pct": 55.56
+   }
+  ],
+  "summary": {
+   "claims": {
+    "n_years_changed": 6,
+    "changed_years": [
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "max_abs_diff": 2.1,
+    "details": [
+     [
+      2018,
+      0.3
+     ],
+     [
+      2019,
+      0.2
+     ],
+     [
+      2020,
+      0.2
+     ],
+     [
+      2021,
+      0.2
+     ],
+     [
+      2022,
+      -1.1
+     ],
+     [
+      2023,
+      2.1
+     ]
+    ]
+   },
+   "rate": {
+    "n_years_changed": 4,
+    "changed_years": [
+     2019,
+     2021,
+     2022,
+     2023
+    ],
+    "max_abs_diff": 2.0,
+    "details": [
+     [
+      2019,
+      1.0
+     ],
+     [
+      2021,
+      1.0
+     ],
+     [
+      2022,
+      1.0
+     ],
+     [
+      2023,
+      2.0
+     ]
+    ]
+   },
+   "people": {
+    "n_years_changed": 6,
+    "changed_years": [
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "max_abs_diff": 2.0,
+    "details": [
+     [
+      2018,
+      0.1
+     ],
+     [
+      2019,
+      0.2
+     ],
+     [
+      2020,
+      0.2
+     ],
+     [
+      2021,
+      0.2
+     ],
+     [
+      2022,
+      -0.7
+     ],
+     [
+      2023,
+      2.0
+     ]
+    ]
+   },
+   "entitlement": {
+    "n_years_changed": 3,
+    "changed_years": [
+     2020,
+     2022,
+     2023
+    ],
+    "max_abs_diff": 3.9,
+    "details": [
+     [
+      2020,
+      0.1
+     ],
+     [
+      2022,
+      0.3
+     ],
+     [
+      2023,
+      3.9
+     ]
+    ]
+   },
+   "ent_rate": {
+    "n_years_changed": 1,
+    "changed_years": [
+     2023
+    ],
+    "max_abs_diff": 2.0,
+    "details": [
+     [
+      2023,
+      2.0
+     ]
+    ]
+   },
+   "ent_share": {
+    "n_years_changed": 1,
+    "changed_years": [
+     2023
+    ],
+    "max_abs_diff": 2.0,
+    "details": [
+     [
+      2023,
+      2.0
+     ]
+    ]
+   },
+   "fatal": {
+    "n_years_changed": 5,
+    "changed_years": [
+     2018,
+     2019,
+     2021,
+     2022,
+     2023
+    ],
+    "max_abs_diff": 30.0,
+    "details": [
+     [
+      2018,
+      3.0
+     ],
+     [
+      2019,
+      3.0
+     ],
+     [
+      2021,
+      -3.0
+     ],
+     [
+      2022,
+      3.0
+     ],
+     [
+      2023,
+      30.0
+     ]
+    ]
+   }
+  }
+ },
+ "type_other_undefined_series": [
+  {
+   "year": 2002,
+   "other_undefined_k": 7.2,
+   "total_k": 258.4,
+   "share_pct": 2.79
+  },
+  {
+   "year": 2003,
+   "other_undefined_k": 7.4,
+   "total_k": 258.1,
+   "share_pct": 2.87
+  },
+  {
+   "year": 2004,
+   "other_undefined_k": 7.5,
+   "total_k": 261.1,
+   "share_pct": 2.87
+  },
+  {
+   "year": 2005,
+   "other_undefined_k": 7.8,
+   "total_k": 262.0,
+   "share_pct": 2.98
+  },
+  {
+   "year": 2006,
+   "other_undefined_k": 7.9,
+   "total_k": 253.6,
+   "share_pct": 3.12
+  },
+  {
+   "year": 2007,
+   "other_undefined_k": 8.0,
+   "total_k": 252.6,
+   "share_pct": 3.17
+  },
+  {
+   "year": 2008,
+   "other_undefined_k": 7.6,
+   "total_k": 243.5,
+   "share_pct": 3.12
+  },
+  {
+   "year": 2009,
+   "other_undefined_k": 7.1,
+   "total_k": 226.8,
+   "share_pct": 3.13
+  },
+  {
+   "year": 2010,
+   "other_undefined_k": 6.9,
+   "total_k": 222.1,
+   "share_pct": 3.11
+  },
+  {
+   "year": 2011,
+   "other_undefined_k": 7.1,
+   "total_k": 214.2,
+   "share_pct": 3.31
+  },
+  {
+   "year": 2012,
+   "other_undefined_k": 34.0,
+   "total_k": 209.6,
+   "share_pct": 16.22
+  },
+  {
+   "year": 2013,
+   "other_undefined_k": 34.7,
+   "total_k": 214.2,
+   "share_pct": 16.2
+  },
+  {
+   "year": 2014,
+   "other_undefined_k": 36.9,
+   "total_k": 223.1,
+   "share_pct": 16.54
+  },
+  {
+   "year": 2015,
+   "other_undefined_k": 9.3,
+   "total_k": 226.5,
+   "share_pct": 4.11
+  },
+  {
+   "year": 2016,
+   "other_undefined_k": 9.8,
+   "total_k": 230.7,
+   "share_pct": 4.25
+  },
+  {
+   "year": 2017,
+   "other_undefined_k": 10.3,
+   "total_k": 235.5,
+   "share_pct": 4.37
+  },
+  {
+   "year": 2018,
+   "other_undefined_k": 10.8,
+   "total_k": 242.6,
+   "share_pct": 4.45
+  },
+  {
+   "year": 2019,
+   "other_undefined_k": 11.3,
+   "total_k": 242.4,
+   "share_pct": 4.66
+  },
+  {
+   "year": 2020,
+   "other_undefined_k": 10.2,
+   "total_k": 221.5,
+   "share_pct": 4.6
+  },
+  {
+   "year": 2021,
+   "other_undefined_k": 10.9,
+   "total_k": 227.9,
+   "share_pct": 4.78
+  },
+  {
+   "year": 2022,
+   "other_undefined_k": 10.3,
+   "total_k": 224.3,
+   "share_pct": 4.59
+  },
+  {
+   "year": 2023,
+   "other_undefined_k": 11.3,
+   "total_k": 228.7,
+   "share_pct": 4.94
+  },
+  {
+   "year": 2024,
+   "other_undefined_k": 9.9,
+   "total_k": 212.5,
+   "share_pct": 4.66
+  },
+  {
+   "year": 2025,
+   "other_undefined_k": 9.1,
+   "total_k": 201.0,
+   "share_pct": 4.53
+  }
+ ],
+ "type_distribution_key_years": {
+  "2011": [
+   {
+    "type": "Soft tissue injury",
+    "claims_k": 130.2,
+    "share_pct": 60.78
+   },
+   {
+    "type": "Laceration, puncture, sting",
+    "claims_k": 43.4,
+    "share_pct": 20.26
+   },
+   {
+    "type": "Foreign body in orifice/eye",
+    "claims_k": 9.6,
+    "share_pct": 4.48
+   },
+   {
+    "type": "Fracture/dislocation",
+    "claims_k": 8.8,
+    "share_pct": 4.11
+   },
+   {
+    "type": "Other and undefined",
+    "claims_k": 7.1,
+    "share_pct": 3.31
+   },
+   {
+    "type": "Burns (burn, scald, corrosive injury)",
+    "claims_k": 4.1,
+    "share_pct": 1.91
+   },
+   {
+    "type": "Pain syndromes",
+    "claims_k": 2.1,
+    "share_pct": 0.98
+   },
+   {
+    "type": "Industrial deafness",
+    "claims_k": 2.0,
+    "share_pct": 0.93
+   },
+   {
+    "type": "Local inflammation",
+    "claims_k": 2.0,
+    "share_pct": 0.93
+   },
+   {
+    "type": "Dental injury",
+    "claims_k": 1.9,
+    "share_pct": 0.89
+   },
+   {
+    "type": "Concussion",
+    "claims_k": 1.1,
+    "share_pct": 0.51
+   },
+   {
+    "type": "Hernia",
+    "claims_k": 0.5,
+    "share_pct": 0.23
+   },
+   {
+    "type": "Amputation",
+    "claims_k": 0.4,
+    "share_pct": 0.19
+   },
+   {
+    "type": "Compression syndrome",
+    "claims_k": 0.3,
+    "share_pct": 0.14
+   },
+   {
+    "type": "Occupational disease",
+    "claims_k": 0.3,
+    "share_pct": 0.14
+   },
+   {
+    "type": "Inhalation/ingestion (non-gradual)",
+    "claims_k": 0.2,
+    "share_pct": 0.09
+   },
+   {
+    "type": "Trauma-induced hearing loss",
+    "claims_k": 0.1,
+    "share_pct": 0.05
+   }
+  ],
+  "2012": [
+   {
+    "type": "Soft tissue injury",
+    "claims_k": 109.3,
+    "share_pct": 52.15
+   },
+   {
+    "type": "Laceration, puncture, sting",
+    "claims_k": 37.6,
+    "share_pct": 17.94
+   },
+   {
+    "type": "Other and undefined",
+    "claims_k": 34.0,
+    "share_pct": 16.22
+   },
+   {
+    "type": "Foreign body in orifice/eye",
+    "claims_k": 9.2,
+    "share_pct": 4.39
+   },
+   {
+    "type": "Fracture/dislocation",
+    "claims_k": 7.6,
+    "share_pct": 3.63
+   },
+   {
+    "type": "Burns (burn, scald, corrosive injury)",
+    "claims_k": 3.5,
+    "share_pct": 1.67
+   },
+   {
+    "type": "Industrial deafness",
+    "claims_k": 1.9,
+    "share_pct": 0.91
+   },
+   {
+    "type": "Dental injury",
+    "claims_k": 1.7,
+    "share_pct": 0.81
+   },
+   {
+    "type": "Pain syndromes",
+    "claims_k": 1.5,
+    "share_pct": 0.72
+   },
+   {
+    "type": "Local inflammation",
+    "claims_k": 1.1,
+    "share_pct": 0.52
+   },
+   {
+    "type": "Concussion",
+    "claims_k": 1.0,
+    "share_pct": 0.48
+   },
+   {
+    "type": "Hernia",
+    "claims_k": 0.3,
+    "share_pct": 0.14
+   },
+   {
+    "type": "Amputation",
+    "claims_k": 0.3,
+    "share_pct": 0.14
+   },
+   {
+    "type": "Inhalation/ingestion (non-gradual)",
+    "claims_k": 0.2,
+    "share_pct": 0.1
+   },
+   {
+    "type": "Compression syndrome",
+    "claims_k": 0.2,
+    "share_pct": 0.1
+   },
+   {
+    "type": "Trauma-induced hearing loss",
+    "claims_k": 0.1,
+    "share_pct": 0.05
+   },
+   {
+    "type": "Occupational disease",
+    "claims_k": 0.1,
+    "share_pct": 0.05
+   }
+  ],
+  "2013": [
+   {
+    "type": "Soft tissue injury",
+    "claims_k": 112.1,
+    "share_pct": 52.33
+   },
+   {
+    "type": "Laceration, puncture, sting",
+    "claims_k": 38.8,
+    "share_pct": 18.11
+   },
+   {
+    "type": "Other and undefined",
+    "claims_k": 34.7,
+    "share_pct": 16.2
+   },
+   {
+    "type": "Foreign body in orifice/eye",
+    "claims_k": 8.7,
+    "share_pct": 4.06
+   },
+   {
+    "type": "Fracture/dislocation",
+    "claims_k": 7.7,
+    "share_pct": 3.59
+   },
+   {
+    "type": "Burns (burn, scald, corrosive injury)",
+    "claims_k": 3.5,
+    "share_pct": 1.63
+   },
+   {
+    "type": "Industrial deafness",
+    "claims_k": 1.8,
+    "share_pct": 0.84
+   },
+   {
+    "type": "Pain syndromes",
+    "claims_k": 1.7,
+    "share_pct": 0.79
+   },
+   {
+    "type": "Dental injury",
+    "claims_k": 1.5,
+    "share_pct": 0.7
+   },
+   {
+    "type": "Local inflammation",
+    "claims_k": 1.3,
+    "share_pct": 0.61
+   },
+   {
+    "type": "Concussion",
+    "claims_k": 0.9,
+    "share_pct": 0.42
+   },
+   {
+    "type": "Hernia",
+    "claims_k": 0.5,
+    "share_pct": 0.23
+   },
+   {
+    "type": "Amputation",
+    "claims_k": 0.3,
+    "share_pct": 0.14
+   },
+   {
+    "type": "Trauma-induced hearing loss",
+    "claims_k": 0.2,
+    "share_pct": 0.09
+   },
+   {
+    "type": "Inhalation/ingestion (non-gradual)",
+    "claims_k": 0.2,
+    "share_pct": 0.09
+   },
+   {
+    "type": "Compression syndrome",
+    "claims_k": 0.2,
+    "share_pct": 0.09
+   },
+   {
+    "type": "Occupational disease",
+    "claims_k": 0.2,
+    "share_pct": 0.09
+   }
+  ],
+  "2014": [
+   {
+    "type": "Soft tissue injury",
+    "claims_k": 116.2,
+    "share_pct": 52.08
+   },
+   {
+    "type": "Laceration, puncture, sting",
+    "claims_k": 39.8,
+    "share_pct": 17.84
+   },
+   {
+    "type": "Other and undefined",
+    "claims_k": 36.9,
+    "share_pct": 16.54
+   },
+   {
+    "type": "Foreign body in orifice/eye",
+    "claims_k": 8.3,
+    "share_pct": 3.72
+   },
+   {
+    "type": "Fracture/dislocation",
+    "claims_k": 8.0,
+    "share_pct": 3.59
+   },
+   {
+    "type": "Burns (burn, scald, corrosive injury)",
+    "claims_k": 3.4,
+    "share_pct": 1.52
+   },
+   {
+    "type": "Industrial deafness",
+    "claims_k": 2.7,
+    "share_pct": 1.21
+   },
+   {
+    "type": "Pain syndromes",
+    "claims_k": 1.8,
+    "share_pct": 0.81
+   },
+   {
+    "type": "Dental injury",
+    "claims_k": 1.7,
+    "share_pct": 0.76
+   },
+   {
+    "type": "Local inflammation",
+    "claims_k": 1.5,
+    "share_pct": 0.67
+   },
+   {
+    "type": "Concussion",
+    "claims_k": 1.1,
+    "share_pct": 0.49
+   },
+   {
+    "type": "Hernia",
+    "claims_k": 0.5,
+    "share_pct": 0.22
+   },
+   {
+    "type": "Amputation",
+    "claims_k": 0.3,
+    "share_pct": 0.13
+   },
+   {
+    "type": "Inhalation/ingestion (non-gradual)",
+    "claims_k": 0.3,
+    "share_pct": 0.13
+   },
+   {
+    "type": "Trauma-induced hearing loss",
+    "claims_k": 0.2,
+    "share_pct": 0.09
+   },
+   {
+    "type": "Compression syndrome",
+    "claims_k": 0.2,
+    "share_pct": 0.09
+   },
+   {
+    "type": "Occupational disease",
+    "claims_k": 0.2,
+    "share_pct": 0.09
+   }
+  ],
+  "2015": [
+   {
+    "type": "Soft tissue injury",
+    "claims_k": 140.2,
+    "share_pct": 61.9
+   },
+   {
+    "type": "Laceration, puncture, sting",
+    "claims_k": 43.3,
+    "share_pct": 19.12
+   },
+   {
+    "type": "Other and undefined",
+    "claims_k": 9.3,
+    "share_pct": 4.11
+   },
+   {
+    "type": "Fracture/dislocation",
+    "claims_k": 9.0,
+    "share_pct": 3.97
+   },
+   {
+    "type": "Foreign body in orifice/eye",
+    "claims_k": 8.5,
+    "share_pct": 3.75
+   },
+   {
+    "type": "Burns (burn, scald, corrosive injury)",
+    "claims_k": 3.8,
+    "share_pct": 1.68
+   },
+   {
+    "type": "Industrial deafness",
+    "claims_k": 3.5,
+    "share_pct": 1.55
+   },
+   {
+    "type": "Dental injury",
+    "claims_k": 1.8,
+    "share_pct": 0.79
+   },
+   {
+    "type": "Pain syndromes",
+    "claims_k": 1.7,
+    "share_pct": 0.75
+   },
+   {
+    "type": "Local inflammation",
+    "claims_k": 1.7,
+    "share_pct": 0.75
+   },
+   {
+    "type": "Concussion",
+    "claims_k": 1.5,
+    "share_pct": 0.66
+   },
+   {
+    "type": "Hernia",
+    "claims_k": 0.5,
+    "share_pct": 0.22
+   },
+   {
+    "type": "Amputation",
+    "claims_k": 0.4,
+    "share_pct": 0.18
+   },
+   {
+    "type": "Trauma-induced hearing loss",
+    "claims_k": 0.4,
+    "share_pct": 0.18
+   },
+   {
+    "type": "Compression syndrome",
+    "claims_k": 0.4,
+    "share_pct": 0.18
+   },
+   {
+    "type": "Inhalation/ingestion (non-gradual)",
+    "claims_k": 0.3,
+    "share_pct": 0.13
+   },
+   {
+    "type": "Occupational disease",
+    "claims_k": 0.3,
+    "share_pct": 0.13
+   }
+  ],
+  "2024": [
+   {
+    "type": "Soft tissue injury",
+    "claims_k": 140.6,
+    "share_pct": 66.16
+   },
+   {
+    "type": "Laceration, puncture, sting",
+    "claims_k": 33.8,
+    "share_pct": 15.91
+   },
+   {
+    "type": "Other and undefined",
+    "claims_k": 9.9,
+    "share_pct": 4.66
+   },
+   {
+    "type": "Fracture/dislocation",
+    "claims_k": 8.1,
+    "share_pct": 3.81
+   },
+   {
+    "type": "Foreign body in orifice/eye",
+    "claims_k": 5.3,
+    "share_pct": 2.49
+   },
+   {
+    "type": "Industrial deafness",
+    "claims_k": 4.2,
+    "share_pct": 1.98
+   },
+   {
+    "type": "Burns (burn, scald, corrosive injury)",
+    "claims_k": 2.7,
+    "share_pct": 1.27
+   },
+   {
+    "type": "Concussion",
+    "claims_k": 2.2,
+    "share_pct": 1.04
+   },
+   {
+    "type": "Dental injury",
+    "claims_k": 2.0,
+    "share_pct": 0.94
+   },
+   {
+    "type": "Local inflammation",
+    "claims_k": 1.0,
+    "share_pct": 0.47
+   },
+   {
+    "type": "Pain syndromes",
+    "claims_k": 0.7,
+    "share_pct": 0.33
+   },
+   {
+    "type": "Compression syndrome",
+    "claims_k": 0.5,
+    "share_pct": 0.24
+   },
+   {
+    "type": "Amputation",
+    "claims_k": 0.3,
+    "share_pct": 0.14
+   },
+   {
+    "type": "Trauma-induced hearing loss",
+    "claims_k": 0.3,
+    "share_pct": 0.14
+   },
+   {
+    "type": "Inhalation/ingestion (non-gradual)",
+    "claims_k": 0.3,
+    "share_pct": 0.14
+   },
+   {
+    "type": "Hernia",
+    "claims_k": 0.2,
+    "share_pct": 0.09
+   },
+   {
+    "type": "Occupational disease",
+    "claims_k": 0.2,
+    "share_pct": 0.09
+   }
+  ],
+  "2025": [
+   {
+    "type": "Soft tissue injury",
+    "claims_k": 134.2,
+    "share_pct": 66.77
+   },
+   {
+    "type": "Laceration, puncture, sting",
+    "claims_k": 31.8,
+    "share_pct": 15.82
+   },
+   {
+    "type": "Other and undefined",
+    "claims_k": 9.1,
+    "share_pct": 4.53
+   },
+   {
+    "type": "Fracture/dislocation",
+    "claims_k": 7.7,
+    "share_pct": 3.83
+   },
+   {
+    "type": "Foreign body in orifice/eye",
+    "claims_k": 4.8,
+    "share_pct": 2.39
+   },
+   {
+    "type": "Industrial deafness",
+    "claims_k": 3.7,
+    "share_pct": 1.84
+   },
+   {
+    "type": "Burns (burn, scald, corrosive injury)",
+    "claims_k": 2.5,
+    "share_pct": 1.24
+   },
+   {
+    "type": "Concussion",
+    "claims_k": 2.3,
+    "share_pct": 1.14
+   },
+   {
+    "type": "Dental injury",
+    "claims_k": 1.9,
+    "share_pct": 0.95
+   },
+   {
+    "type": "Local inflammation",
+    "claims_k": 0.8,
+    "share_pct": 0.4
+   },
+   {
+    "type": "Pain syndromes",
+    "claims_k": 0.5,
+    "share_pct": 0.25
+   },
+   {
+    "type": "Compression syndrome",
+    "claims_k": 0.4,
+    "share_pct": 0.2
+   },
+   {
+    "type": "Trauma-induced hearing loss",
+    "claims_k": 0.3,
+    "share_pct": 0.15
+   },
+   {
+    "type": "Inhalation/ingestion (non-gradual)",
+    "claims_k": 0.3,
+    "share_pct": 0.15
+   },
+   {
+    "type": "Amputation",
+    "claims_k": 0.2,
+    "share_pct": 0.1
+   },
+   {
+    "type": "Occupational disease",
+    "claims_k": 0.2,
+    "share_pct": 0.1
+   },
+   {
+    "type": "Hernia",
+    "claims_k": 0.1,
+    "share_pct": 0.05
+   }
+  ]
+ },
+ "industry_experimental": {
+  "total": {
+   "2002": 258.4,
+   "2003": 258.1,
+   "2004": 261.1,
+   "2005": 262.0,
+   "2006": 253.6,
+   "2007": 252.6,
+   "2008": 243.5,
+   "2009": 226.8,
+   "2010": 222.1,
+   "2011": 214.2,
+   "2012": 209.6,
+   "2013": 214.2,
+   "2014": 223.1,
+   "2015": 226.5,
+   "2016": 230.7,
+   "2017": 235.5,
+   "2018": 242.6,
+   "2019": 242.4,
+   "2020": 221.5,
+   "2021": 227.9,
+   "2022": 224.3,
+   "2023": 228.7,
+   "2024": 212.5,
+   "2025": 201.0
+  },
+  "not_specified_share_pct": {
+   "2002": 16.6,
+   "2003": 17.2,
+   "2004": 20.41,
+   "2005": 22.25,
+   "2006": 20.54,
+   "2007": 24.62,
+   "2008": 20.9,
+   "2009": 16.18,
+   "2010": 15.89,
+   "2011": 14.94,
+   "2012": 8.21,
+   "2013": 8.64,
+   "2014": 10.04,
+   "2015": 9.71,
+   "2016": 10.66,
+   "2017": 10.19,
+   "2018": 11.42,
+   "2019": 11.8,
+   "2020": 8.22,
+   "2021": 8.6,
+   "2022": 11.19,
+   "2023": 12.42,
+   "2024": 14.64,
+   "2025": 14.53
+  },
+  "admin_support": {
+   "2002": 8.1,
+   "2003": 8.2,
+   "2004": 7.7,
+   "2005": 7.4,
+   "2006": 7.5,
+   "2007": 7.0,
+   "2008": 4.1,
+   "2009": 3.1,
+   "2010": 3.1,
+   "2011": 3.2,
+   "2012": 3.3,
+   "2013": 3.4,
+   "2014": 3.3,
+   "2015": 3.4,
+   "2016": 3.3,
+   "2017": 3.7,
+   "2018": 3.8,
+   "2019": 3.9,
+   "2020": 3.7,
+   "2021": 3.7,
+   "2022": 9.6,
+   "2023": 9.3,
+   "2024": 8.0,
+   "2025": 7.1
+  },
+  "sum_minus_total_k": {
+   "2002": 14.6,
+   "2003": 12.2,
+   "2004": 11.7,
+   "2005": 12.0,
+   "2006": 12.0,
+   "2007": 0.1,
+   "2008": 0.1,
+   "2009": -0.1,
+   "2010": 0.0,
+   "2011": -0.1,
+   "2012": 0.0,
+   "2013": 0.0,
+   "2014": -0.3,
+   "2015": 0.1,
+   "2016": -0.1,
+   "2017": 0.1,
+   "2018": -0.2,
+   "2019": 0.1,
+   "2020": -0.2,
+   "2021": 0.1,
+   "2022": 0.1,
+   "2023": -0.1,
+   "2024": 0.0,
+   "2025": 0.1
+  },
+  "duplicate_rows_2002_2006": {
+   "2002": [
+    7.3,
+    7.3,
+    7.3
+   ],
+   "2003": [
+    6.2,
+    6.2,
+    6.2
+   ],
+   "2004": [
+    5.9,
+    5.9,
+    5.9
+   ],
+   "2005": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "2006": [
+    6.0,
+    6.0,
+    6.0
+   ]
+  }
+ },
+ "industry_2025_table2": {
+  "total": {
+   "male": 135.8,
+   "female": 64.8,
+   "total": 201.0,
+   "pct": 100.0,
+   "fte_k": 2569.0,
+   "rate": 78.0
+  },
+  "level1": [
+   {
+    "label": "Agriculture, forestry, and fishing",
+    "level": 1,
+    "male": 14.2,
+    "female": 4.0,
+    "total": 18.3,
+    "pct": 9.0,
+    "fte_k": 139.0,
+    "rate": 132.0
+   },
+   {
+    "label": "Mining",
+    "level": 1,
+    "male": 0.4,
+    "female": 0.0,
+    "total": 0.5,
+    "pct": 0.0,
+    "fte_k": 8.0,
+    "rate": 57.0
+   },
+   {
+    "label": "Manufacturing",
+    "level": 1,
+    "male": 20.6,
+    "female": 5.5,
+    "total": 26.2,
+    "pct": 13.0,
+    "fte_k": 232.0,
+    "rate": 113.0
+   },
+   {
+    "label": "Electricity, gas, water, and waste services",
+    "level": 1,
+    "male": 1.5,
+    "female": 0.3,
+    "total": 1.7,
+    "pct": 1.0,
+    "fte_k": 32.0,
+    "rate": 54.0
+   },
+   {
+    "label": "Construction",
+    "level": 1,
+    "male": 28.0,
+    "female": 1.3,
+    "total": 29.3,
+    "pct": 15.0,
+    "fte_k": 277.0,
+    "rate": 106.0
+   },
+   {
+    "label": "Wholesale trade",
+    "level": 1,
+    "male": 5.2,
+    "female": 1.7,
+    "total": 6.9,
+    "pct": 3.0,
+    "fte_k": 97.0,
+    "rate": 71.0
+   },
+   {
+    "label": "Retail trade",
+    "level": 1,
+    "male": 6.3,
+    "female": 5.7,
+    "total": 12.0,
+    "pct": 6.0,
+    "fte_k": 200.0,
+    "rate": 60.0
+   },
+   {
+    "label": "Accommodation and food services",
+    "level": 1,
+    "male": 3.2,
+    "female": 3.8,
+    "total": 7.1,
+    "pct": 4.0,
+    "fte_k": 126.0,
+    "rate": 56.0
+   },
+   {
+    "label": "Transport, postal, and warehousing",
+    "level": 1,
+    "male": 7.2,
+    "female": 2.0,
+    "total": 9.2,
+    "pct": 5.0,
+    "fte_k": 114.0,
+    "rate": 81.0
+   },
+   {
+    "label": "Information media and telecommunications",
+    "level": 1,
+    "male": 0.4,
+    "female": 0.2,
+    "total": 0.6,
+    "pct": 0.0,
+    "fte_k": 33.0,
+    "rate": 19.0
+   },
+   {
+    "label": "Financial and insurance services",
+    "level": 1,
+    "male": 0.4,
+    "female": 0.4,
+    "total": 0.8,
+    "pct": 0.0,
+    "fte_k": 99.0,
+    "rate": 8.0
+   },
+   {
+    "label": "Rental, hiring, and real estate services",
+    "level": 1,
+    "male": 2.1,
+    "female": 0.8,
+    "total": 2.9,
+    "pct": 1.0,
+    "fte_k": 59.0,
+    "rate": 49.0
+   },
+   {
+    "label": "Professional, scientific, and technical services",
+    "level": 1,
+    "male": 2.4,
+    "female": 1.8,
+    "total": 4.3,
+    "pct": 2.0,
+    "fte_k": 240.0,
+    "rate": 18.0
+   },
+   {
+    "label": "Administrative and support services",
+    "level": 1,
+    "male": 4.9,
+    "female": 2.2,
+    "total": 7.1,
+    "pct": 4.0,
+    "fte_k": 86.0,
+    "rate": 83.0
+   },
+   {
+    "label": "Public administration and safety",
+    "level": 1,
+    "male": 5.1,
+    "female": 2.2,
+    "total": 7.3,
+    "pct": 4.0,
+    "fte_k": 184.0,
+    "rate": 40.0
+   },
+   {
+    "label": "Education and training",
+    "level": 1,
+    "male": 2.1,
+    "female": 7.3,
+    "total": 9.5,
+    "pct": 5.0,
+    "fte_k": 192.0,
+    "rate": 49.0
+   },
+   {
+    "label": "Health care and social assistance",
+    "level": 1,
+    "male": 3.3,
+    "female": 12.8,
+    "total": 16.2,
+    "pct": 8.0,
+    "fte_k": 263.0,
+    "rate": 62.0
+   },
+   {
+    "label": "Arts and recreation services",
+    "level": 1,
+    "male": 3.9,
+    "female": 2.2,
+    "total": 6.1,
+    "pct": 3.0,
+    "fte_k": 49.0,
+    "rate": 123.0
+   },
+   {
+    "label": "Other services",
+    "level": 1,
+    "male": 4.1,
+    "female": 1.9,
+    "total": 5.9,
+    "pct": 3.0,
+    "fte_k": 117.0,
+    "rate": 51.0
+   },
+   {
+    "label": "Not specified",
+    "level": 1,
+    "male": 20.4,
+    "female": 8.7,
+    "total": 29.2,
+    "pct": 15.0,
+    "fte_k": 22.0,
+    "rate": null
+   }
+  ],
+  "level2": [],
+  "sum_level1_total_k": 201.1,
+  "not_specified": {
+   "label": "Not specified",
+   "level": 1,
+   "male": 20.4,
+   "female": 8.7,
+   "total": 29.2,
+   "pct": 15.0,
+   "fte_k": 22.0,
+   "rate": null
+  },
+  "not_specified_share_pct": 14.53,
+  "sum_level1_fte_k": 2569.0
+ },
+ "breakdowns_2025_table1": {
+  "Table 1": {
+   "items": [],
+   "sum_total_k": 0,
+   "n_items": 0
+  },
+  "Claims for work-related injuries in 2025(1)": {
+   "items": [],
+   "sum_total_k": 0,
+   "n_items": 0
+  },
+  "By ethnic group, geographic region, scene, body site, occupation, and type of payment": {
+   "items": [],
+   "sum_total_k": 0,
+   "n_items": 0
+  },
+  "Reported by 20 June 2026": {
+   "items": [],
+   "sum_total_k": 0,
+   "n_items": 0
+  },
+  "Ethnic group(5)": {
+   "items": [
+    {
+     "label": "European",
+     "male": 72.2,
+     "female": 30.2,
+     "total": 102.4,
+     "pct": 51.0,
+     "fte_k": 1700.0,
+     "rate": 60.0
+    },
+    {
+     "label": "Māori",
+     "male": 14.9,
+     "female": 6.5,
+     "total": 21.4,
+     "pct": 11.0,
+     "fte_k": 355.0,
+     "rate": 60.0
+    },
+    {
+     "label": "Pacific peoples",
+     "male": 9.9,
+     "female": 3.4,
+     "total": 13.3,
+     "pct": 7.0,
+     "fte_k": 165.0,
+     "rate": 80.0
+    },
+    {
+     "label": "Asian",
+     "male": 18.0,
+     "female": 8.4,
+     "total": 26.5,
+     "pct": 13.0,
+     "fte_k": 533.0,
+     "rate": 50.0
+    },
+    {
+     "label": "Other(6)",
+     "male": 7.5,
+     "female": 3.5,
+     "total": 11.0,
+     "pct": 5.0,
+     "fte_k": 76.0,
+     "rate": 146.0
+    },
+    {
+     "label": "Not specified(7)(8)",
+     "male": 19.4,
+     "female": 15.2,
+     "total": 34.9,
+     "pct": 17.0,
+     "fte_k": null,
+     "rate": null
+    }
+   ],
+   "sum_total_k": 209.5,
+   "n_items": 6
+  },
+  "Geographic region(9) where injury occurred": {
+   "items": [
+    {
+     "label": "Northland",
+     "male": 5.8,
+     "female": 2.7,
+     "total": 8.5,
+     "pct": 4.0,
+     "fte_k": 80.0,
+     "rate": 107.0
+    },
+    {
+     "label": "Auckland",
+     "male": 38.1,
+     "female": 19.0,
+     "total": 57.3,
+     "pct": 28.0,
+     "fte_k": 890.0,
+     "rate": 64.0
+    },
+    {
+     "label": "Waikato",
+     "male": 14.1,
+     "female": 6.9,
+     "total": 21.0,
+     "pct": 10.0,
+     "fte_k": 237.0,
+     "rate": 89.0
+    },
+    {
+     "label": "Bay of Plenty",
+     "male": 9.3,
+     "female": 4.2,
+     "total": 13.4,
+     "pct": 7.0,
+     "fte_k": 160.0,
+     "rate": 84.0
+    },
+    {
+     "label": "Gisborne/Hawke's Bay",
+     "male": 8.7,
+     "female": 3.5,
+     "total": 12.2,
+     "pct": 6.0,
+     "fte_k": 104.0,
+     "rate": 117.0
+    },
+    {
+     "label": "Taranaki",
+     "male": 3.6,
+     "female": 1.7,
+     "total": 5.4,
+     "pct": 3.0,
+     "fte_k": 58.0,
+     "rate": 93.0
+    },
+    {
+     "label": "Manawatū-Whanganui",
+     "male": 7.3,
+     "female": 3.3,
+     "total": 10.7,
+     "pct": 5.0,
+     "fte_k": 123.0,
+     "rate": 87.0
+    },
+    {
+     "label": "Wellington",
+     "male": 9.7,
+     "female": 5.2,
+     "total": 15.0,
+     "pct": 7.0,
+     "fte_k": 290.0,
+     "rate": 52.0
+    },
+    {
+     "label": "Tasman/Nelson/Marlborough/West Coast",
+     "male": 5.9,
+     "female": 2.5,
+     "total": 8.4,
+     "pct": 4.0,
+     "fte_k": 95.0,
+     "rate": 89.0
+    },
+    {
+     "label": "Canterbury",
+     "male": 18.3,
+     "female": 8.8,
+     "total": 27.1,
+     "pct": 13.0,
+     "fte_k": 346.0,
+     "rate": 78.0
+    },
+    {
+     "label": "Otago/Southland",
+     "male": 14.0,
+     "female": 6.6,
+     "total": 20.6,
+     "pct": 10.0,
+     "fte_k": 186.0,
+     "rate": 111.0
+    },
+    {
+     "label": "Other(10) and unspecified",
+     "male": 0.9,
+     "female": 0.4,
+     "total": 1.3,
+     "pct": 1.0,
+     "fte_k": null,
+     "rate": null
+    }
+   ],
+   "sum_total_k": 200.9,
+   "n_items": 12
+  },
+  "Scene of injury": {
+   "items": [
+    {
+     "label": "Home",
+     "male": 16.8,
+     "female": 8.9,
+     "total": 25.7,
+     "pct": 13.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "School",
+     "male": 0.9,
+     "female": 3.5,
+     "total": 4.4,
+     "pct": 2.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Place of medical treatment",
+     "male": 1.0,
+     "female": 3.4,
+     "total": 4.5,
+     "pct": 2.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Place of recreation or sports",
+     "male": 3.3,
+     "female": 1.6,
+     "total": 5.0,
+     "pct": 2.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Road or street",
+     "male": 3.2,
+     "female": 1.2,
+     "total": 4.4,
+     "pct": 2.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Commercial or service location",
+     "male": 47.2,
+     "female": 22.2,
+     "total": 69.5,
+     "pct": 35.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Industrial place",
+     "male": 34.8,
+     "female": 9.6,
+     "total": 44.6,
+     "pct": 22.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Farm",
+     "male": 9.6,
+     "female": 3.4,
+     "total": 13.0,
+     "pct": 6.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Other",
+     "male": 17.6,
+     "female": 10.0,
+     "total": 27.6,
+     "pct": 14.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Not specified",
+     "male": 1.4,
+     "female": 0.9,
+     "total": 2.4,
+     "pct": 1.0,
+     "fte_k": null,
+     "rate": null
+    }
+   ],
+   "sum_total_k": 201.1,
+   "n_items": 10
+  },
+  "Body site of injury(11)": {
+   "items": [
+    {
+     "label": "Head and neck",
+     "male": 22.7,
+     "female": 8.6,
+     "total": 31.3,
+     "pct": 16.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Thorax (including chest, heart, lung, upper back/spine)",
+     "male": 6.6,
+     "female": 3.2,
+     "total": 9.8,
+     "pct": 5.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Abdomen (including pelvis, kidney, lower back/spine)",
+     "male": 25.4,
+     "female": 12.8,
+     "total": 38.2,
+     "pct": 19.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Unspecified internal organ",
+     "male": 0.6,
+     "female": 0.3,
+     "total": 0.8,
+     "pct": 0.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Upper limb/shoulder, excluding hand/wrist",
+     "male": 20.6,
+     "female": 10.5,
+     "total": 31.2,
+     "pct": 16.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Wrist and hand",
+     "male": 26.0,
+     "female": 11.2,
+     "total": 37.3,
+     "pct": 19.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Lower limb, excluding ankle and foot",
+     "male": 17.0,
+     "female": 8.5,
+     "total": 25.6,
+     "pct": 13.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Ankle and foot",
+     "male": 10.4,
+     "female": 6.2,
+     "total": 16.7,
+     "pct": 8.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Multiple locations",
+     "male": 0.5,
+     "female": 0.2,
+     "total": 0.7,
+     "pct": 0.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Unobtainable",
+     "male": 5.9,
+     "female": 3.3,
+     "total": 9.2,
+     "pct": 5.0,
+     "fte_k": null,
+     "rate": null
+    }
+   ],
+   "sum_total_k": 200.8,
+   "n_items": 10
+  },
+  "Occupation(12)": {
+   "items": [
+    {
+     "label": "Legislators, administrators, and managers",
+     "male": 6.8,
+     "female": 4.8,
+     "total": 11.5,
+     "pct": 6.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Professionals",
+     "male": 6.5,
+     "female": 11.0,
+     "total": 17.5,
+     "pct": 9.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Technicians and associate professionals",
+     "male": 8.5,
+     "female": 9.1,
+     "total": 17.6,
+     "pct": 9.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Clerks",
+     "male": 2.7,
+     "female": 3.1,
+     "total": 5.7,
+     "pct": 3.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Service and sales workers",
+     "male": 10.9,
+     "female": 14.7,
+     "total": 25.7,
+     "pct": 13.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Agriculture and fishery workers",
+     "male": 20.6,
+     "female": 6.9,
+     "total": 27.5,
+     "pct": 14.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Trades workers",
+     "male": 30.4,
+     "female": 1.4,
+     "total": 31.8,
+     "pct": 16.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Plant and machine operators and assemblers",
+     "male": 25.3,
+     "female": 3.6,
+     "total": 28.9,
+     "pct": 14.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Elementary occupations",
+     "male": 14.2,
+     "female": 5.2,
+     "total": 19.4,
+     "pct": 10.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Not specified",
+     "male": 9.9,
+     "female": 5.2,
+     "total": 15.2,
+     "pct": 8.0,
+     "fte_k": null,
+     "rate": null
+    }
+   ],
+   "sum_total_k": 200.8,
+   "n_items": 10
+  },
+  "Type of payment(13)": {
+   "items": [
+    {
+     "label": "Work-related fatalities",
+     "male": null,
+     "female": null,
+     "total": 0.1,
+     "pct": 0.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Independence allowance/rehabilitation payments(14)",
+     "male": null,
+     "female": null,
+     "total": 19.2,
+     "pct": 10.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Loss of earnings compensation(15)",
+     "male": null,
+     "female": null,
+     "total": 25.1,
+     "pct": 13.0,
+     "fte_k": null,
+     "rate": null
+    },
+    {
+     "label": "Medical fees only",
+     "male": null,
+     "female": null,
+     "total": 156.6,
+     "pct": 78.0,
+     "fte_k": null,
+     "rate": null
+    }
+   ],
+   "sum_total_k": 201.0,
+   "n_items": 4
+  }
+ },
+ "breakdowns_2025_table3": {
+  "age": [
+   {
+    "label": "15–24",
+    "male": 19.9,
+    "female": 9.3,
+    "total": 29.2,
+    "pct_total": 15.0,
+    "fte_total": 288.0,
+    "rate_male": 127.0,
+    "rate_female": 71.0,
+    "rate_total": 101.0
+   },
+   {
+    "label": "25–34",
+    "male": 31.9,
+    "female": 13.7,
+    "total": 45.7,
+    "pct_total": 23.0,
+    "fte_total": 572.0,
+    "rate_male": 100.0,
+    "rate_female": 54.0,
+    "rate_total": 80.0
+   },
+   {
+    "label": "35–44",
+    "male": 28.2,
+    "female": 12.9,
+    "total": 41.3,
+    "pct_total": 21.0,
+    "fte_total": 599.0,
+    "rate_male": 86.0,
+    "rate_female": 48.0,
+    "rate_total": 69.0
+   },
+   {
+    "label": "45–54",
+    "male": 22.2,
+    "female": 12.7,
+    "total": 35.0,
+    "pct_total": 17.0,
+    "fte_total": 510.0,
+    "rate_male": 83.0,
+    "rate_female": 53.0,
+    "rate_total": 69.0
+   },
+   {
+    "label": "55–64",
+    "male": 21.9,
+    "female": 12.1,
+    "total": 34.0,
+    "pct_total": 17.0,
+    "fte_total": 432.0,
+    "rate_male": 94.0,
+    "rate_female": 60.0,
+    "rate_total": 79.0
+   },
+   {
+    "label": "65–74",
+    "male": 9.7,
+    "female": 3.6,
+    "total": 13.2,
+    "pct_total": 7.0,
+    "fte_total": 145.0,
+    "rate_male": 112.0,
+    "rate_female": 61.0,
+    "rate_total": 91.0
+   },
+   {
+    "label": "75 and over",
+    "male": 2.1,
+    "female": 0.5,
+    "total": 2.6,
+    "pct_total": 1.0,
+    "fte_total": 22.0,
+    "rate_male": 142.0,
+    "rate_female": 65.0,
+    "rate_total": 116.0
+   },
+   {
+    "label": "Other and unspecified(6)",
+    "male": 0.0,
+    "female": 0.0,
+    "total": 0.1,
+    "pct_total": 0.0,
+    "fte_total": null,
+    "rate_male": null,
+    "rate_female": null,
+    "rate_total": null
+   }
+  ],
+  "employment": [
+   {
+    "label": "Employee",
+    "male": 114.2,
+    "female": 59.5,
+    "total": 174.1,
+    "fte_total": 2282.0,
+    "rate_total": 76.0
+   },
+   {
+    "label": "Self-employed",
+    "male": 21.6,
+    "female": 5.2,
+    "total": 26.8,
+    "fte_total": 287.0,
+    "rate_total": 93.0
+   },
+   {
+    "label": "Other(8)",
+    "male": 0.0,
+    "female": 0.0,
+    "total": 0.0,
+    "fte_total": null,
+    "rate_total": null
+   }
+  ],
+  "sum_age_k": 201.1,
+  "sum_emp_k": 200.9
+ },
+ "fatal_breakdowns": {
+  "2025_provisional_2025": {
+   "Sex": {
+    "items": [
+     {
+      "label": "Male",
+      "count": 51.0,
+      "pct": 89.0
+     },
+     {
+      "label": "Female",
+      "count": 6.0,
+      "pct": 11.0
+     }
+    ],
+    "sum_count": 57.0
+   },
+   "Age group (years) at date of injury": {
+    "items": [
+     {
+      "label": "15–24",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "25–34",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "35–44",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "45–54",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "55–64",
+      "count": 15.0,
+      "pct": 26.0
+     },
+     {
+      "label": "65–74",
+      "count": 12.0,
+      "pct": 21.0
+     },
+     {
+      "label": "75 and over",
+      "count": 18.0,
+      "pct": 32.0
+     }
+    ],
+    "sum_count": 57.0
+   },
+   "Ethnic group(5)": {
+    "items": [
+     {
+      "label": "European",
+      "count": 42.0,
+      "pct": 74.0
+     },
+     {
+      "label": "Māori",
+      "count": 9.0,
+      "pct": 16.0
+     },
+     {
+      "label": "Pacific peoples",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Asian",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Other(6)",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Not specified(7)",
+      "count": 3.0,
+      "pct": 5.0
+     }
+    ],
+    "sum_count": 57.0
+   },
+   "Geographic region(8) where injury occurred": {
+    "items": [
+     {
+      "label": "Northland",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Auckland",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Waikato",
+      "count": 9.0,
+      "pct": 16.0
+     },
+     {
+      "label": "Bay of Plenty",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Gisborne/Hawke's Bay",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Taranaki",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Manawatū-Whanganui",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Wellington",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Tasman/Nelson/Marlborough/West Coast",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Canterbury",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Otago/Southland",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Other(9) and not specified",
+      "count": 6.0,
+      "pct": 11.0
+     }
+    ],
+    "sum_count": 57.0
+   },
+   "Industry(10)": {
+    "items": [
+     {
+      "label": "Agriculture, forestry, and fishing",
+      "count": 9.0,
+      "pct": 16.0
+     },
+     {
+      "label": "Mining",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Manufacturing",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Electricity, gas, water, and waste services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Construction",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Wholesale trade",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Retail trade",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Accommodation and food services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Transport, postal, and warehousing",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Information media and telecommunications",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Financial and insurance services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Rental, hiring, and real estate services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Professional, scientific, and technical services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Administrative and support services",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Public administration and safety",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Education and training",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Health care and social assistance",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Arts and recreation services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Other services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Not specified",
+      "count": 27.0,
+      "pct": 47.0
+     }
+    ],
+    "sum_count": 54.0
+   },
+   "Occupation(11)": {
+    "items": [
+     {
+      "label": "Legislators, administrators, and managers",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Professionals",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Technicians and associate professionals",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Clerks",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Service and sales workers",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Agriculture and fishery workers",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Trades workers",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Plant and machine operators and assemblers",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Elementary occupations",
+      "count": 3.0,
+      "pct": 5.0
+     },
+     {
+      "label": "Not specified",
+      "count": 36.0,
+      "pct": 63.0
+     }
+    ],
+    "sum_count": 63.0
+   }
+  },
+  "2025_final_2024": {
+   "Sex": {
+    "items": [
+     {
+      "label": "Male",
+      "count": 72.0,
+      "pct": 104.0
+     },
+     {
+      "label": "Female",
+      "count": 0.0,
+      "pct": 0.0
+     }
+    ],
+    "sum_count": 72.0
+   },
+   "Age group (years) at date of injury": {
+    "items": [
+     {
+      "label": "15–24",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "25–34",
+      "count": 6.0,
+      "pct": 9.0
+     },
+     {
+      "label": "35–44",
+      "count": 12.0,
+      "pct": 17.0
+     },
+     {
+      "label": "45–54",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "55–64",
+      "count": 15.0,
+      "pct": 22.0
+     },
+     {
+      "label": "65–74",
+      "count": 12.0,
+      "pct": 17.0
+     },
+     {
+      "label": "75 and over",
+      "count": 21.0,
+      "pct": 30.0
+     }
+    ],
+    "sum_count": 69.0
+   },
+   "Ethnic group(5)": {
+    "items": [
+     {
+      "label": "European",
+      "count": 57.0,
+      "pct": 83.0
+     },
+     {
+      "label": "Māori",
+      "count": 9.0,
+      "pct": 13.0
+     },
+     {
+      "label": "Pacific peoples",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Asian",
+      "count": 6.0,
+      "pct": 9.0
+     },
+     {
+      "label": "Other(6)",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Not specified(7)",
+      "count": 0.0,
+      "pct": 0.0
+     }
+    ],
+    "sum_count": 75.0
+   },
+   "Geographic region(8) where injury occurred": {
+    "items": [
+     {
+      "label": "Northland",
+      "count": 9.0,
+      "pct": 13.0
+     },
+     {
+      "label": "Auckland",
+      "count": 6.0,
+      "pct": 9.0
+     },
+     {
+      "label": "Waikato",
+      "count": 9.0,
+      "pct": 13.0
+     },
+     {
+      "label": "Bay of Plenty",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Gisborne/Hawke's Bay",
+      "count": 6.0,
+      "pct": 9.0
+     },
+     {
+      "label": "Taranaki",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Manawatū-Whanganui",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Wellington",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Tasman/Nelson/Marlborough/West Coast",
+      "count": 6.0,
+      "pct": 9.0
+     },
+     {
+      "label": "Canterbury",
+      "count": 9.0,
+      "pct": 13.0
+     },
+     {
+      "label": "Otago/Southland",
+      "count": 9.0,
+      "pct": 13.0
+     },
+     {
+      "label": "Other(9) and not specified",
+      "count": 6.0,
+      "pct": 9.0
+     }
+    ],
+    "sum_count": 72.0
+   },
+   "Industry(10)": {
+    "items": [
+     {
+      "label": "Agriculture, forestry, and fishing",
+      "count": 6.0,
+      "pct": 9.0
+     },
+     {
+      "label": "Mining",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Manufacturing",
+      "count": 6.0,
+      "pct": 9.0
+     },
+     {
+      "label": "Electricity, gas, water, and waste services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Construction",
+      "count": 6.0,
+      "pct": 9.0
+     },
+     {
+      "label": "Wholesale trade",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Retail trade",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Accommodation and food services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Transport, postal, and warehousing",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Information media and telecommunications",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Financial and insurance services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Rental, hiring, and real estate services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Professional, scientific, and technical services",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Administrative and support services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Public administration and safety",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Education and training",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Health care and social assistance",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Arts and recreation services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Other services",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Not specified",
+      "count": 33.0,
+      "pct": 48.0
+     }
+    ],
+    "sum_count": 63.0
+   },
+   "Occupation(11)": {
+    "items": [
+     {
+      "label": "Legislators, administrators, and managers",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Professionals",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Technicians and associate professionals",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Clerks",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Service and sales workers",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Agriculture and fishery workers",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Trades workers",
+      "count": 6.0,
+      "pct": 9.0
+     },
+     {
+      "label": "Plant and machine operators and assemblers",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Elementary occupations",
+      "count": 6.0,
+      "pct": 9.0
+     },
+     {
+      "label": "Not specified",
+      "count": 48.0,
+      "pct": 70.0
+     }
+    ],
+    "sum_count": 69.0
+   }
+  },
+  "2025_final_2023": {
+   "Sex": {
+    "items": [
+     {
+      "label": "Male",
+      "count": 78.0,
+      "pct": 93.0
+     },
+     {
+      "label": "Female",
+      "count": 9.0,
+      "pct": 11.0
+     }
+    ],
+    "sum_count": 87.0
+   },
+   "Age group (years) at date of injury": {
+    "items": [
+     {
+      "label": "15–24",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "25–34",
+      "count": 6.0,
+      "pct": 7.0
+     },
+     {
+      "label": "35–44",
+      "count": 9.0,
+      "pct": 11.0
+     },
+     {
+      "label": "45–54",
+      "count": 6.0,
+      "pct": 7.0
+     },
+     {
+      "label": "55–64",
+      "count": 12.0,
+      "pct": 14.0
+     },
+     {
+      "label": "65–74",
+      "count": 18.0,
+      "pct": 21.0
+     },
+     {
+      "label": "75 and over",
+      "count": 27.0,
+      "pct": 32.0
+     }
+    ],
+    "sum_count": 78.0
+   },
+   "Ethnic group(5)": {
+    "items": [
+     {
+      "label": "European",
+      "count": 54.0,
+      "pct": 64.0
+     },
+     {
+      "label": "Māori",
+      "count": 12.0,
+      "pct": 14.0
+     },
+     {
+      "label": "Pacific peoples",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Asian",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Other(6)",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Not specified(7)",
+      "count": 6.0,
+      "pct": 7.0
+     }
+    ],
+    "sum_count": 81.0
+   },
+   "Geographic region(8) where injury occurred": {
+    "items": [
+     {
+      "label": "Northland",
+      "count": 9.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Auckland",
+      "count": 21.0,
+      "pct": 25.0
+     },
+     {
+      "label": "Waikato",
+      "count": 12.0,
+      "pct": 14.0
+     },
+     {
+      "label": "Bay of Plenty",
+      "count": 6.0,
+      "pct": 7.0
+     },
+     {
+      "label": "Gisborne/Hawke's Bay",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Taranaki",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Manawatū-Whanganui",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Wellington",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Tasman/Nelson/Marlborough/West Coast",
+      "count": 6.0,
+      "pct": 7.0
+     },
+     {
+      "label": "Canterbury",
+      "count": 9.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Otago/Southland",
+      "count": 9.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Other(9) and not specified",
+      "count": 3.0,
+      "pct": 4.0
+     }
+    ],
+    "sum_count": 84.0
+   },
+   "Industry(10)": {
+    "items": [
+     {
+      "label": "Agriculture, forestry, and fishing",
+      "count": 9.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Mining",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Manufacturing",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Electricity, gas, water, and waste services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Construction",
+      "count": 15.0,
+      "pct": 18.0
+     },
+     {
+      "label": "Wholesale trade",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Retail trade",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Accommodation and food services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Transport, postal, and warehousing",
+      "count": 6.0,
+      "pct": 7.0
+     },
+     {
+      "label": "Information media and telecommunications",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Financial and insurance services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Rental, hiring, and real estate services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Professional, scientific, and technical services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Administrative and support services",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Public administration and safety",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Education and training",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Health care and social assistance",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Arts and recreation services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Other services",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Not specified",
+      "count": 36.0,
+      "pct": 43.0
+     }
+    ],
+    "sum_count": 78.0
+   },
+   "Occupation(11)": {
+    "items": [
+     {
+      "label": "Legislators, administrators, and managers",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Professionals",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Technicians and associate professionals",
+      "count": 3.0,
+      "pct": 4.0
+     },
+     {
+      "label": "Clerks",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Service and sales workers",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Agriculture and fishery workers",
+      "count": 9.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Trades workers",
+      "count": 12.0,
+      "pct": 14.0
+     },
+     {
+      "label": "Plant and machine operators and assemblers",
+      "count": 12.0,
+      "pct": 14.0
+     },
+     {
+      "label": "Elementary occupations",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Not specified",
+      "count": 48.0,
+      "pct": 57.0
+     }
+    ],
+    "sum_count": 87.0
+   }
+  },
+  "2023_provisional_2023": {
+   "Sex": {
+    "items": [
+     {
+      "label": "Male",
+      "count": 48.0,
+      "pct": 89.0
+     },
+     {
+      "label": "Female",
+      "count": 6.0,
+      "pct": 11.0
+     }
+    ],
+    "sum_count": 54.0
+   },
+   "Age group (years) at date of injury": {
+    "items": [
+     {
+      "label": "15–24",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "25–34",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "35–44",
+      "count": 12.0,
+      "pct": 22.0
+     },
+     {
+      "label": "45–54",
+      "count": 9.0,
+      "pct": 17.0
+     },
+     {
+      "label": "55–64",
+      "count": 9.0,
+      "pct": 17.0
+     },
+     {
+      "label": "65–74",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "75 and over",
+      "count": 12.0,
+      "pct": 22.0
+     }
+    ],
+    "sum_count": 57.0
+   },
+   "Ethnic group(5)": {
+    "items": [
+     {
+      "label": "European",
+      "count": 30.0,
+      "pct": 56.0
+     },
+     {
+      "label": "Māori",
+      "count": 12.0,
+      "pct": 22.0
+     },
+     {
+      "label": "Pacific peoples",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Asian",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Other(6)",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Not specified(7)",
+      "count": 3.0,
+      "pct": 6.0
+     }
+    ],
+    "sum_count": 54.0
+   },
+   "Geographic region(8) where injury occurred": {
+    "items": [
+     {
+      "label": "Northland",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Auckland",
+      "count": 12.0,
+      "pct": 22.0
+     },
+     {
+      "label": "Waikato",
+      "count": 9.0,
+      "pct": 17.0
+     },
+     {
+      "label": "Bay of Plenty",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Gisborne/Hawke's Bay",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Taranaki",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Manawatu-Wanganui",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Wellington",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Tasman/Nelson/Marlborough/West Coast",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Canterbury",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Otago/Southland",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Other(9) and not specified",
+      "count": 0.0,
+      "pct": 0.0
+     }
+    ],
+    "sum_count": 54.0
+   },
+   "Industry(10)": {
+    "items": [
+     {
+      "label": "Agriculture, forestry, and fishing",
+      "count": 9.0,
+      "pct": 17.0
+     },
+     {
+      "label": "Mining",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Manufacturing",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Electricity, gas, water, and waste services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Construction",
+      "count": 12.0,
+      "pct": 22.0
+     },
+     {
+      "label": "Wholesale trade",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Retail trade",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Accommodation and food services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Transport, postal, and warehousing",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Information media and telecommunications",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Financial and insurance services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Rental, hiring, and real estate services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Professional, scientific, and technical services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Administrative and support services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Public administration and safety",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Education and training",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Health care and social assistance",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Arts and recreation services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Other services",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Not specified",
+      "count": 21.0,
+      "pct": 39.0
+     }
+    ],
+    "sum_count": 57.0
+   },
+   "Occupation(11)": {
+    "items": [
+     {
+      "label": "Legislators, administrators, and managers",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Professionals",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Technicians and associate professionals",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Clerks",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Service and sales workers",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Agriculture and fishery workers",
+      "count": 6.0,
+      "pct": 11.0
+     },
+     {
+      "label": "Trades workers",
+      "count": 3.0,
+      "pct": 6.0
+     },
+     {
+      "label": "Plant and machine operators and assemblers",
+      "count": 9.0,
+      "pct": 17.0
+     },
+     {
+      "label": "Elementary occupations",
+      "count": 0.0,
+      "pct": 0.0
+     },
+     {
+      "label": "Not specified",
+      "count": 27.0,
+      "pct": 50.0
+     }
+    ],
+    "sum_count": 54.0
+   }
+  }
+ },
+ "fatal_totals": {
+  "2023_release_provisional_2023": {
+   "count": 54.0,
+   "pct": 100.0,
+   "rate": 2.0
+  },
+  "2023_release_final_2022": {
+   "count": 81.0,
+   "pct": 100.0,
+   "rate": 3.0
+  },
+  "2025_release_final_2023": {
+   "count": 84.0,
+   "pct": 100.0,
+   "rate": 3.0
+  },
+  "2025_release_final_2024": {
+   "count": 69.0,
+   "pct": 100.0,
+   "rate": 3.0
+  },
+  "2025_release_provisional_2025": {
+   "count": 57.0,
+   "pct": 100.0,
+   "rate": 2.0
+  }
+ },
+ "year_table_totals": {
+  "2025_provisional_2025": {
+   "t1_total": {
+    "male": 135.8,
+    "female": 64.8,
+    "total": 201.0,
+    "pct": 100.0,
+    "fte_k": 2569.0,
+    "rate": 78.0
+   },
+   "t2_total": {
+    "male": 135.8,
+    "female": 64.8,
+    "total": 201.0,
+    "pct": 100.0,
+    "fte_k": 2569.0,
+    "rate": 78.0
+   },
+   "t3_total": {
+    "male": 135.8,
+    "female": 64.8,
+    "total": 201.0,
+    "pct_male": 68.0,
+    "pct_female": 32.0,
+    "pct_total": 100.0,
+    "fte_male": 1405.0,
+    "fte_female": 1164.0,
+    "fte_total": 2569.0,
+    "rate_male": 97.0,
+    "rate_female": 56.0,
+    "rate_total": 78.0
+   },
+   "t7_total": {
+    "count": 57.0,
+    "pct": 100.0,
+    "rate": 2.0
+   },
+   "reported_by_t1": "Reported by 20 June 2026"
+  },
+  "2025_final_2024": {
+   "t1_total": {
+    "male": 143.9,
+    "female": 68.2,
+    "total": 212.5,
+    "pct": 100.0,
+    "fte_k": 2593.0,
+    "rate": 82.0
+   },
+   "t2_total": {
+    "male": 143.9,
+    "female": 68.2,
+    "total": 212.5,
+    "pct": 100.0,
+    "fte_k": 2593.0,
+    "rate": 82.0
+   },
+   "t3_total": {
+    "male": 143.9,
+    "female": 68.2,
+    "total": 212.5,
+    "pct_male": 68.0,
+    "pct_female": 32.0,
+    "pct_total": 100.0,
+    "fte_male": 1424.0,
+    "fte_female": 1169.0,
+    "fte_total": 2593.0,
+    "rate_male": 101.0,
+    "rate_female": 58.0,
+    "rate_total": 82.0
+   },
+   "t7_total": {
+    "count": 69.0,
+    "pct": 100.0,
+    "rate": 3.0
+   },
+   "reported_by_t1": "Reported by 20 June 2026"
+  },
+  "2025_final_2023": {
+   "t1_total": {
+    "male": 156.4,
+    "female": 72.0,
+    "total": 228.7,
+    "pct": 100.0,
+    "fte_k": 2600.0,
+    "rate": 88.0
+   },
+   "t2_total": {
+    "male": 156.4,
+    "female": 72.0,
+    "total": 228.7,
+    "pct": 100.0,
+    "fte_k": 2600.0,
+    "rate": 88.0
+   },
+   "t3_total": {
+    "male": 156.4,
+    "female": 72.0,
+    "total": 228.7,
+    "pct_male": 68.0,
+    "pct_female": 31.0,
+    "pct_total": 100.0,
+    "fte_male": 1435.0,
+    "fte_female": 1165.0,
+    "fte_total": 2600.0,
+    "rate_male": 109.0,
+    "rate_female": 62.0,
+    "rate_total": 88.0
+   },
+   "t7_total": {
+    "count": 84.0,
+    "pct": 100.0,
+    "rate": 3.0
+   },
+   "reported_by_t1": "Reported by 20 June 2026"
+  },
+  "2023_final_2022": {
+   "t1_total": {
+    "male": 155.4,
+    "female": 69.9,
+    "total": 225.4,
+    "pct": 100.0,
+    "fte_k": 2548.0,
+    "rate": 88.0
+   },
+   "t2_total": {
+    "male": 155.4,
+    "female": 69.9,
+    "total": 225.4,
+    "pct": 100.0,
+    "fte_k": 2548.0,
+    "rate": 88.0
+   },
+   "t3_total": {
+    "male": 155.4,
+    "female": 69.9,
+    "total": 225.4,
+    "pct_male": 69.0,
+    "pct_female": 31.0,
+    "pct_total": 100.0,
+    "fte_male": 1401.0,
+    "fte_female": 1147.0,
+    "fte_total": 2548.0,
+    "rate_male": 111.0,
+    "rate_female": 61.0,
+    "rate_total": 88.0
+   },
+   "t7_total": {
+    "count": 81.0,
+    "pct": 100.0,
+    "rate": 3.0
+   },
+   "reported_by_t1": "Reported by 20 June 2024"
+  },
+  "2023_provisional_2023": {
+   "t1_total": {
+    "male": 155.0,
+    "female": 71.3,
+    "total": 226.6,
+    "pct": 100.0,
+    "fte_k": 2627.0,
+    "rate": 86.0
+   },
+   "t2_total": {
+    "male": 155.0,
+    "female": 71.3,
+    "total": 226.6,
+    "pct": 100.0,
+    "fte_k": 2627.0,
+    "rate": 86.0
+   },
+   "t3_total": {
+    "male": 155.0,
+    "female": 71.3,
+    "total": 226.6,
+    "pct_male": 68.0,
+    "pct_female": 31.0,
+    "pct_total": 100.0,
+    "fte_male": 1449.0,
+    "fte_female": 1178.0,
+    "fte_total": 2627.0,
+    "rate_male": 107.0,
+    "rate_female": 60.0,
+    "rate_total": 86.0
+   },
+   "t7_total": {
+    "count": 54.0,
+    "pct": 100.0,
+    "rate": 2.0
+   },
+   "reported_by_t1": "Reported by 20 June 2024"
+  }
+ },
+ "type_series_counts_2025release": [
+  {
+   "type": "Soft tissue injury",
+   "year": 2002,
+   "claims_k": 137.4
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2003,
+   "claims_k": 140.7
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2004,
+   "claims_k": 144.0
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2005,
+   "claims_k": 147.0
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2006,
+   "claims_k": 144.5
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2007,
+   "claims_k": 145.7
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2008,
+   "claims_k": 142.6
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2009,
+   "claims_k": 135.0
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2010,
+   "claims_k": 132.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2011,
+   "claims_k": 130.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2012,
+   "claims_k": 109.3
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2013,
+   "claims_k": 112.1
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2014,
+   "claims_k": 116.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2015,
+   "claims_k": 140.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2016,
+   "claims_k": 142.9
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2017,
+   "claims_k": 147.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2018,
+   "claims_k": 153.4
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2019,
+   "claims_k": 154.9
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2020,
+   "claims_k": 143.9
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2021,
+   "claims_k": 148.3
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2022,
+   "claims_k": 146.5
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2023,
+   "claims_k": 149.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2024,
+   "claims_k": 140.6
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2025,
+   "claims_k": 134.2
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2002,
+   "claims_k": 54.9
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2003,
+   "claims_k": 53.4
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2004,
+   "claims_k": 53.2
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2005,
+   "claims_k": 53.8
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2006,
+   "claims_k": 50.6
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2007,
+   "claims_k": 49.7
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2008,
+   "claims_k": 47.0
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2009,
+   "claims_k": 42.2
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2010,
+   "claims_k": 44.2
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2011,
+   "claims_k": 43.4
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2012,
+   "claims_k": 37.6
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2013,
+   "claims_k": 38.8
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2014,
+   "claims_k": 39.8
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2015,
+   "claims_k": 43.3
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2016,
+   "claims_k": 43.9
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2017,
+   "claims_k": 44.0
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2018,
+   "claims_k": 44.6
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2019,
+   "claims_k": 43.4
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2020,
+   "claims_k": 38.1
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2021,
+   "claims_k": 39.6
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2022,
+   "claims_k": 37.8
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2023,
+   "claims_k": 37.6
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2024,
+   "claims_k": 33.8
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2025,
+   "claims_k": 31.8
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2002,
+   "claims_k": 18.1
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2003,
+   "claims_k": 16.7
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2004,
+   "claims_k": 16.4
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2005,
+   "claims_k": 15.1
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2006,
+   "claims_k": 14.1
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2007,
+   "claims_k": 13.2
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2008,
+   "claims_k": 11.4
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2009,
+   "claims_k": 10.5
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2010,
+   "claims_k": 10.3
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2011,
+   "claims_k": 9.6
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2012,
+   "claims_k": 9.2
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2013,
+   "claims_k": 8.7
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2014,
+   "claims_k": 8.3
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2015,
+   "claims_k": 8.5
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2016,
+   "claims_k": 8.2
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2017,
+   "claims_k": 8.1
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2018,
+   "claims_k": 7.9
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2019,
+   "claims_k": 7.7
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2020,
+   "claims_k": 6.7
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2021,
+   "claims_k": 6.6
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2022,
+   "claims_k": 6.3
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2023,
+   "claims_k": 5.8
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2024,
+   "claims_k": 5.3
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2025,
+   "claims_k": 4.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2002,
+   "claims_k": 10.3
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2003,
+   "claims_k": 10.1
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2004,
+   "claims_k": 10.3
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2005,
+   "claims_k": 9.9
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2006,
+   "claims_k": 9.4
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2007,
+   "claims_k": 9.5
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2008,
+   "claims_k": 9.3
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2009,
+   "claims_k": 8.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2010,
+   "claims_k": 8.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2011,
+   "claims_k": 8.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2012,
+   "claims_k": 7.6
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2013,
+   "claims_k": 7.7
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2014,
+   "claims_k": 8.0
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2015,
+   "claims_k": 9.0
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2016,
+   "claims_k": 8.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2017,
+   "claims_k": 9.2
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2018,
+   "claims_k": 9.3
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2019,
+   "claims_k": 9.2
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2020,
+   "claims_k": 8.2
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2021,
+   "claims_k": 8.5
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2022,
+   "claims_k": 8.7
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2023,
+   "claims_k": 8.7
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2024,
+   "claims_k": 8.1
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2025,
+   "claims_k": 7.7
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2002,
+   "claims_k": 5.3
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2003,
+   "claims_k": 4.9
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2004,
+   "claims_k": 5.1
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2005,
+   "claims_k": 5.4
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2006,
+   "claims_k": 5.0
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2007,
+   "claims_k": 4.9
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2008,
+   "claims_k": 4.6
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2009,
+   "claims_k": 4.2
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2010,
+   "claims_k": 4.3
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2011,
+   "claims_k": 4.1
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2012,
+   "claims_k": 3.5
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2013,
+   "claims_k": 3.5
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2014,
+   "claims_k": 3.4
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2015,
+   "claims_k": 3.8
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2016,
+   "claims_k": 3.9
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2017,
+   "claims_k": 4.0
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2018,
+   "claims_k": 4.0
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2019,
+   "claims_k": 3.8
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2020,
+   "claims_k": 3.2
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2021,
+   "claims_k": 3.2
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2022,
+   "claims_k": 3.1
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2023,
+   "claims_k": 3.0
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2024,
+   "claims_k": 2.7
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2025,
+   "claims_k": 2.5
+  },
+  {
+   "type": "Dental injury",
+   "year": 2002,
+   "claims_k": 2.1
+  },
+  {
+   "type": "Dental injury",
+   "year": 2003,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Dental injury",
+   "year": 2004,
+   "claims_k": 2.1
+  },
+  {
+   "type": "Dental injury",
+   "year": 2005,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Dental injury",
+   "year": 2006,
+   "claims_k": 2.4
+  },
+  {
+   "type": "Dental injury",
+   "year": 2007,
+   "claims_k": 2.3
+  },
+  {
+   "type": "Dental injury",
+   "year": 2008,
+   "claims_k": 2.4
+  },
+  {
+   "type": "Dental injury",
+   "year": 2009,
+   "claims_k": 2.2
+  },
+  {
+   "type": "Dental injury",
+   "year": 2010,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2011,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2012,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Dental injury",
+   "year": 2013,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Dental injury",
+   "year": 2014,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Dental injury",
+   "year": 2015,
+   "claims_k": 1.8
+  },
+  {
+   "type": "Dental injury",
+   "year": 2016,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2017,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2018,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2019,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2020,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2021,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2022,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Dental injury",
+   "year": 2023,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Dental injury",
+   "year": 2024,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Dental injury",
+   "year": 2025,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Concussion",
+   "year": 2002,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2003,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2004,
+   "claims_k": 1.3
+  },
+  {
+   "type": "Concussion",
+   "year": 2005,
+   "claims_k": 1.3
+  },
+  {
+   "type": "Concussion",
+   "year": 2006,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2007,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2008,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2009,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Concussion",
+   "year": 2010,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Concussion",
+   "year": 2011,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Concussion",
+   "year": 2012,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Concussion",
+   "year": 2013,
+   "claims_k": 0.9
+  },
+  {
+   "type": "Concussion",
+   "year": 2014,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Concussion",
+   "year": 2015,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Concussion",
+   "year": 2016,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Concussion",
+   "year": 2017,
+   "claims_k": 1.6
+  },
+  {
+   "type": "Concussion",
+   "year": 2018,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Concussion",
+   "year": 2019,
+   "claims_k": 1.8
+  },
+  {
+   "type": "Concussion",
+   "year": 2020,
+   "claims_k": 1.8
+  },
+  {
+   "type": "Concussion",
+   "year": 2021,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Concussion",
+   "year": 2022,
+   "claims_k": 2.1
+  },
+  {
+   "type": "Concussion",
+   "year": 2023,
+   "claims_k": 2.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2024,
+   "claims_k": 2.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2025,
+   "claims_k": 2.3
+  },
+  {
+   "type": "Hernia",
+   "year": 2002,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2003,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2004,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2005,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2006,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2007,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2008,
+   "claims_k": 0.8
+  },
+  {
+   "type": "Hernia",
+   "year": 2009,
+   "claims_k": 0.7
+  },
+  {
+   "type": "Hernia",
+   "year": 2010,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Hernia",
+   "year": 2011,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Hernia",
+   "year": 2012,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Hernia",
+   "year": 2013,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Hernia",
+   "year": 2014,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Hernia",
+   "year": 2015,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Hernia",
+   "year": 2016,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Hernia",
+   "year": 2017,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Hernia",
+   "year": 2018,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Hernia",
+   "year": 2019,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2020,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2021,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2022,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2023,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2024,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2025,
+   "claims_k": 0.1
+  },
+  {
+   "type": "Amputation",
+   "year": 2002,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2003,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Amputation",
+   "year": 2004,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Amputation",
+   "year": 2005,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Amputation",
+   "year": 2006,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Amputation",
+   "year": 2007,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2008,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2009,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2010,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2011,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2012,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2013,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2014,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2015,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2016,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2017,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2018,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2019,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2020,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2021,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2022,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2023,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2024,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2025,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2002,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2003,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2004,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2005,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2006,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2007,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2008,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2009,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2010,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2011,
+   "claims_k": 0.1
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2012,
+   "claims_k": 0.1
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2013,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2014,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2015,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2016,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2017,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2018,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2019,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2020,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2021,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2022,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2023,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2024,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2025,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2002,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2003,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2004,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2005,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2006,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2007,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2008,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2009,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2010,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2011,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2012,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2013,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2014,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2015,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2016,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2017,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2018,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2019,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2020,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2021,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2022,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2023,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2024,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2025,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2002,
+   "claims_k": 3.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2003,
+   "claims_k": 4.0
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2004,
+   "claims_k": 4.6
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2005,
+   "claims_k": 4.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2006,
+   "claims_k": 5.2
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2007,
+   "claims_k": 5.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2008,
+   "claims_k": 7.1
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2009,
+   "claims_k": 7.5
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2010,
+   "claims_k": 5.3
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2011,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2012,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2013,
+   "claims_k": 1.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2014,
+   "claims_k": 2.7
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2015,
+   "claims_k": 3.5
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2016,
+   "claims_k": 4.1
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2017,
+   "claims_k": 4.3
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2018,
+   "claims_k": 4.0
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2019,
+   "claims_k": 3.7
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2020,
+   "claims_k": 3.2
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2021,
+   "claims_k": 2.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2022,
+   "claims_k": 3.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2023,
+   "claims_k": 5.0
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2024,
+   "claims_k": 4.2
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2025,
+   "claims_k": 3.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2002,
+   "claims_k": 8.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2003,
+   "claims_k": 8.2
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2004,
+   "claims_k": 7.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2005,
+   "claims_k": 6.2
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2006,
+   "claims_k": 5.3
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2007,
+   "claims_k": 4.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2008,
+   "claims_k": 3.9
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2009,
+   "claims_k": 2.9
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2010,
+   "claims_k": 2.4
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2011,
+   "claims_k": 2.1
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2012,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2013,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2014,
+   "claims_k": 1.8
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2015,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2016,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2017,
+   "claims_k": 1.4
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2018,
+   "claims_k": 1.4
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2019,
+   "claims_k": 1.3
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2020,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2021,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2022,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2023,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2024,
+   "claims_k": 0.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2025,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2002,
+   "claims_k": 6.0
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2003,
+   "claims_k": 5.7
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2004,
+   "claims_k": 5.1
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2005,
+   "claims_k": 4.9
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2006,
+   "claims_k": 4.6
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2007,
+   "claims_k": 4.1
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2008,
+   "claims_k": 3.4
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2009,
+   "claims_k": 2.7
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2010,
+   "claims_k": 2.3
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2011,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2012,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2013,
+   "claims_k": 1.3
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2014,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2015,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2016,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2017,
+   "claims_k": 1.4
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2018,
+   "claims_k": 1.4
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2019,
+   "claims_k": 1.4
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2020,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2021,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2022,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2023,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2024,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2025,
+   "claims_k": 0.8
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2002,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2003,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2004,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2005,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2006,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2007,
+   "claims_k": 0.9
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2008,
+   "claims_k": 0.8
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2009,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2010,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2011,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2012,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2013,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2014,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2015,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2016,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2017,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2018,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2019,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2020,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2021,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2022,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2023,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2024,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2025,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2002,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2003,
+   "claims_k": 0.7
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2004,
+   "claims_k": 0.7
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2005,
+   "claims_k": 0.7
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2006,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2007,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2008,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2009,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2010,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2011,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2012,
+   "claims_k": 0.1
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2013,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2014,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2015,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2016,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2017,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2018,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2019,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2020,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2021,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2022,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2023,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2024,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2025,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2002,
+   "claims_k": 7.2
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2003,
+   "claims_k": 7.4
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2004,
+   "claims_k": 7.5
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2005,
+   "claims_k": 7.8
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2006,
+   "claims_k": 7.9
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2007,
+   "claims_k": 8.0
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2008,
+   "claims_k": 7.6
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2009,
+   "claims_k": 7.1
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2010,
+   "claims_k": 6.9
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2011,
+   "claims_k": 7.1
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2012,
+   "claims_k": 34.0
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2013,
+   "claims_k": 34.7
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2014,
+   "claims_k": 36.9
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2015,
+   "claims_k": 9.3
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2016,
+   "claims_k": 9.8
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2017,
+   "claims_k": 10.3
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2018,
+   "claims_k": 10.8
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2019,
+   "claims_k": 11.3
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2020,
+   "claims_k": 10.2
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2021,
+   "claims_k": 10.9
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2022,
+   "claims_k": 10.3
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2023,
+   "claims_k": 11.3
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2024,
+   "claims_k": 9.9
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2025,
+   "claims_k": 9.1
+  }
+ ],
+ "type_series_counts_2023release": [
+  {
+   "type": "Soft tissue injury",
+   "year": 2002,
+   "claims_k": 137.4
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2003,
+   "claims_k": 140.7
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2004,
+   "claims_k": 144.0
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2005,
+   "claims_k": 147.0
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2006,
+   "claims_k": 144.5
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2007,
+   "claims_k": 145.7
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2008,
+   "claims_k": 142.6
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2009,
+   "claims_k": 135.0
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2010,
+   "claims_k": 132.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2011,
+   "claims_k": 130.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2012,
+   "claims_k": 109.3
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2013,
+   "claims_k": 112.1
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2014,
+   "claims_k": 116.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2015,
+   "claims_k": 140.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2016,
+   "claims_k": 142.9
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2017,
+   "claims_k": 147.2
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2018,
+   "claims_k": 153.3
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2019,
+   "claims_k": 154.7
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2020,
+   "claims_k": 143.7
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2021,
+   "claims_k": 148.1
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2022,
+   "claims_k": 146.1
+  },
+  {
+   "type": "Soft tissue injury",
+   "year": 2023,
+   "claims_k": 146.5
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2002,
+   "claims_k": 54.9
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2003,
+   "claims_k": 53.4
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2004,
+   "claims_k": 53.2
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2005,
+   "claims_k": 53.8
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2006,
+   "claims_k": 50.6
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2007,
+   "claims_k": 49.7
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2008,
+   "claims_k": 47.0
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2009,
+   "claims_k": 42.2
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2010,
+   "claims_k": 44.2
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2011,
+   "claims_k": 43.4
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2012,
+   "claims_k": 37.6
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2013,
+   "claims_k": 38.8
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2014,
+   "claims_k": 39.8
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2015,
+   "claims_k": 43.3
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2016,
+   "claims_k": 43.9
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2017,
+   "claims_k": 44.0
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2018,
+   "claims_k": 44.5
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2019,
+   "claims_k": 43.4
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2020,
+   "claims_k": 38.1
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2021,
+   "claims_k": 39.5
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2022,
+   "claims_k": 37.8
+  },
+  {
+   "type": "Laceration, puncture, sting",
+   "year": 2023,
+   "claims_k": 37.3
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2002,
+   "claims_k": 18.1
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2003,
+   "claims_k": 16.7
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2004,
+   "claims_k": 16.4
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2005,
+   "claims_k": 15.1
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2006,
+   "claims_k": 14.1
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2007,
+   "claims_k": 13.2
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2008,
+   "claims_k": 11.4
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2009,
+   "claims_k": 10.5
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2010,
+   "claims_k": 10.3
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2011,
+   "claims_k": 9.6
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2012,
+   "claims_k": 9.2
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2013,
+   "claims_k": 8.7
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2014,
+   "claims_k": 8.3
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2015,
+   "claims_k": 8.5
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2016,
+   "claims_k": 8.2
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2017,
+   "claims_k": 8.1
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2018,
+   "claims_k": 7.9
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2019,
+   "claims_k": 7.7
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2020,
+   "claims_k": 6.7
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2021,
+   "claims_k": 6.6
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2022,
+   "claims_k": 6.2
+  },
+  {
+   "type": "Foreign body in orifice/eye",
+   "year": 2023,
+   "claims_k": 5.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2002,
+   "claims_k": 10.3
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2003,
+   "claims_k": 10.1
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2004,
+   "claims_k": 10.3
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2005,
+   "claims_k": 9.9
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2006,
+   "claims_k": 9.4
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2007,
+   "claims_k": 9.5
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2008,
+   "claims_k": 9.3
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2009,
+   "claims_k": 8.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2010,
+   "claims_k": 8.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2011,
+   "claims_k": 8.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2012,
+   "claims_k": 7.6
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2013,
+   "claims_k": 7.7
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2014,
+   "claims_k": 8.0
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2015,
+   "claims_k": 9.0
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2016,
+   "claims_k": 8.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2017,
+   "claims_k": 9.2
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2018,
+   "claims_k": 9.3
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2019,
+   "claims_k": 9.2
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2020,
+   "claims_k": 8.2
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2021,
+   "claims_k": 8.5
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2022,
+   "claims_k": 8.8
+  },
+  {
+   "type": "Fracture/dislocation",
+   "year": 2023,
+   "claims_k": 8.8
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2002,
+   "claims_k": 5.3
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2003,
+   "claims_k": 4.9
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2004,
+   "claims_k": 5.1
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2005,
+   "claims_k": 5.4
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2006,
+   "claims_k": 5.0
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2007,
+   "claims_k": 4.9
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2008,
+   "claims_k": 4.6
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2009,
+   "claims_k": 4.2
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2010,
+   "claims_k": 4.3
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2011,
+   "claims_k": 4.1
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2012,
+   "claims_k": 3.5
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2013,
+   "claims_k": 3.5
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2014,
+   "claims_k": 3.4
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2015,
+   "claims_k": 3.8
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2016,
+   "claims_k": 3.9
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2017,
+   "claims_k": 4.0
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2018,
+   "claims_k": 4.0
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2019,
+   "claims_k": 3.8
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2020,
+   "claims_k": 3.2
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2021,
+   "claims_k": 3.2
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2022,
+   "claims_k": 3.1
+  },
+  {
+   "type": "Burns (burn, scald, corrosive injury)",
+   "year": 2023,
+   "claims_k": 3.0
+  },
+  {
+   "type": "Dental injury",
+   "year": 2002,
+   "claims_k": 2.1
+  },
+  {
+   "type": "Dental injury",
+   "year": 2003,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Dental injury",
+   "year": 2004,
+   "claims_k": 2.1
+  },
+  {
+   "type": "Dental injury",
+   "year": 2005,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Dental injury",
+   "year": 2006,
+   "claims_k": 2.4
+  },
+  {
+   "type": "Dental injury",
+   "year": 2007,
+   "claims_k": 2.3
+  },
+  {
+   "type": "Dental injury",
+   "year": 2008,
+   "claims_k": 2.4
+  },
+  {
+   "type": "Dental injury",
+   "year": 2009,
+   "claims_k": 2.2
+  },
+  {
+   "type": "Dental injury",
+   "year": 2010,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2011,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2012,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Dental injury",
+   "year": 2013,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Dental injury",
+   "year": 2014,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Dental injury",
+   "year": 2015,
+   "claims_k": 1.8
+  },
+  {
+   "type": "Dental injury",
+   "year": 2016,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2017,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2018,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2019,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2020,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2021,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Dental injury",
+   "year": 2022,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Dental injury",
+   "year": 2023,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Concussion",
+   "year": 2002,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2003,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2004,
+   "claims_k": 1.3
+  },
+  {
+   "type": "Concussion",
+   "year": 2005,
+   "claims_k": 1.3
+  },
+  {
+   "type": "Concussion",
+   "year": 2006,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2007,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2008,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Concussion",
+   "year": 2009,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Concussion",
+   "year": 2010,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Concussion",
+   "year": 2011,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Concussion",
+   "year": 2012,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Concussion",
+   "year": 2013,
+   "claims_k": 0.9
+  },
+  {
+   "type": "Concussion",
+   "year": 2014,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Concussion",
+   "year": 2015,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Concussion",
+   "year": 2016,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Concussion",
+   "year": 2017,
+   "claims_k": 1.6
+  },
+  {
+   "type": "Concussion",
+   "year": 2018,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Concussion",
+   "year": 2019,
+   "claims_k": 1.8
+  },
+  {
+   "type": "Concussion",
+   "year": 2020,
+   "claims_k": 1.8
+  },
+  {
+   "type": "Concussion",
+   "year": 2021,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Concussion",
+   "year": 2022,
+   "claims_k": 2.1
+  },
+  {
+   "type": "Concussion",
+   "year": 2023,
+   "claims_k": 2.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2002,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2003,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2004,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2005,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2006,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2007,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Hernia",
+   "year": 2008,
+   "claims_k": 0.8
+  },
+  {
+   "type": "Hernia",
+   "year": 2009,
+   "claims_k": 0.7
+  },
+  {
+   "type": "Hernia",
+   "year": 2010,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Hernia",
+   "year": 2011,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Hernia",
+   "year": 2012,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Hernia",
+   "year": 2013,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Hernia",
+   "year": 2014,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Hernia",
+   "year": 2015,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Hernia",
+   "year": 2016,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Hernia",
+   "year": 2017,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Hernia",
+   "year": 2018,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Hernia",
+   "year": 2019,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2020,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2021,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2022,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Hernia",
+   "year": 2023,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Amputation",
+   "year": 2002,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2003,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Amputation",
+   "year": 2004,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Amputation",
+   "year": 2005,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Amputation",
+   "year": 2006,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Amputation",
+   "year": 2007,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2008,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2009,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2010,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2011,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2012,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2013,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2014,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2015,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Amputation",
+   "year": 2016,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2017,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2018,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2019,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2020,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2021,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2022,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Amputation",
+   "year": 2023,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2002,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2003,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2004,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2005,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2006,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2007,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2008,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2009,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2010,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2011,
+   "claims_k": 0.1
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2012,
+   "claims_k": 0.1
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2013,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2014,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2015,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2016,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2017,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2018,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2019,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2020,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2021,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2022,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Trauma-induced hearing loss",
+   "year": 2023,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2002,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2003,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2004,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2005,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2006,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2007,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2008,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2009,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2010,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2011,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2012,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2013,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2014,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2015,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2016,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2017,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2018,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2019,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2020,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2021,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2022,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Inhalation/ingestion (non-gradual)",
+   "year": 2023,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2002,
+   "claims_k": 3.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2003,
+   "claims_k": 4.0
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2004,
+   "claims_k": 4.6
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2005,
+   "claims_k": 4.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2006,
+   "claims_k": 5.2
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2007,
+   "claims_k": 5.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2008,
+   "claims_k": 7.1
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2009,
+   "claims_k": 7.5
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2010,
+   "claims_k": 5.3
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2011,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2012,
+   "claims_k": 1.9
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2013,
+   "claims_k": 1.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2014,
+   "claims_k": 2.7
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2015,
+   "claims_k": 3.5
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2016,
+   "claims_k": 4.1
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2017,
+   "claims_k": 4.3
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2018,
+   "claims_k": 4.0
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2019,
+   "claims_k": 3.7
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2020,
+   "claims_k": 3.2
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2021,
+   "claims_k": 2.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2022,
+   "claims_k": 3.8
+  },
+  {
+   "type": "Industrial deafness",
+   "year": 2023,
+   "claims_k": 4.8
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2002,
+   "claims_k": 8.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2003,
+   "claims_k": 8.2
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2004,
+   "claims_k": 7.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2005,
+   "claims_k": 6.2
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2006,
+   "claims_k": 5.3
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2007,
+   "claims_k": 4.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2008,
+   "claims_k": 3.9
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2009,
+   "claims_k": 2.9
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2010,
+   "claims_k": 2.4
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2011,
+   "claims_k": 2.1
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2012,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2013,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2014,
+   "claims_k": 1.8
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2015,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2016,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2017,
+   "claims_k": 1.4
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2018,
+   "claims_k": 1.4
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2019,
+   "claims_k": 1.3
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2020,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2021,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2022,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Pain syndromes",
+   "year": 2023,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2002,
+   "claims_k": 6.0
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2003,
+   "claims_k": 5.7
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2004,
+   "claims_k": 5.1
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2005,
+   "claims_k": 4.9
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2006,
+   "claims_k": 4.6
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2007,
+   "claims_k": 4.1
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2008,
+   "claims_k": 3.4
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2009,
+   "claims_k": 2.7
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2010,
+   "claims_k": 2.3
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2011,
+   "claims_k": 2.0
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2012,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2013,
+   "claims_k": 1.3
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2014,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2015,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2016,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2017,
+   "claims_k": 1.4
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2018,
+   "claims_k": 1.4
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2019,
+   "claims_k": 1.4
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2020,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2021,
+   "claims_k": 1.5
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2022,
+   "claims_k": 1.6
+  },
+  {
+   "type": "Local inflammation",
+   "year": 2023,
+   "claims_k": 1.7
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2002,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2003,
+   "claims_k": 1.2
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2004,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2005,
+   "claims_k": 1.1
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2006,
+   "claims_k": 1.0
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2007,
+   "claims_k": 0.9
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2008,
+   "claims_k": 0.8
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2009,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2010,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2011,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2012,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2013,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2014,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2015,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2016,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2017,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2018,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2019,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2020,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2021,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2022,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Compression syndrome",
+   "year": 2023,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2002,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2003,
+   "claims_k": 0.7
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2004,
+   "claims_k": 0.7
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2005,
+   "claims_k": 0.7
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2006,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2007,
+   "claims_k": 0.5
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2008,
+   "claims_k": 0.6
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2009,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2010,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2011,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2012,
+   "claims_k": 0.1
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2013,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2014,
+   "claims_k": 0.2
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2015,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2016,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2017,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2018,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2019,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2020,
+   "claims_k": 0.4
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2021,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2022,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Occupational disease",
+   "year": 2023,
+   "claims_k": 0.3
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2002,
+   "claims_k": 7.2
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2003,
+   "claims_k": 7.4
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2004,
+   "claims_k": 7.5
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2005,
+   "claims_k": 7.8
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2006,
+   "claims_k": 7.9
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2007,
+   "claims_k": 8.0
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2008,
+   "claims_k": 7.6
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2009,
+   "claims_k": 7.1
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2010,
+   "claims_k": 6.9
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2011,
+   "claims_k": 7.1
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2012,
+   "claims_k": 34.0
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2013,
+   "claims_k": 34.7
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2014,
+   "claims_k": 36.9
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2015,
+   "claims_k": 9.3
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2016,
+   "claims_k": 9.8
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2017,
+   "claims_k": 10.3
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2018,
+   "claims_k": 10.7
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2019,
+   "claims_k": 11.3
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2020,
+   "claims_k": 10.2
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2021,
+   "claims_k": 10.9
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2022,
+   "claims_k": 11.1
+  },
+  {
+   "type": "Other and undefined",
+   "year": 2023,
+   "claims_k": 11.9
+  }
+ ],
+ "anchors": {
+  "release_2025_checked_from_html": {
+   "total_201000": true,
+   "down_from_2024_11500": true
+  },
+  "computed_2024_2025": {
+   "claims_2024_k": 212.5,
+   "claims_2025_k": 201.0,
+   "diff": -11.5,
+   "pct": -5.41
+  },
+  "reported_by_dates": {
+   "2025_provisional_2025": {
+    "t1": "Reported by 20 June 2026",
+    "t2": "Reported by 20 June 2026",
+    "t3": "Reported by 20 June 2026",
+    "t7": "Reported by 20 June 2026"
+   },
+   "2025_final_2024": {
+    "t1": "Reported by 20 June 2026",
+    "t2": "Reported by 20 June 2026",
+    "t3": "Reported by 20 June 2026",
+    "t7": "Reported by 20 June 2026"
+   },
+   "2025_final_2023": {
+    "t1": "Reported by 20 June 2026",
+    "t2": "Reported by 20 June 2026",
+    "t3": "Reported by 20 June 2026",
+    "t7": "Reported by 20 June 2026"
+   },
+   "2023_final_2022": {
+    "t1": "Reported by 20 June 2024",
+    "t2": "Reported by 20 June 2024",
+    "t3": "Reported by 20 June 2024",
+    "t7": "Reported by 20 June 2024"
+   },
+   "2023_provisional_2023": {
+    "t1": "Reported by 20 June 2024",
+    "t2": "Reported by 20 June 2024",
+    "t3": "Reported by 20 June 2024",
+    "t7": "Reported by 20 June 2024"
+   }
+  }
+ }
+}

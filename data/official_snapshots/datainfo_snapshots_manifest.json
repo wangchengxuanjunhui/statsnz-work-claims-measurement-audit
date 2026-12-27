@@ -1,0 +1,29 @@
+{
+ "fetched_at": "2026-12-27T20:48:46",
+ "items": [
+  {
+   "file": "datainfo_wri_2025_datacollection.md",
+   "bytes": 1617,
+   "sha256": "0b33349781960cb80abd33291749f630f98dd323af923608bc98754a591f5a34",
+   "source": "web_fetch/read_page snapshot (Firecrawl), direct requests HTTP 403"
+  },
+  {
+   "file": "datainfo_data_quality_general.md",
+   "bytes": 10409,
+   "sha256": "0a300fd1e4b2410b49f44f6133d4278d990a7bf64df597ae926f90ba088c2ca7",
+   "source": "web_fetch/read_page snapshot (Firecrawl), direct requests HTTP 403"
+  },
+  {
+   "file": "datainfo_wri_2025_dataset.md",
+   "bytes": 749,
+   "sha256": "1fdd876eb17d6c61182980c17645747d2a5abb481a5da2f735b2793b1dbd99e6",
+   "source": "web_fetch/read_page snapshot (Firecrawl), direct requests HTTP 403"
+  },
+  {
+   "file": "datainfo_wri_concept.md",
+   "bytes": 2589,
+   "sha256": "4213c6cd7093ba4a559ab3abdab6ea728e423394dd22b9703e11b8c51582128c",
+   "source": "web_fetch/read_page snapshot (Firecrawl), direct requests HTTP 403"
+  }
+ ]
+}

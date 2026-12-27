@@ -1,0 +1,276 @@
+{
+ "stage": "阶段1-B-工作相关索赔测量审计",
+ "date": "2026-12-27",
+ "numeric_scan": {
+  "目标刊与自引核对_SHAW.md": {
+   "tokens": 290,
+   "matched_or_allowed": 290,
+   "unmatched_raw": [],
+   "unmatched_after_date_filter": [],
+   "n_unmatched_after_filter": 0
+  },
+  "创新性评估.md": {
+   "tokens": 666,
+   "matched_or_allowed": 666,
+   "unmatched_raw": [],
+   "unmatched_after_date_filter": [],
+   "n_unmatched_after_filter": 0
+  },
+  "2026-12-27-工作相关索赔测量审计-阶段1正式查新与可行性简报.md": {
+   "tokens": 1611,
+   "matched_or_allowed": 1611,
+   "unmatched_raw": [],
+   "unmatched_after_date_filter": [],
+   "n_unmatched_after_filter": 0
+  }
+ },
+ "key_assertions": [
+  {
+   "doc": "brief",
+   "token": "258.4",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "201.0",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "−22.21%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "−49.35%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "−11,500",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "−5.41%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "−4.88%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "226,600",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "228,700",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "+2.33%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "+55.56%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "225,400",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "224,300",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "34.0 千件",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "16.22%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "36.9 千件",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "16.54%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "7.1 千件",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "3.31%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "14.53%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "159.46%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "+159.46%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "11.7",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "14.6",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "54 件",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "84 件",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "27 件",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "36 件",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "63%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "47%",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "20 June 2026",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "28 July 2026",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "20 June 2025",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "23 September 2026",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "漏计 12",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "漏计 17",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "34/40",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "CONDITIONAL GO",
+   "found": true
+  },
+  {
+   "doc": "brief",
+   "token": "Safety and Health at Work",
+   "found": true
+  },
+  {
+   "doc": "innovation",
+   "token": "创新性自评 34/40",
+   "found": true
+  },
+  {
+   "doc": "innovation",
+   "token": "Sultana",
+   "found": true
+  },
+  {
+   "doc": "innovation",
+   "token": "Mannetje",
+   "found": true
+  },
+  {
+   "doc": "innovation",
+   "token": "Sampath",
+   "found": true
+  },
+  {
+   "doc": "journal",
+   "token": "2093-7911",
+   "found": true
+  },
+  {
+   "doc": "journal",
+   "token": "10.1016/j.shaw.2026.07.005",
+   "found": true
+  },
+  {
+   "doc": "journal",
+   "token": "10.1016/j.shaw.2023.10.003",
+   "found": true
+  },
+  {
+   "doc": "journal",
+   "token": "0 条",
+   "found": true
+  },
+  {
+   "doc": "journal",
+   "token": "67 条",
+   "found": true
+  },
+  {
+   "doc": "journal",
+   "token": "8 条全部 DOI",
+   "found": true
+  }
+ ],
+ "key_assertions_failed": [],
+ "note": "Numeric tokens are checked against all values in stage1_statsnz_analysis.json, stage1_statsnz_check.json, stage1_statsnz_validation.json and journal_locks_check.json, plus year/section allowlist and manual derived percentages. Unmatched tokens listed explicitly for review."
+}

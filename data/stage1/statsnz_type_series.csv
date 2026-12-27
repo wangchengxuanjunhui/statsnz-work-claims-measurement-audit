@@ -1,0 +1,409 @@
+type,year,claims_k
+Soft tissue injury,2002,137.4
+Soft tissue injury,2003,140.7
+Soft tissue injury,2004,144.0
+Soft tissue injury,2005,147.0
+Soft tissue injury,2006,144.5
+Soft tissue injury,2007,145.7
+Soft tissue injury,2008,142.6
+Soft tissue injury,2009,135.0
+Soft tissue injury,2010,132.2
+Soft tissue injury,2011,130.2
+Soft tissue injury,2012,109.3
+Soft tissue injury,2013,112.1
+Soft tissue injury,2014,116.2
+Soft tissue injury,2015,140.2
+Soft tissue injury,2016,142.9
+Soft tissue injury,2017,147.2
+Soft tissue injury,2018,153.4
+Soft tissue injury,2019,154.9
+Soft tissue injury,2020,143.9
+Soft tissue injury,2021,148.3
+Soft tissue injury,2022,146.5
+Soft tissue injury,2023,149.2
+Soft tissue injury,2024,140.6
+Soft tissue injury,2025,134.2
+"Laceration, puncture, sting",2002,54.9
+"Laceration, puncture, sting",2003,53.4
+"Laceration, puncture, sting",2004,53.2
+"Laceration, puncture, sting",2005,53.8
+"Laceration, puncture, sting",2006,50.6
+"Laceration, puncture, sting",2007,49.7
+"Laceration, puncture, sting",2008,47.0
+"Laceration, puncture, sting",2009,42.2
+"Laceration, puncture, sting",2010,44.2
+"Laceration, puncture, sting",2011,43.4
+"Laceration, puncture, sting",2012,37.6
+"Laceration, puncture, sting",2013,38.8
+"Laceration, puncture, sting",2014,39.8
+"Laceration, puncture, sting",2015,43.3
+"Laceration, puncture, sting",2016,43.9
+"Laceration, puncture, sting",2017,44.0
+"Laceration, puncture, sting",2018,44.6
+"Laceration, puncture, sting",2019,43.4
+"Laceration, puncture, sting",2020,38.1
+"Laceration, puncture, sting",2021,39.6
+"Laceration, puncture, sting",2022,37.8
+"Laceration, puncture, sting",2023,37.6
+"Laceration, puncture, sting",2024,33.8
+"Laceration, puncture, sting",2025,31.8
+Foreign body in orifice/eye,2002,18.1
+Foreign body in orifice/eye,2003,16.7
+Foreign body in orifice/eye,2004,16.4
+Foreign body in orifice/eye,2005,15.1
+Foreign body in orifice/eye,2006,14.1
+Foreign body in orifice/eye,2007,13.2
+Foreign body in orifice/eye,2008,11.4
+Foreign body in orifice/eye,2009,10.5
+Foreign body in orifice/eye,2010,10.3
+Foreign body in orifice/eye,2011,9.6
+Foreign body in orifice/eye,2012,9.2
+Foreign body in orifice/eye,2013,8.7
+Foreign body in orifice/eye,2014,8.3
+Foreign body in orifice/eye,2015,8.5
+Foreign body in orifice/eye,2016,8.2
+Foreign body in orifice/eye,2017,8.1
+Foreign body in orifice/eye,2018,7.9
+Foreign body in orifice/eye,2019,7.7
+Foreign body in orifice/eye,2020,6.7
+Foreign body in orifice/eye,2021,6.6
+Foreign body in orifice/eye,2022,6.3
+Foreign body in orifice/eye,2023,5.8
+Foreign body in orifice/eye,2024,5.3
+Foreign body in orifice/eye,2025,4.8
+Fracture/dislocation,2002,10.3
+Fracture/dislocation,2003,10.1
+Fracture/dislocation,2004,10.3
+Fracture/dislocation,2005,9.9
+Fracture/dislocation,2006,9.4
+Fracture/dislocation,2007,9.5
+Fracture/dislocation,2008,9.3
+Fracture/dislocation,2009,8.8
+Fracture/dislocation,2010,8.8
+Fracture/dislocation,2011,8.8
+Fracture/dislocation,2012,7.6
+Fracture/dislocation,2013,7.7
+Fracture/dislocation,2014,8.0
+Fracture/dislocation,2015,9.0
+Fracture/dislocation,2016,8.8
+Fracture/dislocation,2017,9.2
+Fracture/dislocation,2018,9.3
+Fracture/dislocation,2019,9.2
+Fracture/dislocation,2020,8.2
+Fracture/dislocation,2021,8.5
+Fracture/dislocation,2022,8.7
+Fracture/dislocation,2023,8.7
+Fracture/dislocation,2024,8.1
+Fracture/dislocation,2025,7.7
+"Burns (burn, scald, corrosive injury)",2002,5.3
+"Burns (burn, scald, corrosive injury)",2003,4.9
+"Burns (burn, scald, corrosive injury)",2004,5.1
+"Burns (burn, scald, corrosive injury)",2005,5.4
+"Burns (burn, scald, corrosive injury)",2006,5.0
+"Burns (burn, scald, corrosive injury)",2007,4.9
+"Burns (burn, scald, corrosive injury)",2008,4.6
+"Burns (burn, scald, corrosive injury)",2009,4.2
+"Burns (burn, scald, corrosive injury)",2010,4.3
+"Burns (burn, scald, corrosive injury)",2011,4.1
+"Burns (burn, scald, corrosive injury)",2012,3.5
+"Burns (burn, scald, corrosive injury)",2013,3.5
+"Burns (burn, scald, corrosive injury)",2014,3.4
+"Burns (burn, scald, corrosive injury)",2015,3.8
+"Burns (burn, scald, corrosive injury)",2016,3.9
+"Burns (burn, scald, corrosive injury)",2017,4.0
+"Burns (burn, scald, corrosive injury)",2018,4.0
+"Burns (burn, scald, corrosive injury)",2019,3.8
+"Burns (burn, scald, corrosive injury)",2020,3.2
+"Burns (burn, scald, corrosive injury)",2021,3.2
+"Burns (burn, scald, corrosive injury)",2022,3.1
+"Burns (burn, scald, corrosive injury)",2023,3.0
+"Burns (burn, scald, corrosive injury)",2024,2.7
+"Burns (burn, scald, corrosive injury)",2025,2.5
+Dental injury,2002,2.1
+Dental injury,2003,2.0
+Dental injury,2004,2.1
+Dental injury,2005,2.0
+Dental injury,2006,2.4
+Dental injury,2007,2.3
+Dental injury,2008,2.4
+Dental injury,2009,2.2
+Dental injury,2010,1.9
+Dental injury,2011,1.9
+Dental injury,2012,1.7
+Dental injury,2013,1.5
+Dental injury,2014,1.7
+Dental injury,2015,1.8
+Dental injury,2016,1.9
+Dental injury,2017,1.9
+Dental injury,2018,1.9
+Dental injury,2019,1.9
+Dental injury,2020,1.9
+Dental injury,2021,1.9
+Dental injury,2022,2.0
+Dental injury,2023,2.0
+Dental injury,2024,2.0
+Dental injury,2025,1.9
+Concussion,2002,1.2
+Concussion,2003,1.2
+Concussion,2004,1.3
+Concussion,2005,1.3
+Concussion,2006,1.2
+Concussion,2007,1.2
+Concussion,2008,1.2
+Concussion,2009,1.1
+Concussion,2010,1.1
+Concussion,2011,1.1
+Concussion,2012,1.0
+Concussion,2013,0.9
+Concussion,2014,1.1
+Concussion,2015,1.5
+Concussion,2016,1.5
+Concussion,2017,1.6
+Concussion,2018,1.9
+Concussion,2019,1.8
+Concussion,2020,1.8
+Concussion,2021,1.9
+Concussion,2022,2.1
+Concussion,2023,2.2
+Concussion,2024,2.2
+Concussion,2025,2.3
+Hernia,2002,1.0
+Hernia,2003,1.0
+Hernia,2004,1.0
+Hernia,2005,1.0
+Hernia,2006,1.0
+Hernia,2007,1.0
+Hernia,2008,0.8
+Hernia,2009,0.7
+Hernia,2010,0.6
+Hernia,2011,0.5
+Hernia,2012,0.3
+Hernia,2013,0.5
+Hernia,2014,0.5
+Hernia,2015,0.5
+Hernia,2016,0.5
+Hernia,2017,0.3
+Hernia,2018,0.3
+Hernia,2019,0.2
+Hernia,2020,0.2
+Hernia,2021,0.2
+Hernia,2022,0.2
+Hernia,2023,0.2
+Hernia,2024,0.2
+Hernia,2025,0.1
+Amputation,2002,0.4
+Amputation,2003,0.5
+Amputation,2004,0.6
+Amputation,2005,0.5
+Amputation,2006,0.5
+Amputation,2007,0.4
+Amputation,2008,0.4
+Amputation,2009,0.4
+Amputation,2010,0.3
+Amputation,2011,0.4
+Amputation,2012,0.3
+Amputation,2013,0.3
+Amputation,2014,0.3
+Amputation,2015,0.4
+Amputation,2016,0.3
+Amputation,2017,0.3
+Amputation,2018,0.3
+Amputation,2019,0.3
+Amputation,2020,0.3
+Amputation,2021,0.3
+Amputation,2022,0.3
+Amputation,2023,0.3
+Amputation,2024,0.3
+Amputation,2025,0.2
+Trauma-induced hearing loss,2002,0.3
+Trauma-induced hearing loss,2003,0.2
+Trauma-induced hearing loss,2004,0.3
+Trauma-induced hearing loss,2005,0.4
+Trauma-induced hearing loss,2006,0.2
+Trauma-induced hearing loss,2007,0.4
+Trauma-induced hearing loss,2008,0.4
+Trauma-induced hearing loss,2009,0.3
+Trauma-induced hearing loss,2010,0.3
+Trauma-induced hearing loss,2011,0.1
+Trauma-induced hearing loss,2012,0.1
+Trauma-induced hearing loss,2013,0.2
+Trauma-induced hearing loss,2014,0.2
+Trauma-induced hearing loss,2015,0.4
+Trauma-induced hearing loss,2016,0.5
+Trauma-induced hearing loss,2017,0.5
+Trauma-induced hearing loss,2018,0.4
+Trauma-induced hearing loss,2019,0.5
+Trauma-induced hearing loss,2020,0.3
+Trauma-induced hearing loss,2021,0.3
+Trauma-induced hearing loss,2022,0.2
+Trauma-induced hearing loss,2023,0.2
+Trauma-induced hearing loss,2024,0.3
+Trauma-induced hearing loss,2025,0.3
+Inhalation/ingestion (non-gradual),2002,0.2
+Inhalation/ingestion (non-gradual),2003,0.2
+Inhalation/ingestion (non-gradual),2004,0.2
+Inhalation/ingestion (non-gradual),2005,0.3
+Inhalation/ingestion (non-gradual),2006,0.3
+Inhalation/ingestion (non-gradual),2007,0.3
+Inhalation/ingestion (non-gradual),2008,0.3
+Inhalation/ingestion (non-gradual),2009,0.2
+Inhalation/ingestion (non-gradual),2010,0.3
+Inhalation/ingestion (non-gradual),2011,0.2
+Inhalation/ingestion (non-gradual),2012,0.2
+Inhalation/ingestion (non-gradual),2013,0.2
+Inhalation/ingestion (non-gradual),2014,0.3
+Inhalation/ingestion (non-gradual),2015,0.3
+Inhalation/ingestion (non-gradual),2016,0.4
+Inhalation/ingestion (non-gradual),2017,0.3
+Inhalation/ingestion (non-gradual),2018,0.4
+Inhalation/ingestion (non-gradual),2019,0.4
+Inhalation/ingestion (non-gradual),2020,0.3
+Inhalation/ingestion (non-gradual),2021,0.3
+Inhalation/ingestion (non-gradual),2022,0.3
+Inhalation/ingestion (non-gradual),2023,0.3
+Inhalation/ingestion (non-gradual),2024,0.3
+Inhalation/ingestion (non-gradual),2025,0.3
+Industrial deafness,2002,3.8
+Industrial deafness,2003,4.0
+Industrial deafness,2004,4.6
+Industrial deafness,2005,4.8
+Industrial deafness,2006,5.2
+Industrial deafness,2007,5.8
+Industrial deafness,2008,7.1
+Industrial deafness,2009,7.5
+Industrial deafness,2010,5.3
+Industrial deafness,2011,2.0
+Industrial deafness,2012,1.9
+Industrial deafness,2013,1.8
+Industrial deafness,2014,2.7
+Industrial deafness,2015,3.5
+Industrial deafness,2016,4.1
+Industrial deafness,2017,4.3
+Industrial deafness,2018,4.0
+Industrial deafness,2019,3.7
+Industrial deafness,2020,3.2
+Industrial deafness,2021,2.8
+Industrial deafness,2022,3.8
+Industrial deafness,2023,5.0
+Industrial deafness,2024,4.2
+Industrial deafness,2025,3.7
+Pain syndromes,2002,8.7
+Pain syndromes,2003,8.2
+Pain syndromes,2004,7.7
+Pain syndromes,2005,6.2
+Pain syndromes,2006,5.3
+Pain syndromes,2007,4.7
+Pain syndromes,2008,3.9
+Pain syndromes,2009,2.9
+Pain syndromes,2010,2.4
+Pain syndromes,2011,2.1
+Pain syndromes,2012,1.5
+Pain syndromes,2013,1.7
+Pain syndromes,2014,1.8
+Pain syndromes,2015,1.7
+Pain syndromes,2016,1.7
+Pain syndromes,2017,1.4
+Pain syndromes,2018,1.4
+Pain syndromes,2019,1.3
+Pain syndromes,2020,1.1
+Pain syndromes,2021,1.1
+Pain syndromes,2022,1.1
+Pain syndromes,2023,1.0
+Pain syndromes,2024,0.7
+Pain syndromes,2025,0.5
+Local inflammation,2002,6.0
+Local inflammation,2003,5.7
+Local inflammation,2004,5.1
+Local inflammation,2005,4.9
+Local inflammation,2006,4.6
+Local inflammation,2007,4.1
+Local inflammation,2008,3.4
+Local inflammation,2009,2.7
+Local inflammation,2010,2.3
+Local inflammation,2011,2.0
+Local inflammation,2012,1.1
+Local inflammation,2013,1.3
+Local inflammation,2014,1.5
+Local inflammation,2015,1.7
+Local inflammation,2016,1.5
+Local inflammation,2017,1.4
+Local inflammation,2018,1.4
+Local inflammation,2019,1.4
+Local inflammation,2020,1.5
+Local inflammation,2021,1.5
+Local inflammation,2022,1.1
+Local inflammation,2023,1.2
+Local inflammation,2024,1.0
+Local inflammation,2025,0.8
+Compression syndrome,2002,1.1
+Compression syndrome,2003,1.2
+Compression syndrome,2004,1.1
+Compression syndrome,2005,1.1
+Compression syndrome,2006,1.0
+Compression syndrome,2007,0.9
+Compression syndrome,2008,0.8
+Compression syndrome,2009,0.6
+Compression syndrome,2010,0.4
+Compression syndrome,2011,0.3
+Compression syndrome,2012,0.2
+Compression syndrome,2013,0.2
+Compression syndrome,2014,0.2
+Compression syndrome,2015,0.4
+Compression syndrome,2016,0.4
+Compression syndrome,2017,0.3
+Compression syndrome,2018,0.3
+Compression syndrome,2019,0.3
+Compression syndrome,2020,0.4
+Compression syndrome,2021,0.3
+Compression syndrome,2022,0.5
+Compression syndrome,2023,0.5
+Compression syndrome,2024,0.5
+Compression syndrome,2025,0.4
+Occupational disease,2002,0.6
+Occupational disease,2003,0.7
+Occupational disease,2004,0.7
+Occupational disease,2005,0.7
+Occupational disease,2006,0.6
+Occupational disease,2007,0.5
+Occupational disease,2008,0.6
+Occupational disease,2009,0.4
+Occupational disease,2010,0.3
+Occupational disease,2011,0.3
+Occupational disease,2012,0.1
+Occupational disease,2013,0.2
+Occupational disease,2014,0.2
+Occupational disease,2015,0.3
+Occupational disease,2016,0.3
+Occupational disease,2017,0.3
+Occupational disease,2018,0.3
+Occupational disease,2019,0.3
+Occupational disease,2020,0.4
+Occupational disease,2021,0.3
+Occupational disease,2022,0.3
+Occupational disease,2023,0.3
+Occupational disease,2024,0.2
+Occupational disease,2025,0.2
+Other and undefined,2002,7.2
+Other and undefined,2003,7.4
+Other and undefined,2004,7.5
+Other and undefined,2005,7.8
+Other and undefined,2006,7.9
+Other and undefined,2007,8.0
+Other and undefined,2008,7.6
+Other and undefined,2009,7.1
+Other and undefined,2010,6.9
+Other and undefined,2011,7.1
+Other and undefined,2012,34.0
+Other and undefined,2013,34.7
+Other and undefined,2014,36.9
+Other and undefined,2015,9.3
+Other and undefined,2016,9.8
+Other and undefined,2017,10.3
+Other and undefined,2018,10.8
+Other and undefined,2019,11.3
+Other and undefined,2020,10.2
+Other and undefined,2021,10.9
+Other and undefined,2022,10.3
+Other and undefined,2023,11.3
+Other and undefined,2024,9.9
+Other and undefined,2025,9.1

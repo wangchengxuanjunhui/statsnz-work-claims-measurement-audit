@@ -1,0 +1,410 @@
+{
+ "read_at": "2026-12-27T21:30:29",
+ "locks_file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\submission-locks.json",
+ "ledger_file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\投稿台账.md",
+ "locks_total": 67,
+ "locks_updated": "2026-12-27T19:34:29",
+ "sha256_locks": "f24faa573c9db9521b3df306799f3a9e680866a962a615f11e846fe75cb9bc0b",
+ "state_counts": {
+  "locked": 60,
+  "released": 7
+ },
+ "ledger_lines": 1248,
+ "sha256_ledger": "cb988864ca6c50587cac45368ca1f79df33285697759ca28ba4c0d101ffbd9e0",
+ "journals": {
+  "Safety and Health at Work": {
+   "locks_n": 0,
+   "locked_n": 0,
+   "released_n": 0,
+   "locks": [],
+   "ledger_hits": 0
+  },
+  "International Journal of Occupational Medicine and Environmental Health": {
+   "locks_n": 0,
+   "locked_n": 0,
+   "released_n": 0,
+   "locks": [],
+   "ledger_hits": 0
+  },
+  "Public Health": {
+   "locks_n": 0,
+   "locked_n": 0,
+   "released_n": 0,
+   "locks": [],
+   "ledger_hits": 5
+  },
+  "Annals of Work Exposures and Health": {
+   "locks_n": 1,
+   "locked_n": 0,
+   "released_n": 1,
+   "locks": [
+    {
+     "title": "AWEH OEL 反事实框架",
+     "state": "released",
+     "outlets": [
+      "Annals of Work Exposures and Health"
+     ],
+     "refs": [
+      "ANNWEH-26-0353"
+     ],
+     "locked_at": "2026-12-05T22:41:30",
+     "note": "Under review，ED 未分配"
+    }
+   ],
+   "ledger_hits": 0
+  },
+  "Journal of Occupational Medicine and Toxicology": {
+   "locks_n": 0,
+   "locked_n": 0,
+   "released_n": 0,
+   "locks": [],
+   "ledger_hits": 0
+  },
+  "BMC Public Health": {
+   "locks_n": 0,
+   "locked_n": 0,
+   "released_n": 0,
+   "locks": [],
+   "ledger_hits": 0
+  },
+  "Occupational and Environmental Medicine": {
+   "locks_n": 2,
+   "locked_n": 2,
+   "released_n": 0,
+   "locks": [
+    {
+     "title": "Measurement audit of the UK Health and Occupation Reporting (THOR) specialist surveillance tables for work-related respiratory and skin disease, 2019–2025",
+     "state": "locked",
+     "outlets": [
+      "Occupational and Environmental Medicine"
+     ],
+     "refs": [
+      "oemed-2026-111691"
+     ],
+     "locked_at": "2026-12-27T17:10:16",
+     "note": "ScholarOne OEM 提交成功，稿号 oemed-2026-111691（2026-12-27）"
+    },
+    {
+     "title": "Divergence between proportionate mortality ratios and age-adjusted mortality rates in US occupational mortality surveillance, 2023: a cross-sectional measurement audit of the National Occupational Mortality Surveillance system",
+     "state": "locked",
+     "outlets": [
+      "Journal of Occupational and Environmental Medicine"
+     ],
+     "refs": [
+      "JOEM-26-12945"
+     ],
+     "locked_at": "2026-12-27T19:34:29",
+     "note": "B-22 移交稿 阶段3-B-职业死亡测量审计 JOEM 投稿；稿号 JOEM-26-12945；2026-12-27 提交成功，订阅路线 0 APC，待编辑部决定"
+    }
+   ],
+   "ledger_hits": 6
+  },
+  "Occupational Medicine": {
+   "locks_n": 1,
+   "locked_n": 1,
+   "released_n": 0,
+   "locks": [
+    {
+     "title": "Measurement audit of recognized occupational diseases in the EU, 2013–2023",
+     "state": "locked",
+     "outlets": [
+      "Occupational Medicine"
+     ],
+     "refs": [
+      "OM-26-OP-448"
+     ],
+     "locked_at": "2026-12-27T13:37:28",
+     "note": "B-15 移交稿 阶段3-B-职业病登记测量审计，作者 10:57 决定改投 OM，2026-12-27 13:2x ScholarOne 提交成功"
+    }
+   ],
+   "ledger_hits": 6
+  },
+  "Journal of Occupational Health": {
+   "locks_n": 1,
+   "locked_n": 1,
+   "released_n": 0,
+   "locks": [
+    {
+     "title": "Time of day of fatal occupational injuries in the United States, 2011–2022: a consistency and availability audit of the time-of-injury field in the NIOSH Worker Health Charts",
+     "state": "locked",
+     "outlets": [
+      "Journal of Occupational Health"
+     ],
+     "refs": [
+      "JOH-2026-0875-OA"
+     ],
+     "locked_at": "2026-12-27T16:03:00",
+     "note": "ScholarOne JOH 提交成功，稿号 JOH-2026-0875-OA（2026-12-27）"
+    }
+   ],
+   "ledger_hits": 3
+  },
+  "American Journal of Industrial Medicine": {
+   "locks_n": 1,
+   "locked_n": 1,
+   "released_n": 0,
+   "locks": [
+    {
+     "title": "Long-term trends, jurisdictional divergence, and structural mismatch of accepted lost-time claims and accepted fatalities across 12 Canadian workers' compensation jurisdictions, 1982-2025",
+     "state": "locked",
+     "outlets": [
+      "American Journal of Industrial Medicine"
+     ],
+     "refs": [
+      "AJIM-26-00619"
+     ],
+     "locked_at": "2026-12-27T06:40:13",
+     "note": "round-015 候选 3 AWCBC 改投 AJIM；2026-12-27 Wiley Research Exchange 提交，稿号 AJIM-26-00619，In Screening"
+    }
+   ],
+   "ledger_hits": 3
+  },
+  "Industrial Health": {
+   "locks_n": 16,
+   "locked_n": 16,
+   "released_n": 0,
+   "locks": [
+    {
+     "title": "Occupational physical activity and mortality in US adults: a pooled analysis of 28,900 NHANES participants with leisure-time activity as an internal positive control",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0558-OA"
+     ],
+     "locked_at": "2026-12-18T10:48:03",
+     "note": ""
+    },
+    {
+     "title": "Workplace sexual harassment, nonsexual threats, and functional health outcomes among employed U.S. adults: cross-sectional findings from the 2018 and 2022 General Social Survey",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0569-OA"
+     ],
+     "locked_at": "2026-12-21T08:42:21",
+     "note": ""
+    },
+    {
+     "title": "Workplace discrimination and functional health outcomes among employed U.S. adults: cross-sectional findings from the 2018 and 2022 General Social Survey",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0572-OA"
+     ],
+     "locked_at": "2026-12-21T16:22:53",
+     "note": ""
+    },
+    {
+     "title": "Sex ratios of fatal versus non-fatal occupational injury rates: an observational ecological analysis of ILOSTAT country-year data from 50 countries, 1990-2025",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0575-OA"
+     ],
+     "locked_at": "2026-12-21T22:34:41",
+     "note": ""
+    },
+    {
+     "title": "Construction-sector fatal occupational injury rates relative to national all-industry rates: an observational ecological analysis of ILOSTAT economic-activity data from 77 countries, 1998-2025",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0580-OA"
+     ],
+     "locked_at": "2026-12-22T13:58:32",
+     "note": ""
+    },
+    {
+     "title": "Informal employment and national fatal occupational injury rates: an exploratory ecological analysis of paired ILOSTAT data from 55 countries, 2002–2025",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0588-OA"
+     ],
+     "locked_at": "2026-12-23T16:35:36",
+     "note": "ScholarOne 提交成功；2026-12-23 稿件 IH-2026-0588-OA；等编辑决定"
+    },
+    {
+     "title": "Cross-country convergence of reported occupational injury rates in 31 European countries, 2008–2024: a descriptive ecological analysis",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0589-OA"
+     ],
+     "locked_at": "2026-12-23T18:04:31",
+     "note": "ScholarOne 提交成功（2026-12-23）；等编辑决定"
+    },
+    {
+     "title": "Share of occupational accidents in small enterprises across 24–27 European countries, 2021–2024: a descriptive ecological analysis of Eurostat accident and employment data",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0590-OA"
+     ],
+     "locked_at": "2026-12-23T19:00:46",
+     "note": "ScholarOne 提交成功（2026-12-23）；等编辑决定"
+    },
+    {
+     "title": "Age gradient in reported occupational injury rates across 31 European countries, 2008–2024: a descriptive ecological analysis of non-fatal and fatal injuries",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0591-OA"
+     ],
+     "locked_at": "2026-12-23T20:00:40",
+     "note": "ScholarOne 提交成功（2026-12-23）；等编辑决定"
+    },
+    {
+     "title": "Deviation circumstances of fatal occupational accidents across 31 European countries, 2014–2024: a descriptive ecological analysis of Eurostat ESAW data with a 22-country main sample",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0592-OA"
+     ],
+     "locked_at": "2026-12-23T21:25:17",
+     "note": "ScholarOne 提交成功（2026-12-23）；等编辑决定"
+    },
+    {
+     "title": "Duration of absence from work after non-fatal occupational injuries in 31 European countries, 2008–2024: a descriptive ecological analysis",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0593-OA"
+     ],
+     "locked_at": "2026-12-23T22:29:46",
+     "note": "ScholarOne 提交成功（2026-12-23）；等编辑决定"
+    },
+    {
+     "title": "Occupational group composition of recorded fatal and non-fatal occupational injuries in 31 European countries, 2008–2024: a descriptive ecological analysis with an employment-share benchmark",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0594-OA"
+     ],
+     "locked_at": "2026-12-24T12:42:34",
+     "note": "ScholarOne 提交成功（2026-12-24）；等编辑决定"
+    },
+    {
+     "title": "Injury body-part composition of recorded non-fatal and fatal occupational accidents in 31 European countries, 2008–2024: a descriptive ecological analysis",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0596-OA"
+     ],
+     "locked_at": "2026-12-24T13:47:47",
+     "note": "ScholarOne 提交成功（2026-12-24）；等编辑决定"
+    },
+    {
+     "title": "Contact-mode composition of recorded non-fatal and fatal occupational accidents in 31 European countries, 2014–2024: a descriptive ecological analysis",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0599-OA"
+     ],
+     "locked_at": "2026-12-24T14:54:29",
+     "note": "ScholarOne 提交成功（2026-12-24）；等编辑决定"
+    },
+    {
+     "title": "Industry composition of non-fatal and fatal occupational accidents in Europe, 2015–2024: a descriptive ecological analysis with an employment-denominator benchmark",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0600-OA"
+     ],
+     "locked_at": "2026-12-24T16:43:47",
+     "note": "ScholarOne 提交成功（2026-12-24）；等编辑决定"
+    },
+    {
+     "title": "Type of injury composition of non-fatal and fatal occupational accidents in 31 European countries, 2008–2024: a descriptive ecological analysis",
+     "state": "locked",
+     "outlets": [
+      "Industrial Health"
+     ],
+     "refs": [
+      "IH-2026-0602-OA"
+     ],
+     "locked_at": "2026-12-24T18:26:05",
+     "note": "ScholarOne 提交成功（2026-12-24）；等编辑决定"
+    }
+   ],
+   "ledger_hits": 81
+  },
+  "Safety Science": {
+   "locks_n": 1,
+   "locked_n": 1,
+   "released_n": 0,
+   "locks": [
+    {
+     "title": "Working-environment composition of non-fatal and fatal occupational accidents in 29 European countries with valid data, 2014–2024: a descriptive ecological analysis",
+     "state": "locked",
+     "outlets": [
+      "Safety Science"
+     ],
+     "refs": [
+      "SAFETY-D-26-05713"
+     ],
+     "locked_at": "2026-12-25T17:26:12",
+     "note": "Elsevier 新投稿服务 Safety Science 提交成功（2026-12-25 17:08），稿号 SAFETY-D-26-05713（2026-12-25 17:32 CST 确认邮件）；状态 Submissions Bein"
+    }
+   ],
+   "ledger_hits": 8
+  },
+  "Journal of Safety Research": {
+   "locks_n": 1,
+   "locked_n": 1,
+   "released_n": 0,
+   "locks": [
+    {
+     "title": "Workstation type composition of non-fatal and fatal occupational accidents in 31 European countries, 2014–2024: a descriptive ecological analysis",
+     "state": "locked",
+     "outlets": [
+      "Journal of Safety Research"
+     ],
+     "refs": [
+      "JSR-S-26-02990"
+     ],
+     "locked_at": "2026-12-25T19:38:17",
+     "note": "Elsevier 新投稿服务 Journal of Safety Research 提交成功（2026-12-25 19:36），稿号 JSR-S-26-02990（EM 作者页 Submissions Being Processed，状态"
+    }
+   ],
+   "ledger_hits": 6
+  },
+  "Public Health (Elsevier)": {
+   "locks_n": 0,
+   "locked_n": 0,
+   "released_n": 0,
+   "locks": [],
+   "ledger_hits": 0
+  }
+ }
+}
